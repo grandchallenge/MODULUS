@@ -1,0 +1,27 @@
+{
+  "schema_id": "GCL-AGENT-CONTINUITY-ADOPTION-001",
+  "schema_version": "1.0.0",
+  "adoption_id": "MODULUS-GCL-AGENT-CONTINUITY-001",
+  "policy_id": "GCL-AGENT-CONTINUITY-001",
+  "version": "1.0.0",
+  "authority_repository": "grandchallenge/INTELLECT",
+  "authority_path": "governance/agent_execution/GCL-AGENT-CONTINUITY-001.md",
+  "repository": "grandchallenge/MODULUS",
+  "binding_surface": "AGENTS.md",
+  "required": true,
+  "specialization": "MODULUS-PROVIDER-CONTINUITY-001",
+  "local_validator": "ci/validate_agent_continuity_adoption.py",
+  "authority_preservation": {
+    "authority_changed": false,
+    "benchmark_claim_authority_changed": false
+  },
+  "specialization_data": {
+    "schema_binding": {
+      "authority_commit": "7e6b61ddf77e2d73309657d089a98cae84cc735f",
+      "schema_blob_sha": "b019881a54763a949613c8116260b729742867bd",
+      "local_snapshot": "schemas/agent_continuity_adoption.schema.json",
+      "local_snapshot_authoritative": false,
+      "mutable_remote_fetch_allowed": false
+    }
+  }
+}

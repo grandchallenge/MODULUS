@@ -30,6 +30,11 @@ jobs:
       - name: Install package + dev deps
         run: python -m pip install -e ".[dev]"
 
+      - name: Validate continuity adoption
+        if: matrix.python-version == '3.12'
+        run: |
+          python -m pip install jsonschema==4.25.1
+          python ci/validate_agent_continuity_adoption.py
       - name: Lint
         run: python -m ruff check modulus scripts
 
