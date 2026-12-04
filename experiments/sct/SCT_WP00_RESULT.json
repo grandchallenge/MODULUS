@@ -1,0 +1,162 @@
+{
+  "experiment": "SCT-WP00",
+  "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+  "source_sha256": {
+    "utils/model.py": "86cf493dd8aa133c609050b289762050333bb4af7835d06cc542a9efffdcc919",
+    "tokenizer/tokenizer.json": "a15168ae52f4a1b1c80b270a5e18a2ce3e038b5e3772a1ad3982044602da0ae7",
+    "train/speedrun/shared_frame.py": "d99f4e8b5ee0b893f3eedb3fc9d0cfe2f8e9ca64c5aee508e73dd793085d7982"
+  },
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.11.0+cu130",
+  "fp32_diagnostic": true,
+  "calibration": {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200000&length=16",
+    "response_sha256": "201785640c8552c7d6da7a6a5317077d0fe1f2d394425c33a6c4f508166352ad",
+    "indices": [
+      200000,
+      200001,
+      200002,
+      200003,
+      200004,
+      200005,
+      200006,
+      200007
+    ],
+    "text_sha256": [
+      "06dfece73598c90189565fad38dc198d1bb750a52631641df4750fda8b07d817",
+      "7a2b7cc983d5d6dab69b34b24e70fff1d842c4ae95cd16b708b933bd01aeb699",
+      "d8e8d45bf3876b3c0b2e4ca59c1bc6f9e6382f84ce71bfe2a4dd3b9f43720170",
+      "199f879169f8f19bab9211f94491e72b4c52a6414f45d27158dd90ab7664ebc7",
+      "81f4d4b7cd2fae008483257077e0bcbdef3788faa267c584c3ecf02c1eea3aae",
+      "6203ce700e5d1a6fc3d34f9548547251fc39a8ef223b5ba2b189c2c23068a5ee",
+      "271c08aa92cb7942f93c7268a5afc8a673f66ff6fd7839519df1d71929947905",
+      "b6d6e0d860d7de0b514823750ade2dcd4424c1bccf1a079c39abb1a93c1280ba"
+    ],
+    "token_sha256": "54faa732a26467ee4a556f58dfad3843e6e82617403261b07567f0739c9fab34"
+  },
+  "holdout": {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200100&length=16",
+    "response_sha256": "8c09136e7747d041f85ee739ba21e984e5cb0e511f4552f1c02c285e86b15351",
+    "indices": [
+      200100,
+      200101,
+      200102,
+      200103,
+      200104,
+      200105,
+      200106,
+      200107
+    ],
+    "text_sha256": [
+      "153d970dc8f36a01b2254129e04a5c21161d187b93324a4384c56daa493a09a3",
+      "28e8d3399aee1e49219416195b6816635b9488a9f69c309b53aed5ad464d5c9c",
+      "186f15c6ef7d36ab2cbdd2634d12f3ad3fb301288e1e271f1b1f35fb35b1913c",
+      "d482f47dbad699b0de85bfa1045461055d6507165b0eab1c401d8711c06015e7",
+      "40eaaecd4611b6d87094d56974bc2d09e329c5b71190433e2c4ebfce89c17c11",
+      "68cba002181d89626a9baa3b651f0cfc500ef9343e64208835d061d27677223d",
+      "62e2c205aebe997bfd622d61bcfcaaeb6cd8977ebf0c62ba18023b2f645400bb",
+      "9fbf9c68bbdda2bc7a1716a3f8dd40c2641ef9fa5b62bed21bb8a73f3d4fd31c"
+    ],
+    "token_sha256": "ff48600aacb3b86730716beca4d8303e7f7710a449d85f21e3a6a6dd81aa79d7"
+  },
+  "width": 512,
+  "probes": 32,
+  "rank": 24,
+  "epsilon": 0.125,
+  "calibration_token_forward_evaluations": 16384,
+  "evaluation_token_forward_evaluations_per_method": 8192,
+  "reference_token_forward_evaluations": 131072,
+  "diagnostic_token_forward_evaluations": 128,
+  "seeds": [
+    {
+      "seed": 0,
+      "state_error": 0.0,
+      "factored_score_max_abs_error": 7.62939453125e-06,
+      "covariance_min_eigenvalue": -2.864657471945975e-05,
+      "metrics": {
+        "hadamard": {
+          "relative_l2": 0.9690847992897034,
+          "cosine": 0.2467278689146042,
+          "one_minus_relative_squared_error": 0.06087464094161987
+        },
+        "weight_gram": {
+          "relative_l2": 0.9687384366989136,
+          "cosine": 0.24808451533317566,
+          "one_minus_relative_squared_error": 0.06154578924179077
+        },
+        "response_adaptive": {
+          "relative_l2": 0.9612155556678772,
+          "cosine": 0.27579832077026367,
+          "one_minus_relative_squared_error": 0.07606470584869385
+        }
+      },
+      "seconds": 1.394858808023855
+    },
+    {
+      "seed": 1,
+      "state_error": 0.0,
+      "factored_score_max_abs_error": 7.62939453125e-06,
+      "covariance_min_eigenvalue": -3.0210396289476193e-05,
+      "metrics": {
+        "hadamard": {
+          "relative_l2": 0.9678434729576111,
+          "cosine": 0.2515532374382019,
+          "one_minus_relative_squared_error": 0.06327903270721436
+        },
+        "weight_gram": {
+          "relative_l2": 0.9677555561065674,
+          "cosine": 0.251891165971756,
+          "one_minus_relative_squared_error": 0.0634492039680481
+        },
+        "response_adaptive": {
+          "relative_l2": 0.9600797891616821,
+          "cosine": 0.2797262668609619,
+          "one_minus_relative_squared_error": 0.07824677228927612
+        }
+      },
+      "seconds": 0.7551209049997851
+    },
+    {
+      "seed": 2,
+      "state_error": 0.0,
+      "factored_score_max_abs_error": 7.62939453125e-06,
+      "covariance_min_eigenvalue": -2.5228297090507112e-05,
+      "metrics": {
+        "hadamard": {
+          "relative_l2": 0.9681005477905273,
+          "cosine": 0.25056207180023193,
+          "one_minus_relative_squared_error": 0.06278133392333984
+        },
+        "weight_gram": {
+          "relative_l2": 0.9677861332893372,
+          "cosine": 0.2517736256122589,
+          "one_minus_relative_squared_error": 0.06338995695114136
+        },
+        "response_adaptive": {
+          "relative_l2": 0.9616647362709045,
+          "cosine": 0.274228036403656,
+          "one_minus_relative_squared_error": 0.07520097494125366
+        }
+      },
+      "seconds": 0.5802325030090287
+    }
+  ],
+  "boundary": "Initialization-only FP32 readout diagnostic; no training or autodiff; not official Noise data or score.",
+  "execution": {
+    "code_commit": "0601322c5a459fc98c7fdba0f3536ee4f1eb7401",
+    "code_sha256": "080635d1c5394db216c5194c1a0fccf7adabf7657299643db0b94f5d0401df7c",
+    "raw_result_sha256": "6e531784b2431c0409630eecde30aa46299212efad0ae03bbefb04cdafba0c0e",
+    "capture_id": "1dbb84bd87d748c6b1aba5c421bca094",
+    "capture_receipt_sha256": "2c054fc9cb21547446905b70a5477ffd810333afce20a4af0bb2ae90862c41dd",
+    "independent_execution_attested": false,
+    "command": "PYTHONPATH=<isolated tokenizers 0.22.2 dependency directory> SCT_FP32_DIAGNOSTIC=1 python3 -u experiments/sct/credit_screen.py"
+  },
+  "recovery": {
+    "colab_A100": "Service Unavailable; capture 9be4f834eac7403bb49c1e15a655bca3",
+    "colab_L4": "Service Unavailable; capture b344c77d75724e18b3d80eafa717b677",
+    "chad_adapter": "KeyError on missing weight suffix normalization; repaired",
+    "chad_frame": "orthogonality assertion failure; repaired with FP64 QR and replay",
+    "first_success": "8c2e97a1fbfc445eaaa02e5c56ef76a5"
+  },
+  "claim": "Positive exploratory concentration signal only; acquisition cost is not amortized, held-out documents are shared across model seeds, no claim of generalization across corpora, training gain, novelty, or Noise compliance."
+}
