@@ -88,13 +88,14 @@ def frame(h,rng):
 
 
 def top(c):
-    return torch.linalg.eigh((c+c.T)/2).eigenvectors[:,-R:]
+    return torch.linalg.eigh((c.double()+c.double().T)/2).eigenvectors[:,-R:]
 
 
 def hybrid(q,rng):
-    z = torch.randn((D,K-R),device="cuda",generator=rng)
+    q = torch.linalg.qr(q.double(),mode="reduced").Q
+    z = torch.randn((D,K-R),device="cuda",generator=rng,dtype=torch.float64)
     z -= q@(q.T@z)
-    return torch.cat((q,torch.linalg.qr(z,mode="reduced").Q),1).T
+    return torch.linalg.qr(torch.cat((q,z),1),mode="reduced").Q.T.float().contiguous()
 
 
 def score(h,y,w,u):
@@ -206,7 +207,8 @@ def run():
         est = {n:[] for n in ("hadamard","weight_gram","response_adaptive")}
         for j in range(0,128,16):
             for n,u in (("hadamard",frame(h,rng)),("weight_gram",hybrid(weight,rng)),("response_adaptive",hybrid(adaptive,rng))):
-                assert torch.allclose(u@u.T,torch.eye(K,device="cuda"),atol=3e-5)
+                orth_error = float((u.double()@u.double().T-torch.eye(K,device="cuda",dtype=torch.float64)).abs().max())
+                assert orth_error < 3e-5,(n,orth_error)
                 est[n].append(score(hh[j:j+16],yh[j:j+16],w,u)@u)
         row = dict(seed=seed,state_error=state_error,covariance_min_eigenvalue=float(torch.linalg.eigvalsh(c)[0]),
                    metrics={n:metrics(torch.cat(v),ref) for n,v in est.items()},seconds=time.perf_counter()-start)
