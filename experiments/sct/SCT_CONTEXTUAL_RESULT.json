@@ -5241,5 +5241,29 @@
       ],
       "boundary": "FP32 nonofficial FineWeb excerpts; common trained readout and final attention writer; train penultimate MLP output writer using complete causal suffix loss. Not full-model training or official Noise evidence."
     }
-  ]
+  ],
+  "execution": {
+    "script": "contextual_screen.py",
+    "rows": [
+      {
+        "seed": 0,
+        "raw_sha256": "8a99441d24ff5f50b7c97836bde5ea5a6b2137dfb88e3d723196c112d4572ee8",
+        "capture_id": "440104051f914393bf0ee4dd7b8a40ef",
+        "receipt_sha256": "1a839308ab770cfb42e7820cb0a275bc36495dbe363691821cf0669c1764b217"
+      },
+      {
+        "seed": 1,
+        "raw_sha256": "6610f661640dbe03927c488248199315ba7a28c93dfca61569e55d89f81b815e",
+        "capture_id": "52420e55f6774b4a91b00ab0fa7c3b76",
+        "receipt_sha256": "9b949168ce67723a43b7e17cddd9a26c81ed10616b987bc65b1c89be70e32990"
+      },
+      {
+        "seed": 2,
+        "raw_sha256": "ef9a0628582e6b238e1da131fd716eb46c6b43517ec8696e83c27574d8283fc3",
+        "capture_id": "52420e55f6774b4a91b00ab0fa7c3b76",
+        "receipt_sha256": "9b949168ce67723a43b7e17cddd9a26c81ed10616b987bc65b1c89be70e32990"
+      }
+    ],
+    "independent_execution_attested": false
+  }
 }
