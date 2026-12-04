@@ -4,6 +4,7 @@ import hashlib
 import importlib.util
 import json
 import math
+import os
 import pathlib
 import sys
 import time
@@ -131,8 +132,11 @@ def metrics(est,ref):
 
 @torch.inference_mode()
 def run():
-    if not torch.cuda.is_available() or not torch.cuda.is_bf16_supported():
-        raise RuntimeError("BF16 CUDA GPU required")
+    if not torch.cuda.is_available():
+        raise RuntimeError("CUDA GPU required")
+    fp32 = os.environ.get("SCT_FP32_DIAGNOSTIC") == "1"
+    if not fp32 and torch.cuda.get_device_capability()[0] < 8:
+        raise RuntimeError("Native BF16 GPU required; explicitly select SCT_FP32_DIAGNOSTIC=1 for FP32 research")
     torch.set_float32_matmul_precision("highest")
     m,t,f = [source(p) for p in ("utils/model.py","tokenizer/tokenizer.json","train/speedrun/shared_frame.py")]
     assert sha(t.read_bytes()) == "a15168ae52f4a1b1c80b270a5e18a2ce3e038b5e3772a1ad3982044602da0ae7"
@@ -145,7 +149,7 @@ def run():
     h = hadamard()
     assert torch.allclose(h@h.T,torch.eye(D,device="cuda"),atol=2e-5)
     report = dict(experiment="SCT-WP00",source=SOURCE,source_sha256={str(p.relative_to(ROOT)):sha(p.read_bytes()) for p in (m,t,f)},
-                  gpu=torch.cuda.get_device_name(),torch=str(torch.__version__),calibration=ci,holdout=hi,
+                  gpu=torch.cuda.get_device_name(),torch=str(torch.__version__),fp32_diagnostic=fp32,calibration=ci,holdout=hi,
                   width=D,probes=K,rank=R,epsilon=EPS,
                   calibration_token_forward_evaluations=2*2*K*128,
                   evaluation_token_forward_evaluations_per_method=2*K*128,
@@ -156,6 +160,8 @@ def run():
         torch.manual_seed(seed)
         model = src.GPT(src.GPTConfig()).cuda().eval()
         model.init_weights()
+        if fp32:
+            model.float()
         model.requires_grad_(False)
         w = model.lm_head.weight.float()
         hc,yc = state(model,cal,src)
@@ -164,7 +170,7 @@ def run():
         src.attention = lambda q,k,v,window: F.scaled_dot_product_attention(q.transpose(1,2),k.transpose(1,2),v.transpose(1,2),is_causal=True).transpose(1,2)
         capture = {}
         hook = model.transformer.h[-1].register_forward_hook(lambda m,a,o: capture.update(h=o.float()))
-        with torch.autocast("cuda",dtype=torch.bfloat16):
+        with torch.autocast("cuda",dtype=torch.bfloat16,enabled=not fp32):
             model(held[:1,:-1])
         hook.remove()
         state_error = float((capture["h"].reshape(-1,D)-hh[:16]).abs().max())
@@ -179,7 +185,20 @@ def run():
         c /= len(hc)
         adaptive = top(c)
         weights = {n:p.to(torch.bfloat16) for n,p in model.named_parameters()}
-        weight = top(fs._weight_gram(weights))
+        if fp32:
+            # Same weight-Gram formula, FP32 fallback for pre-Ampere hardware.
+            def gram(i):
+                wi = weights[f"transformer.h.{i}.mlp.c_fc"].float()
+                wo = weights[f"transformer.h.{i}.mlp.c_proj"].float()
+                a = wi * wo.square().sum(0).sqrt()[:,None]
+                return a.T@a
+            gm = gram(4)+0.35*gram(5)
+            q = weights["transformer.h.5.attn.c_q"].float()
+            gq = q.T@q
+            g = gm/gm.trace().clamp_min(1e-12)+0.5*gq/gq.trace().clamp_min(1e-12)
+            weight = top(g/g.trace().clamp_min(1e-12))
+        else:
+            weight = top(fs._weight_gram(weights))
         ref = score(hh,yh,w,h)@h
         est = {n:[] for n in ("hadamard","weight_gram","response_adaptive")}
         for j in range(0,128,16):
