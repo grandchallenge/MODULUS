@@ -35,3 +35,14 @@ Use PyTorch 2.11.0+cu130 and tokenizers 0.22.2 in a CUDA environment. Run from r
 SCT_FP32_DIAGNOSTIC=1 python experiments/sct/credit_screen.py
 ```
 Native BF16 accelerator mode omits the environment override. The script checks source/tokenizer identity, records document and token hashes, caches source/rows locally, and writes per-seed and final JSON. Only the evidence subset is checked in; raw token excerpts remain local. Exact source commit, script identity, execution capture and failure recovery are in SCT_WP00_RESULT.json. This is internal research evidence, not independent certification.
+
+## Follow-up: acquisition amortization at initialization
+
+Freeze the WP00 acquisition recipe and reuse each acquired frame across 12 new groups (96 disjoint documents, 1,536 predictions per seed). None of the previous calibration or holdout documents were reused as new evaluation documents. Across three seeds, all 36 group/seed comparisons favor SCT over the weight-Gram comparator before cost accounting. Mean metric: Hadamard 0.062524; weight-Gram 0.063129; SCT 0.075770. Charge the two calibration blocks by multiplying SCT's metric by 12/14: 0.064946, or +2.88% versus weight-Gram. This is an acquisition-count-normalized proxy, not elapsed-time, training-loss or throughput evidence. Basis computation, the full reference and diagnostic checks are not included in the proxy; the reference is for research only and contributes no learning signal. Three model seeds share the same documents. No checkpoint drift was tested.
+
+Replay from repository root with the same CUDA dependency environment:
+```bash
+python experiments/sct/amortization_screen.py
+```
+
+See SCT_WP00_AMORTIZATION_RESULT.json for every group, source hashes and exact executed script hash. The prior result remains immutable. The next test is persistence under actual forward-only checkpoint evolution.
