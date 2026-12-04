@@ -1,0 +1,37 @@
+# Spectral Credit Transport (SCT)
+
+Research custody: MODULUS issue #40. This is a new response-adaptive investigation, not a reopening of the stopped PS-DUST static-estimator campaign. Source: [Noise](https://github.com/qlabs-eng/noise/tree/4ff75316901c3d5c81795b8283b31bcce2bbb2fe).
+
+## Mathematical mechanism
+
+Let g denote a local loss derivative for analysis only. A unit probe u measures the central forward loss difference s(u) = (L(h+epsilon u)-L(h-epsilon u))/(2 epsilon). In the small-step limit this is the inner product of u and g. No derivative is evaluated by the algorithm.
+
+For a randomized rank-k orthogonal frame U with E[U^T U]=(k/d)I, the rescaled sketch z=(d/k) U^T s has expectation g in the directional-linear limit. Two conditionally independent sketches z1,z2 of the same response satisfy E[(z1 z2^T+z2 z1^T)/2 | g] = gg^T in that limit. This avoids the same-sketch self-noise term. Finite-radius bias and finite-sample indefinite covariance remain; negative eigenvalues are retained in evidence, not interpreted as negative physical energy.
+
+SCT learns the top 24 directions of the symmetrized cross moment on calibration documents; eight orthogonal exploratory directions complete each rank-32 frame. Compare randomized Hadamard rank 32 and the source weight-Gram top 24 plus eight exploratory directions, with identical evaluation budgets. The weight-Gram comparator uses the source formula, not the complete champion training recipe. Reference is a full 512-direction finite-difference readout, not an exact gradient. The metric 1-relative squared error is an approximate captured-energy metric; it can be negative and is not a speedup.
+
+## Executed result
+
+On CHAD RTX 2080, three source-initialization model seeds, 128 calibration and 128 disjoint held-out next-token examples drawn from FineWeb dataset-server rows, source tokenizer hash verified. FP32 diagnostic explicitly selected on pre-Ampere hardware; source initialized weights and rotary buffers cast to FP32 after source initialization. All writers are zero at this checkpoint; the identity path was checked against the source forward with equivalent short-context causal SDPA. The factored forward scorer was checked against literal perturbed RMS/linear/softcap/cross-entropy on each seed: max difference 7.63e-6 in directional scores. No autograd and no parameter update.
+
+| Seed | Hadamard | Weight-Gram | SCT |
+|---|---:|---:|---:|
+| 0 | 0.060875 | 0.061546 | 0.076065 |
+| 1 | 0.063279 | 0.063449 | 0.078247 |
+| 2 | 0.062781 | 0.063390 | 0.075201 |
+
+Mean SCT metric 0.07650 versus weight-Gram 0.06279, approximately 21.8% relative improvement. Same holdout documents across seeds; this is not independent corpus replication.
+
+## Cost and limitation
+
+Per seed: 16,384 calibration token-direction forwards; 8,192 held-out token-direction forwards per method; 131,072 reference token-direction forwards used only for measurement, plus separate diagnostic checks. These are logical token-direction evaluations, not full-model calls or elapsed training time. The acquisition cost is twice one evaluation block. Assuming unchanged gain and equal per-probe cost, more than nine equivalent evaluation blocks would be needed to break even by this metric; this is an illustrative arithmetic threshold, not evidence of actual amortization. No official Noise split, epoch, training loss or competition score was produced.
+
+Next substantive test: freeze the basis construction and measure per-block and cumulative concentration on at least 12 fresh disjoint evaluation groups, including all calibration costs. Then test persistence at independently frozen post-initialization checkpoints, under the official Noise train split and no validation tuning. Only proceed to a training candidate if the gain survives cost accounting and changes in checkpoint and layer. Do not alter the prior PS-DUST disposition.
+
+## Replay
+
+Use PyTorch 2.11.0+cu130 and tokenizers 0.22.2 in a CUDA environment. Run from repository root:
+```bash
+SCT_FP32_DIAGNOSTIC=1 python experiments/sct/credit_screen.py
+```
+Native BF16 accelerator mode omits the environment override. The script checks source/tokenizer identity, records document and token hashes, caches source/rows locally, and writes per-seed and final JSON. Only the evidence subset is checked in; raw token excerpts remain local. Exact source commit, script identity, execution capture and failure recovery are in SCT_WP00_RESULT.json. This is internal research evidence, not independent certification.
