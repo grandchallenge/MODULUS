@@ -157,7 +157,7 @@ def run():
                   width=D,probes=K,rank=R,epsilon=EPS,
                   calibration_token_forward_evaluations=2*2*K*128,
                   evaluation_token_forward_evaluations_per_method=2*K*128,
-                  reference_token_forward_evaluations=2*D*128,seeds=[],
+                  reference_token_forward_evaluations=2*D*128,diagnostic_token_forward_evaluations=2*2*8*4,seeds=[],
                   boundary="Initialization-only FP32 readout diagnostic; no training or autodiff; not official Noise data or score.")
     for seed in (0,1,2):
         start = time.perf_counter()
@@ -203,6 +203,18 @@ def run():
             weight = top(g/g.trace().clamp_min(1e-12))
         else:
             weight = top(fs._weight_gram(weights))
+        # Independent literal forward implementation checks the factored scorer.
+        test_u = h[:4]
+        test_h,test_y = hh[:8],yh[:8]
+        direct = []
+        for sign in (-1,1):
+            x = test_h[:,None,:]+sign*EPS*test_u[None,:,:]
+            logits = 15*torch.tanh(F.linear(F.rms_norm(x,(D,)),w)/15)
+            target = test_y[:,None].expand(-1,4)
+            direct.append(F.cross_entropy(logits.reshape(-1,w.shape[0]),target.reshape(-1),reduction="none").reshape(8,4))
+        direct = (direct[1]-direct[0])/(2*EPS)
+        factor_error = float((direct-score(test_h,test_y,w,test_u)).abs().max())
+        assert factor_error < 2e-5,factor_error
         ref = score(hh,yh,w,h)@h
         est = {n:[] for n in ("hadamard","weight_gram","response_adaptive")}
         for j in range(0,128,16):
@@ -210,7 +222,7 @@ def run():
                 orth_error = float((u.double()@u.double().T-torch.eye(K,device="cuda",dtype=torch.float64)).abs().max())
                 assert orth_error < 3e-5,(n,orth_error)
                 est[n].append(score(hh[j:j+16],yh[j:j+16],w,u)@u)
-        row = dict(seed=seed,state_error=state_error,covariance_min_eigenvalue=float(torch.linalg.eigvalsh(c)[0]),
+        row = dict(seed=seed,state_error=state_error,factored_score_max_abs_error=factor_error,covariance_min_eigenvalue=float(torch.linalg.eigvalsh(c)[0]),
                    metrics={n:metrics(torch.cat(v),ref) for n,v in est.items()},seconds=time.perf_counter()-start)
         report["seeds"].append(row)
         print("SCT_SEED",json.dumps(row),flush=True)
