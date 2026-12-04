@@ -1,0 +1,915 @@
+{
+  "experiment": "SCT-WP00-AMORTIZATION",
+  "base": "475d139790f700c65638f3632990b7e31b5026a8",
+  "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+  "implementation_sha256": "080635d1c5394db216c5194c1a0fccf7adabf7657299643db0b94f5d0401df7c",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.11.0+cu130",
+  "calibration": {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200000&length=16",
+    "response_sha256": "201785640c8552c7d6da7a6a5317077d0fe1f2d394425c33a6c4f508166352ad",
+    "indices": [
+      200000,
+      200001,
+      200002,
+      200003,
+      200004,
+      200005,
+      200006,
+      200007
+    ],
+    "text_sha256": [
+      "06dfece73598c90189565fad38dc198d1bb750a52631641df4750fda8b07d817",
+      "7a2b7cc983d5d6dab69b34b24e70fff1d842c4ae95cd16b708b933bd01aeb699",
+      "d8e8d45bf3876b3c0b2e4ca59c1bc6f9e6382f84ce71bfe2a4dd3b9f43720170",
+      "199f879169f8f19bab9211f94491e72b4c52a6414f45d27158dd90ab7664ebc7",
+      "81f4d4b7cd2fae008483257077e0bcbdef3788faa267c584c3ecf02c1eea3aae",
+      "6203ce700e5d1a6fc3d34f9548547251fc39a8ef223b5ba2b189c2c23068a5ee",
+      "271c08aa92cb7942f93c7268a5afc8a673f66ff6fd7839519df1d71929947905",
+      "b6d6e0d860d7de0b514823750ade2dcd4424c1bccf1a079c39abb1a93c1280ba"
+    ],
+    "token_sha256": "54faa732a26467ee4a556f58dfad3843e6e82617403261b07567f0739c9fab34"
+  },
+  "heldout_groups": [
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200200&length=16",
+      "response_sha256": "9b330a6fd4a7d957bbd60ad643f65971e64f707bdaa2819118d3767934cd96a8",
+      "indices": [
+        200200,
+        200201,
+        200202,
+        200203,
+        200204,
+        200205,
+        200206,
+        200207
+      ],
+      "text_sha256": [
+        "a0b151f26913d631a5f6e7d2e88d79967651e923097337db930805343d7db1f6",
+        "a3369b51b979f3c1203d10083e4228d2dffd1ec76d778ea7facd52033bd54e7b",
+        "bd9a6b1c2444dbeae409be180d7884e5acccb5a230d770a8544ad43cb5a5fa73",
+        "d3c74abffdf68f11a05cc73486f1148ee2c6775e15e54eef6555cc6fb295a56f",
+        "39a9965dc9bd1ac010cf3e4db161baf1c31c88e988bb47a1d33a788b3468cddd",
+        "db8d3ca3d480b5d49f792ae1e6dfd2e7b081b73a5abb3b2cc098a048487ce7d4",
+        "5b69606d8ba7a4260b53eb84771a590422793a1b9e53378347af711a0814c406",
+        "fbb487d37827e7bd361b6bee8cbfa27f83695106c94106e10ae22aec236a2ef3"
+      ],
+      "token_sha256": "769963a5b4ec933cdc45e770d2cd68eb35ac5aee9ecc6557903b855d933c5553"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200300&length=16",
+      "response_sha256": "4ad34d35d49f26647bc5cea58d9ead8ae2246428ec2baa96c2cc4c1c20d9735e",
+      "indices": [
+        200300,
+        200301,
+        200302,
+        200303,
+        200304,
+        200305,
+        200306,
+        200307
+      ],
+      "text_sha256": [
+        "59162a0622ea81e29d8fab6e626049527239e77ce941522fbd7086f4e3f8d03a",
+        "af4c4c4d56b0197abcbf8549498450c202e080149930c6d23e5c36824840ea33",
+        "21c5bbcb6a3a39d92f9cc97045e979d46f5b076b4484916472fba9ce794bdc90",
+        "908421d729c800f6ad8fcb9461e0c77c474fd710c650b142cf73e652e2b6df91",
+        "428c747b1b49d97670cbca106924f42aea2a0d86af0ebd4995aa86b78be6663a",
+        "0e132efac97591a8b15110873279f833ebb86050cd5040d06e8859be10a50160",
+        "b029b7243575f73ad826e87965c5a12d0c05cd792797084096ccbbe686efafc3",
+        "248f57b0e17e835e507721d3d70802faad8ff3c19559352d77c3f414b6d29ee0"
+      ],
+      "token_sha256": "305a11164b8f45bce535755eb922729a39aa1b16be34c03174b55913d052ea3a"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200400&length=16",
+      "response_sha256": "10f1ba9c4e73f4437e936cda05f10f78ff4d57eeaa123c6bccf64aa34e3febf9",
+      "indices": [
+        200400,
+        200401,
+        200402,
+        200403,
+        200404,
+        200405,
+        200406,
+        200407
+      ],
+      "text_sha256": [
+        "b7c600a119090a24ba09a176c872365784b2840cc0dd7a156f68bc0fbcaffe59",
+        "ec571ba2d5f1f67514637f26df349e403df05c47136ca35d991b146a5db623d2",
+        "274fefaea68dfcfc419bb219346a885c7771e7514736fdd5fde98d05f8da7e3a",
+        "482473234e5fba834125c1660baf893b45276d4cb8e779898177af4a36290f83",
+        "bc305dc90d145c8a04f90e8b5719d5d8ed7c2ac70415d993f3929be472b7c552",
+        "c4f94e709ba1de33edfe1f410605c1d702c2901dcd690c9aa5054d9a8f893bc2",
+        "3eafdf8c0e7101dee97c76fec736c0c096a5a30641a26529c93632745eb9b380",
+        "1b3c5af9fdcb3aed90b2f5251ece749c69f658bd83145b1f9470ee6afb965bbf"
+      ],
+      "token_sha256": "2d7aae5a81f17f4db559540758302a478d2609071cd57a92d7b434d8cac46924"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200500&length=16",
+      "response_sha256": "dd01e1652afc2e1a1f505afb11e162c32e0a55f355940f4173544bdb7b0c1f9b",
+      "indices": [
+        200500,
+        200501,
+        200502,
+        200503,
+        200504,
+        200505,
+        200506,
+        200507
+      ],
+      "text_sha256": [
+        "30d4377ad2b2c227715241b877979a29fae61d7f163257f6efa5e64fc964737f",
+        "940f564ad640ae120d8f03db5a4b65350429607afee6f73f9d0af6cd6d74af48",
+        "0e69b74302de62d812e3244d282f45163497fc5ed1d933b6adeee2693d337f44",
+        "80442631669b49c33eb8ed80cac57ff40fd584edcb6a2f3291980e7bd189ecb2",
+        "fe87fcd977f8435c7a413328e4ac8986912caba1211b9539755422031129f9e0",
+        "ff75c1c79faf79f1f9d0c96d4ff901d77fbcea727c977b4105bc8ea1b18379d1",
+        "d295eca606ce58862943b44042166ae300bbe3a7f2a6b4a5ea59e1a58c95bce9",
+        "c9a98712189b7ebc150d0f553a98738726de04883348e63d05359defc32a74ed"
+      ],
+      "token_sha256": "731209c51ecf63586846314a94fdac269e7b55a7e12a2ab800d0558414fd82a0"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200600&length=16",
+      "response_sha256": "4398fc857c84981597e0ff9d6336c174b5e83391936b7f92a5e597cfc7c35756",
+      "indices": [
+        200600,
+        200601,
+        200602,
+        200603,
+        200604,
+        200605,
+        200606,
+        200607
+      ],
+      "text_sha256": [
+        "7f0ff9e5bd1f14fea9820f7aead92b6260713877748fc66dc1fb05010156094e",
+        "f3b8daf8b32b876435198ba4e0c70fa6982ded754c02ecac5319fdd5605b1394",
+        "059251bc2f18fb0823b671b6096b0bbc303505a33dd81704260a989e06888307",
+        "fa26465167d4d60d8b322be3633d04131bb18c618ac0094078d25350ae232319",
+        "95f7afd7120065d5f1012ef8f56b040fec69dac8ff629a825264aedc9175f8a0",
+        "e29121221b3f4e65e6ad32c4de2fa74a530e76a4898729ab20364472aa0ebea4",
+        "967c079df9e174cc44d2857b43b0eb10e9a43276484834f1c74bf22992a516ce",
+        "243f06e71a8f95122851e0e3f6066585aa32a1b70fda7b7e7e97967029c90c15"
+      ],
+      "token_sha256": "a0bd0c5ebadfaa5d460a0263106c288236c58ab4604d2c98ae4ddc70c211034a"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200700&length=16",
+      "response_sha256": "ed902276eb2a631aa5e88dc6632b95355ff24a02fdd71d46a1a32ffd19cfe8c2",
+      "indices": [
+        200700,
+        200701,
+        200702,
+        200703,
+        200704,
+        200705,
+        200706,
+        200707
+      ],
+      "text_sha256": [
+        "626e20e70d8ae428eefda0616b8156994a4908229919a4576f222b6c3911576d",
+        "afb2ddc5b1e727aea2c8652624fe0f9ad00770163f76d74917481524e079f49a",
+        "9a3ff95de2fa8f0ef2a75a479463e24ae236eba51f269b7fd45111256f2fbf5e",
+        "9ba5336a534f51cb7465d105d8abbc3ea87a3b22498a0d5b90525726fb8bb605",
+        "27b1da8e6129401dbcd465efe6393ee72bac4b3bb30a1055aac373dfb7d4a5f2",
+        "aa28222aa3687f20e28241e1630486136f82018700ccb99d387d6a67cb63f811",
+        "558598f8cb60bf797a5502c675c79b5076ef5526cf40a2751ab0da637c18cbd2",
+        "c0f988656aa7d60428f10e8fdce52eaacf98f9d0e5e8ce843817af9bd8d7ade1"
+      ],
+      "token_sha256": "1febd937eaba9d3926e10121f856593393ee930d8bc08a91f36308c55a210aaa"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200800&length=16",
+      "response_sha256": "ffaaec9711ce96de30587c8ec70df4d722ebd369125fffb98406f1d46e9f691b",
+      "indices": [
+        200800,
+        200801,
+        200802,
+        200803,
+        200804,
+        200805,
+        200806,
+        200807
+      ],
+      "text_sha256": [
+        "b65cd4f1729e0a48a80d0505fb6a8a577624030f5bd941d4ff2b1cdd948492fe",
+        "4454511bd164b914c9a27f79b5cf4f50add7123f67caba6ecad3b27e0a04d37e",
+        "3a196f9186bfe17f7463408f0aeeb83a8d97a8abc0a85783df159e42b4e45fcb",
+        "ffb857e34435b9b82421afdf44fce09318a114141a5f3c0a53d2ba2fd1628e1c",
+        "1a278fabfda1896ee0fdf4790e029abb5c72116f9cd4296588bcd48b1aef8001",
+        "b0f91a578e291ce0be2b028e0768512bd16b632ac1f55e23b0f29c07a64c5bb9",
+        "1adc2df3cb4a526259bba8386c1b34cf40978ca5e246917dce6ca99a49c5c5dd",
+        "613bf9df1c35a090d6aa0582e30bc855d633b7fd2480bfd87bb98eda48b07142"
+      ],
+      "token_sha256": "112849c34079d8bdb452bf0f11459838794e8818236d777cc78be9b3b5c63d77"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200900&length=16",
+      "response_sha256": "57baff4654c3748ed88aa3993da04ce14b52e450bdce785fd1f3725acc9e652e",
+      "indices": [
+        200900,
+        200901,
+        200902,
+        200903,
+        200904,
+        200905,
+        200906,
+        200907
+      ],
+      "text_sha256": [
+        "23d0cce34c814e175c40b881f808451ce27a0bf7c49313622ec5a5a0bfb60c04",
+        "725b08c70a93a206c05daf0cbee762d1b7a23822671fb922bdd13b47d95a0500",
+        "50995a9696c47b99a87e71b184560c9cc7b74a3aae511eb0d68baf22d3c048be",
+        "db42a15c51bfe4e8d8c8f324c33fcd715967b9d26ee9d31836d93cfa64a05ac7",
+        "e85c5b67aa242132827721c79fca86e7a7185218cb32ff34b13ceba407eeefc4",
+        "7559478dcd6645526a127f79cb29bb80e66bb78b369d4e8c489fafefbf2e8f48",
+        "f6af4f535794e26058ea1dc25326381098277e6ac9191e16c5fd64d4902fa296",
+        "ff80f8b29d1c0f86be1b091a93e5bbdfc52d4e6eae1d25319e2dbd37fc91bf37"
+      ],
+      "token_sha256": "be744e67f6eb55a1b78b6bac71a13d4ecd543e0c3161236ad051bc695a72e090"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201000&length=16",
+      "response_sha256": "028c77e9e052840702d3efd898033b85aa14084281fc31449de90105df6a7229",
+      "indices": [
+        201000,
+        201001,
+        201002,
+        201003,
+        201004,
+        201005,
+        201006,
+        201007
+      ],
+      "text_sha256": [
+        "74b057dcbc9d68c65cb5a9bd07c54feb077349e03575718d7413638acd8d0e07",
+        "9c508bc26631b9ec47c619c146569d40b580253d3741956d2799e2f1818129c6",
+        "98a0e8f93e6ed06e5fcb1749345fd4dad4204013994d586edac104a5b060037a",
+        "cfa4f021b462c8e970611e7e081dc47fe0b1496db845f03d04cb1173bcd89dac",
+        "62e843f28529956ed96494cc380101720e621c39aef71483dd29c401cbd09bac",
+        "de78f347b2662409f9dfea226227375df75faf35353aa33730306b7a3b963ba3",
+        "70eef2142d747627421908125c17d5d39ab9ee5e6035bcb594c7d5e214a99a63",
+        "918695c45349d00449d78ccbbbcf8eaf5ff5a846d1c65ec5f518fa3ea4a09622"
+      ],
+      "token_sha256": "4b0a184591c2b37f97792ba0574b3611d10edb1c99f81f234c0c3b2d0b0578ae"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201100&length=16",
+      "response_sha256": "c53fd66de95de90fbe703df410490f46ec5cc54321d5ddcc33cc41ec46adf363",
+      "indices": [
+        201100,
+        201101,
+        201102,
+        201103,
+        201104,
+        201105,
+        201106,
+        201107
+      ],
+      "text_sha256": [
+        "2e6e0bb73ee938bafc938047375002de9f98c42421255fe679b7fbb77aa8097b",
+        "05345aeb907f59e2fb1919f06ddd18ac16ed6ec4c4084f7c14fb1392846cbfff",
+        "b4c351893f0c447317b221b8bfc3c63884b18a7be590757e8033e1c8e0c5c17d",
+        "b97ff313d26ce68cf758834d1de8d336b4b4ccda3a23e721ca6454421ac81781",
+        "de08f42806368ced62c38fb725f52220cdf4a55f82c2d89496c02b58bbb38d2a",
+        "bbf4132f3f963ee5e591a8a4badbc62097277db7f40e21b4a53bab7800eff3aa",
+        "c295e22772aa96dc6e7eab71f7d9f2da59a1dcef5c552c9a961383bb011bf558",
+        "4f27026f93a47bac705dfd48d5767b222d46e8b4deced6e8c3f28d12725860be"
+      ],
+      "token_sha256": "4ab48c7ffe72a11eddad4706f95e03ab14204e2f65b589a71cb14e9f9db92692"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201200&length=16",
+      "response_sha256": "a17965c31c482e31394e1f16eb20be47f2e64b740fb162820ffb8d753afff6e0",
+      "indices": [
+        201200,
+        201201,
+        201202,
+        201203,
+        201204,
+        201205,
+        201206,
+        201207
+      ],
+      "text_sha256": [
+        "24063108a2208766cc7b5cad8070a37aad748b0f7eb6f30c5de2ae1c4be560c9",
+        "b3603aab74ed55782242f5234b79f748612b71ec23fb5b75b2c613d777980568",
+        "9abe8d5292af57f34f226830cb22488863b723d2d82b4b789d40a54dabd59b40",
+        "87a4b8c0adffd188a4dbcafdd55a6667ec000678d888de2c8b0161c82ed2a084",
+        "dc94de0a998bdc1b2880fb87c9af778094faf18638497cfde046202ec03f40f3",
+        "e66b2daf824eeef2e49b02aca50f9e5312b1b9d4fa00ef946e5bebef9bf742cd",
+        "1394c2775c5ae94472b099660670287d0b60eece9b2e4245622168ace841fd40",
+        "04e1b656d65e2a48ce34aa2a9dcde7eb5c3f7544185e8f1558c37b758d2b48a0"
+      ],
+      "token_sha256": "30ea783a4fb6ccba176392ca4f0b23dc54bec366de74d05ae6ac502b6540a5bb"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201300&length=16",
+      "response_sha256": "36e69fc84ce4db427c2db7519fa38bb889bdf625017a877261536eab62cce69c",
+      "indices": [
+        201300,
+        201301,
+        201302,
+        201303,
+        201304,
+        201305,
+        201306,
+        201307
+      ],
+      "text_sha256": [
+        "67a5509b3ff411d1b1fe7ccba0a07d7ac7af104bccbc8b8da42fe3a415e0b43b",
+        "a9e44b9088d3342faec9b662304f5f4aba2c58a18f5a6203ab46735881af50ac",
+        "c7383784db552d5649badd50801846bda301c89b100a1f0c2229a24912b16dfc",
+        "8301a0a71854f35b5967abdad7ea48e98893f61da5d0084576212dfeb6f60f47",
+        "3c9e8e1af612c4e14c4df2bd87dd71a6d6767d52d3fdfe4c4e7a1e46b58796cc",
+        "28ebb86ed80e2b93208f7b7780d3f5eabb6a21d42f6fadd9803f9759209760bd",
+        "7bc1a66050d2a8ec426c6258749c9ad2ce417ad4d97942047656fc04ce156dd3",
+        "f1c31367bf14d04bac2fd1d93501b89067fae1c4aa05f33061068270687bf232"
+      ],
+      "token_sha256": "fbff81fed94f0f9e60d47c8e6581d96b6d524e13748d9b7f63001ff5ec426e26"
+    }
+  ],
+  "offsets": [
+    200200,
+    200300,
+    200400,
+    200500,
+    200600,
+    200700,
+    200800,
+    200900,
+    201000,
+    201100,
+    201200,
+    201300
+  ],
+  "calibration_forwards": 16384,
+  "forwards_per_group": 8192,
+  "reference_forwards_per_group": 131072,
+  "seeds": [
+    {
+      "seed": 0,
+      "groups": [
+        {
+          "offset": 200200,
+          "reference_energy": 0.02029585838317871,
+          "errors": {
+            "hadamard": 0.019061364931985736,
+            "weight_gram": 0.019009419484063983,
+            "response_adaptive": 0.01868772250600159
+          },
+          "metric": {
+            "hadamard": 0.06082489480790465,
+            "weight_gram": 0.06338430604053358,
+            "response_adaptive": 0.07923468161908087
+          }
+        },
+        {
+          "offset": 200300,
+          "reference_energy": 0.019991332665085793,
+          "errors": {
+            "hadamard": 0.018712942022830248,
+            "weight_gram": 0.018700100481510162,
+            "response_adaptive": 0.01846401230432093
+          },
+          "metric": {
+            "hadamard": 0.06394724472211966,
+            "weight_gram": 0.06458960016361115,
+            "response_adaptive": 0.07639912687923378
+          }
+        },
+        {
+          "offset": 200400,
+          "reference_energy": 0.020122233778238297,
+          "errors": {
+            "hadamard": 0.018838981166481972,
+            "weight_gram": 0.01885503064841032,
+            "response_adaptive": 0.018722656648606062
+          },
+          "metric": {
+            "hadamard": 0.063772870641436,
+            "weight_gram": 0.06297527122453106,
+            "response_adaptive": 0.06955376550419778
+          }
+        },
+        {
+          "offset": 200500,
+          "reference_energy": 0.020072709769010544,
+          "errors": {
+            "hadamard": 0.018838220741599798,
+            "weight_gram": 0.018824094906449318,
+            "response_adaptive": 0.018587736412882805
+          },
+          "metric": {
+            "hadamard": 0.06150086568364699,
+            "weight_gram": 0.06220459902672992,
+            "response_adaptive": 0.07397971540545711
+          }
+        },
+        {
+          "offset": 200600,
+          "reference_energy": 0.020141642540693283,
+          "errors": {
+            "hadamard": 0.018936233362182975,
+            "weight_gram": 0.018894426757469773,
+            "response_adaptive": 0.018525453517213464
+          },
+          "metric": {
+            "hadamard": 0.059846617577238415,
+            "weight_gram": 0.06192224793502765,
+            "response_adaptive": 0.08024117299344091
+          }
+        },
+        {
+          "offset": 200700,
+          "reference_energy": 0.02015906199812889,
+          "errors": {
+            "hadamard": 0.01887957565486431,
+            "weight_gram": 0.01886511966586113,
+            "response_adaptive": 0.018572296481579542
+          },
+          "metric": {
+            "hadamard": 0.06346953758976182,
+            "weight_gram": 0.06418663390131252,
+            "response_adaptive": 0.07871226928597308
+          }
+        },
+        {
+          "offset": 200800,
+          "reference_energy": 0.020281316712498665,
+          "errors": {
+            "hadamard": 0.01900165411643684,
+            "weight_gram": 0.018992542987689376,
+            "response_adaptive": 0.018780754879117012
+          },
+          "metric": {
+            "hadamard": 0.06309563694517006,
+            "weight_gram": 0.06354487448120483,
+            "response_adaptive": 0.07398739710311364
+          }
+        },
+        {
+          "offset": 200900,
+          "reference_energy": 0.020386552438139915,
+          "errors": {
+            "hadamard": 0.01911052316427231,
+            "weight_gram": 0.019116611685603857,
+            "response_adaptive": 0.018833610229194164
+          },
+          "metric": {
+            "hadamard": 0.06259171469720226,
+            "weight_gram": 0.06229306089833053,
+            "response_adaptive": 0.07617483209375064
+          }
+        },
+        {
+          "offset": 201000,
+          "reference_energy": 0.01995721459388733,
+          "errors": {
+            "hadamard": 0.018741301959380507,
+            "weight_gram": 0.01869897427968681,
+            "response_adaptive": 0.018500192323699594
+          },
+          "metric": {
+            "hadamard": 0.060925968841325284,
+            "weight_gram": 0.06304689004977204,
+            "response_adaptive": 0.07300729584949217
+          }
+        },
+        {
+          "offset": 201100,
+          "reference_energy": 0.020026639103889465,
+          "errors": {
+            "hadamard": 0.018787553533911705,
+            "weight_gram": 0.018838478019461036,
+            "response_adaptive": 0.01848758989945054
+          },
+          "metric": {
+            "hadamard": 0.0618718679429896,
+            "weight_gram": 0.05932903061091621,
+            "response_adaptive": 0.07685009933294396
+          }
+        },
+        {
+          "offset": 201200,
+          "reference_energy": 0.020297568291425705,
+          "errors": {
+            "hadamard": 0.018998754443600774,
+            "weight_gram": 0.01903210347518325,
+            "response_adaptive": 0.018842330435290933
+          },
+          "metric": {
+            "hadamard": 0.06398864283528927,
+            "weight_gram": 0.062345636584310804,
+            "response_adaptive": 0.0716951821637426
+          }
+        },
+        {
+          "offset": 201300,
+          "reference_energy": 0.02007090300321579,
+          "errors": {
+            "hadamard": 0.018833661219105124,
+            "weight_gram": 0.018809166038408875,
+            "response_adaptive": 0.01853801147080958
+          },
+          "metric": {
+            "hadamard": 0.061643553551747665,
+            "weight_gram": 0.06286398597037501,
+            "response_adaptive": 0.07637381996019854
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.06229147234667198,
+        "weight_gram": 0.06272446065717963,
+        "response_adaptive": 0.07551876385387535
+      },
+      "cost_adjusted": {
+        "hadamard": 0.06229147234667198,
+        "weight_gram": 0.06272446065717963,
+        "response_adaptive": 0.06473036901760744
+      },
+      "seconds": 4.0083746910095215
+    },
+    {
+      "seed": 1,
+      "groups": [
+        {
+          "offset": 200200,
+          "reference_energy": 0.020053179934620857,
+          "errors": {
+            "hadamard": 0.01881330064497888,
+            "weight_gram": 0.01874686940573156,
+            "response_adaptive": 0.018472755793482065
+          },
+          "metric": {
+            "hadamard": 0.06182955988448413,
+            "weight_gram": 0.06514231324648989,
+            "response_adaptive": 0.07881164714481348
+          }
+        },
+        {
+          "offset": 200300,
+          "reference_energy": 0.02016102708876133,
+          "errors": {
+            "hadamard": 0.01891545159742236,
+            "weight_gram": 0.018874430330470204,
+            "response_adaptive": 0.018605249701067805
+          },
+          "metric": {
+            "hadamard": 0.06178135101228588,
+            "weight_gram": 0.06381603241872202,
+            "response_adaptive": 0.07716756596000929
+          }
+        },
+        {
+          "offset": 200400,
+          "reference_energy": 0.020123887807130814,
+          "errors": {
+            "hadamard": 0.018797317519783974,
+            "weight_gram": 0.018810476874932647,
+            "response_adaptive": 0.018643477465957403
+          },
+          "metric": {
+            "hadamard": 0.06592017904595826,
+            "weight_gram": 0.06526626190654694,
+            "response_adaptive": 0.07356482779877327
+          }
+        },
+        {
+          "offset": 200500,
+          "reference_energy": 0.0201689712703228,
+          "errors": {
+            "hadamard": 0.018880059709772468,
+            "weight_gram": 0.01889376458711922,
+            "response_adaptive": 0.0186976355034858
+          },
+          "metric": {
+            "hadamard": 0.0639056669413216,
+            "weight_gram": 0.0632261638985997,
+            "response_adaptive": 0.07295046173237241
+          }
+        },
+        {
+          "offset": 200600,
+          "reference_energy": 0.020057398825883865,
+          "errors": {
+            "hadamard": 0.018799360608682036,
+            "weight_gram": 0.018727601505815983,
+            "response_adaptive": 0.018455213401466608
+          },
+          "metric": {
+            "hadamard": 0.06272190268153532,
+            "weight_gram": 0.06629959007205821,
+            "response_adaptive": 0.07988002025216023
+          }
+        },
+        {
+          "offset": 200700,
+          "reference_energy": 0.020065974444150925,
+          "errors": {
+            "hadamard": 0.018857008079066873,
+            "weight_gram": 0.018809902016073465,
+            "response_adaptive": 0.018401429522782564
+          },
+          "metric": {
+            "hadamard": 0.06024957165419176,
+            "weight_gram": 0.06259713085818241,
+            "response_adaptive": 0.08295360516885153
+          }
+        },
+        {
+          "offset": 200800,
+          "reference_energy": 0.019929684698581696,
+          "errors": {
+            "hadamard": 0.018717024009674788,
+            "weight_gram": 0.018656510626897216,
+            "response_adaptive": 0.018415394006296992
+          },
+          "metric": {
+            "hadamard": 0.06084695805514717,
+            "weight_gram": 0.06388330226694883,
+            "response_adaptive": 0.07598166830970832
+          }
+        },
+        {
+          "offset": 200900,
+          "reference_energy": 0.02000773511826992,
+          "errors": {
+            "hadamard": 0.018781002378091216,
+            "weight_gram": 0.01873291051015258,
+            "response_adaptive": 0.018437986029312015
+          },
+          "metric": {
+            "hadamard": 0.06131292387305354,
+            "weight_gram": 0.06371658763881005,
+            "response_adaptive": 0.07845711069637762
+          }
+        },
+        {
+          "offset": 201000,
+          "reference_energy": 0.020028607919812202,
+          "errors": {
+            "hadamard": 0.018744050059467554,
+            "weight_gram": 0.018750338815152645,
+            "response_adaptive": 0.018524333368986845
+          },
+          "metric": {
+            "hadamard": 0.06413615292124075,
+            "weight_gram": 0.06382216426510101,
+            "response_adaptive": 0.07510629579689043
+          }
+        },
+        {
+          "offset": 201100,
+          "reference_energy": 0.0200410857796669,
+          "errors": {
+            "hadamard": 0.018728771014139056,
+            "weight_gram": 0.018748395843431354,
+            "response_adaptive": 0.0184398521669209
+          },
+          "metric": {
+            "hadamard": 0.06548122092562869,
+            "weight_gram": 0.06450199108209353,
+            "response_adaptive": 0.07989754798467885
+          }
+        },
+        {
+          "offset": 201200,
+          "reference_energy": 0.020139161497354507,
+          "errors": {
+            "hadamard": 0.018852262292057276,
+            "weight_gram": 0.018889453494921327,
+            "response_adaptive": 0.01864708261564374
+          },
+          "metric": {
+            "hadamard": 0.0639003369363853,
+            "weight_gram": 0.06205362634374545,
+            "response_adaptive": 0.07408843123417863
+          }
+        },
+        {
+          "offset": 201300,
+          "reference_energy": 0.019982866942882538,
+          "errors": {
+            "hadamard": 0.01875068200752139,
+            "weight_gram": 0.01875085779465735,
+            "response_adaptive": 0.01841360586695373
+          },
+          "metric": {
+            "hadamard": 0.06166206975621302,
+            "weight_gram": 0.06165327286353184,
+            "response_adaptive": 0.07853032702535934
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.06281490989225669,
+        "weight_gram": 0.06383160095789453,
+        "response_adaptive": 0.07727861039838702
+      },
+      "cost_adjusted": {
+        "hadamard": 0.06281490989225669,
+        "weight_gram": 0.06383160095789453,
+        "response_adaptive": 0.06623880891290315
+      },
+      "seconds": 3.3984369930112734
+    },
+    {
+      "seed": 2,
+      "groups": [
+        {
+          "offset": 200200,
+          "reference_energy": 0.020143527537584305,
+          "errors": {
+            "hadamard": 0.018849602434784174,
+            "weight_gram": 0.018879716284573078,
+            "response_adaptive": 0.01858992618508637
+          },
+          "metric": {
+            "hadamard": 0.06423527857203226,
+            "weight_gram": 0.06274031450813045,
+            "response_adaptive": 0.0771265782320989
+          }
+        },
+        {
+          "offset": 200300,
+          "reference_energy": 0.020336085930466652,
+          "errors": {
+            "hadamard": 0.019056208431720734,
+            "weight_gram": 0.019102046499028802,
+            "response_adaptive": 0.018826597603037953
+          },
+          "metric": {
+            "hadamard": 0.06293627510830202,
+            "weight_gram": 0.06068224906490316,
+            "response_adaptive": 0.07422708246758769
+          }
+        },
+        {
+          "offset": 200400,
+          "reference_energy": 0.020192114636301994,
+          "errors": {
+            "hadamard": 0.01896397303789854,
+            "weight_gram": 0.018905762350186706,
+            "response_adaptive": 0.018732234369963408
+          },
+          "metric": {
+            "hadamard": 0.06082283210672068,
+            "weight_gram": 0.06370567467969135,
+            "response_adaptive": 0.07229952348398272
+          }
+        },
+        {
+          "offset": 200500,
+          "reference_energy": 0.02030717208981514,
+          "errors": {
+            "hadamard": 0.01904940907843411,
+            "weight_gram": 0.01905026938766241,
+            "response_adaptive": 0.018803559243679047
+          },
+          "metric": {
+            "hadamard": 0.06193688642702977,
+            "weight_gram": 0.06189452162978004,
+            "response_adaptive": 0.0740434384209614
+          }
+        },
+        {
+          "offset": 200600,
+          "reference_energy": 0.020396500825881958,
+          "errors": {
+            "hadamard": 0.019105912651866674,
+            "weight_gram": 0.019087189342826605,
+            "response_adaptive": 0.018837714567780495
+          },
+          "metric": {
+            "hadamard": 0.06327497961697448,
+            "weight_gram": 0.064192946340772,
+            "response_adaptive": 0.07642419998451178
+          }
+        },
+        {
+          "offset": 200700,
+          "reference_energy": 0.020466972142457962,
+          "errors": {
+            "hadamard": 0.019206034718081355,
+            "weight_gram": 0.01919248141348362,
+            "response_adaptive": 0.018971185432747006
+          },
+          "metric": {
+            "hadamard": 0.06160840087141373,
+            "weight_gram": 0.062270604567368326,
+            "response_adaptive": 0.07308295038952062
+          }
+        },
+        {
+          "offset": 200800,
+          "reference_energy": 0.020514458417892456,
+          "errors": {
+            "hadamard": 0.019161087460815907,
+            "weight_gram": 0.019259497290477157,
+            "response_adaptive": 0.01901912153698504
+          },
+          "metric": {
+            "hadamard": 0.06597156646826985,
+            "weight_gram": 0.061174470310205065,
+            "response_adaptive": 0.07289185268489473
+          }
+        },
+        {
+          "offset": 200900,
+          "reference_energy": 0.020332327112555504,
+          "errors": {
+            "hadamard": 0.019066092558205128,
+            "weight_gram": 0.01905527524650097,
+            "response_adaptive": 0.01878226804547012
+          },
+          "metric": {
+            "hadamard": 0.062276912393783856,
+            "weight_gram": 0.06280893765799866,
+            "response_adaptive": 0.07623618577964952
+          }
+        },
+        {
+          "offset": 201000,
+          "reference_energy": 0.020222915336489677,
+          "errors": {
+            "hadamard": 0.018985982052981853,
+            "weight_gram": 0.01898609846830368,
+            "response_adaptive": 0.018773475661873817
+          },
+          "metric": {
+            "hadamard": 0.06116493408227519,
+            "weight_gram": 0.06115917747795341,
+            "response_adaptive": 0.07167313171709377
+          }
+        },
+        {
+          "offset": 201100,
+          "reference_energy": 0.020398912951350212,
+          "errors": {
+            "hadamard": 0.01915912260301411,
+            "weight_gram": 0.019091523718088865,
+            "response_adaptive": 0.01887121587060392
+          },
+          "metric": {
+            "hadamard": 0.06077727530348809,
+            "weight_gram": 0.06409112271714512,
+            "response_adaptive": 0.0748911025008896
+          }
+        },
+        {
+          "offset": 201200,
+          "reference_energy": 0.02024247497320175,
+          "errors": {
+            "hadamard": 0.018970960984006524,
+            "weight_gram": 0.01894413772970438,
+            "response_adaptive": 0.018748342292383313
+          },
+          "metric": {
+            "hadamard": 0.06281415641508936,
+            "weight_gram": 0.06413925398036513,
+            "response_adaptive": 0.07381175882872348
+          }
+        },
+        {
+          "offset": 201300,
+          "reference_energy": 0.020301610231399536,
+          "errors": {
+            "hadamard": 0.019048334565013647,
+            "weight_gram": 0.018979112152010202,
+            "response_adaptive": 0.018729096744209528
+          },
+          "metric": {
+            "hadamard": 0.06173282080095832,
+            "weight_gram": 0.0651425214214727,
+            "response_adaptive": 0.07745757451090629
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.06246477250632543,
+        "weight_gram": 0.06283224771679863,
+        "response_adaptive": 0.07451284268453795
+      },
+      "cost_adjusted": {
+        "hadamard": 0.06246477250632543,
+        "weight_gram": 0.06283224771679863,
+        "response_adaptive": 0.0638681508724611
+      },
+      "seconds": 3.4022656929446384
+    }
+  ],
+  "metric": "sum(reference energy - squared error) / sum(reference energy)",
+  "boundary": "Source initialization only, FP32 diagnostic; logical token-direction costs, not elapsed time or training.",
+  "execution": {
+    "capture_id": "23b065fbddfe46d082526b31ec5df5e0",
+    "receipt_sha256": "acbee414942d5fda9fb68e407fe570dfc990e988b09899ce8a1edd57525c901f",
+    "raw_result_sha256": "d6d1e2ae3d9024b9f34b75977abf178da9029e5e67eb300b96658384f82bb08c",
+    "script_sha256": "26102d3c002094553268afa85f90467be42c53140ea7ed1e7f90f71d73e9bda8",
+    "independent_execution_attested": false
+  }
+}
