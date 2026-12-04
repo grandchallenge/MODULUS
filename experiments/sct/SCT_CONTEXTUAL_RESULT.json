@@ -1,0 +1,5269 @@
+{
+  "seeds": [
+    {
+      "experiment": "SCT-WP03-contextual",
+      "base": "2fa24f2a309365e4749eb90ffe3c160244aa83f7",
+      "seed": 0,
+      "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+      "gpu": "NVIDIA GeForce RTX 2080",
+      "torch": "2.11.0+cu130",
+      "script_sha256": "1247e2aee03c7cadffb91fca3d43567fd9bbd5631243ae2e679b36615c9b87fc",
+      "anchor": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209000&length=64",
+          "raw_sha256": "56d91d05db8c3fd67115581243a95fed4077d900253ad08a6dfe725d5f2bdb38",
+          "indices": [
+            209000,
+            209001,
+            209002,
+            209003,
+            209004,
+            209005,
+            209006,
+            209007,
+            209008,
+            209009,
+            209010,
+            209011,
+            209012,
+            209013,
+            209014,
+            209015,
+            209016,
+            209017,
+            209018,
+            209019,
+            209020,
+            209021,
+            209022,
+            209023,
+            209024,
+            209025,
+            209026,
+            209027,
+            209028,
+            209029,
+            209030,
+            209031
+          ],
+          "text_sha256": [
+            "3d9864ace8558afa9c09ef3ca7b69ae8e01eee2aa0aaabf3c6ad5d381576d37b",
+            "cdcfd94da1705dd133212bc23694b29daa6634746746bcc117ea30b11591a2e9",
+            "479249e7fa33c2327f866b72e28a7a0e955600baf5cb8cae8d8d8deb48715f9e",
+            "4267be25fddab18f9b1b28de9892e907be5830fa171423df7c0629628b05a9e4",
+            "10dc54e6f136ca746a6e9f7291784f177ae2d92f136ffcf8013dd1bb79895ec3",
+            "14a115f57dd9be890a74cf4208b9cd567da061e00b6c335aabec88faf290af51",
+            "30a8771219f0093bec5a7b16da2e32448faa519db5a7308e4a8a584e28cf3ad1",
+            "8de758c3c1bbcbb2b76e567ab7bc4c40705d930f0226d4474bd6031554e1e2e3",
+            "1706bbacd07aa56e6b04b5297473ea41a948c7db1db44483a20050577b3b2daa",
+            "096f5245c38ef34332025d95087d942faabef56f6e50d11f2a50db2b0c7bf6c0",
+            "ab5f6cb92eb433badfb04b8bad9c2a948e85ec9d7b5cbce699018b345416e409",
+            "ff389ffdf3cef25b96ba0ba7c0830b8b2952cd5cd9836a696ac106bb4290cdf5",
+            "ceef778261045d22b2a264d896c3eaeb351be8618d9ebb51b7c8111d925b7a06",
+            "6d44f5c684e538c9830122fe5dadb37accb7aecf7488dab1e5e14e3c7202d120",
+            "4d28f1bbb167f05c481c512c7ee4058869d8c0189d17d1e2fe84229489f49b14",
+            "dddbf6e0a87932257f754b4f913492ca0eb1cc71b60867c2d4a1a9af88777014",
+            "ac779017589786d60e0ccf8d10afd1da79207d725ba6b002907eb0ecc0aca197",
+            "e83d72a7a204ac1fe39499b9111483ec6417b3647ec74722c433f2d26a682a79",
+            "a4fa2db75b46d0d103666b7781b1120598a7f7c7c6c877b40a8fb53eaca6aeaf",
+            "3c49dacab3f603c3d613e7b0fbff67c18b4d1fbddcdf49c05bb2e242ba7be939",
+            "e532115f87785203d86405a9a7708da0a037319110a402c00875acc3a4e785a3",
+            "5e1874cdfe48dc62eb393fb57b5df8d472021da3123d8fdbea97d9edb50d1e57",
+            "c8dbcf617d3ff49538d09d59fc369cb61ae9b8e20bcdf62ad27d4efc34c5f0c4",
+            "6ad85f60cc0bbe94b8841cba35c0be7099ddba96aad4e7ee2471e970d7630c17",
+            "b8ab88bf595191388443293debedce8a5d572de3db94dc81eacb81b111bb44c0",
+            "2e5e31e09f75a631637d8d77675318c256167010e6b594c55cd5119d407e5501",
+            "a9f58bfae31cd960c6e26fe50c3b90869b5393465e06df554b033df43701a323",
+            "eaa1de6f661c3815a2d3d062bad4f7724d95de5329494a7cea2e1b7963e3ba33",
+            "d12f5c80e37bffe0dad14ebfa1626d6ede7f6f985fad18b5c1e7505c8fa268fb",
+            "bb14342c9529437d034aa82ac7abcf304a0f181ff969a8478aede081091368cb",
+            "d5834e3ba840c9213cdbece652ce612742e93afc3a4242e964c15031fbe34802",
+            "cf74f7218d37bac0b4b46133aef3cd032d0345f88527a3dbdb5906e4f54c1f99"
+          ],
+          "token_sha256": "3fcd3247c267804f78deef7b4a9a97fc1150b6fd3b75b047ab83b50603adc8ce"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209100&length=64",
+          "raw_sha256": "7d31e258acc8c98dc6e21810ae1bb751d510c916b14e5c745832831311f45d7a",
+          "indices": [
+            209100,
+            209101,
+            209102,
+            209103,
+            209104,
+            209105,
+            209106,
+            209107,
+            209108,
+            209109,
+            209110,
+            209111,
+            209112,
+            209113,
+            209114,
+            209115,
+            209116,
+            209117,
+            209118,
+            209119,
+            209120,
+            209121,
+            209122,
+            209123,
+            209124,
+            209125,
+            209126,
+            209127,
+            209128,
+            209129,
+            209130,
+            209131
+          ],
+          "text_sha256": [
+            "e43bb5d958535b6a049f928211bd85665956809faaa159e1832e9e7da02b4d31",
+            "514c829dd086730b89065d2faf52042ca933a35ea5a15886b323fbcff5699cb5",
+            "68a009039439793c434df8c73c77a49f9a2892ec1461b0caeac88df3163c3e3c",
+            "0dc240aae7a08a5baed2d4a2f9775f8fbb455a9264c3d5f936814e8b794036c4",
+            "da7814a3d7a532fdb57e541747198dd99496c449d32404d318180885f983ce53",
+            "d2df742f99476336e6a53cb0bee1a291f4af59e1d323e41851f92ba5455666f2",
+            "b9aa2029dd8f59a9203e6488d8c6e84c56715736eb237e9941d5c2b0123a4b46",
+            "a9435485bda3f5ef5356c788abd6e11a4d40d26e2497d82a896e2fd8656233c9",
+            "6626006c169902d0fe914989b9a04cccc9e4daeecca003f24416434f2f9996c5",
+            "bae78658fcd686bcc107d6065cf4076e813ff03d11bee093c02530577b671d85",
+            "db2ef420f51e5b13aef4e8484e8b0d1fc80204e8a556a7d1f218f4a8d1c7c39d",
+            "5f4cd1c448e618980d90ce4a8b144b39befee8090a2410eff68d9781ba83d7a6",
+            "9a0e9e6ee9635183ca4421f36eb0a230faf855ed5c2f3bd724fad6d00c4c4eda",
+            "fb961999642d981e24f34d08c69da520881a953683f751750054f870adda2a48",
+            "487c3fc3ec3aebb769965425006e5704daf199b0dff1f151b8803a1af43d01bb",
+            "cd6255fff4fa508638abbf4923b2909993220e61b5051c01e91a0fc0e84559fc",
+            "fa48e23c49e00599f8f19050352cc1ec72ad9d8bae433ef4c07a3976f640fe69",
+            "12261cc4f8ad0f89d6390882e7d36e6c21da56fad16083c728cede03c6056dd8",
+            "5ca8aca8730cf1e252d6962ab49282dd4c1e1f996bd0835027fafca4407286c6",
+            "632448a4f87f3499b70cdab1c5a1bba54fbee4cb4730f7a02eb8d6661d5ec083",
+            "019a767bda91e6e2d97176a25ba979a4b78aa1865058a52090631160fe517043",
+            "524005d9fd04a7697ff141289fd0b6d21a8b315011610a9ab0292326f044b505",
+            "00a451ef4f7146d1b6307a0304ab0490c943eb8537530b84463609f7459e60bd",
+            "f23514175ca487e3d3671c0a902f8bd8ea3b8e70d12d1e3d324260f51bfd791e",
+            "bcb3c4ba795c78843e60ef4fbe3abf7d7ee518833bfcf74a18fd3ff2556b0e76",
+            "2b160d6182510c19f54d8e38ca4d9756728a3c11315c51915ab8d6debc77f22b",
+            "66266571691ab8f5a6ddc818aab6f58490321eb21b5c501c01f08e5e5fd4d0cb",
+            "6817960d4265e29d088e5e4bf24cf1a0bf8763b4e52abc2fdf72deb6545c753d",
+            "631736cac7d6a5b10a9b1f4e2815831edc47fb12fbbb241dc95d293c58fc82bf",
+            "317535088f72ae818a2544d8fa7e255a810fa613aa6882d5b6217d6b24910bc5",
+            "98c14b104aa277d97c62e0a9ddba972d10efa81ab5f0c245a1db42f0c12ae117",
+            "892aefe0e797a459014dd40cfc1d75879742208df319e623edffe58491763b84"
+          ],
+          "token_sha256": "2678cc1ad7222994aead859b93161ccde0c1d43925548d4058b21b85c5d93cb1"
+        }
+      ],
+      "train": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210000&length=64",
+          "raw_sha256": "868cee73b35d487a18755dc111a1c76242db0921c3b6a32236e6ec60d754d25d",
+          "indices": [
+            210000,
+            210001,
+            210002,
+            210003,
+            210004,
+            210005,
+            210006,
+            210007,
+            210008,
+            210009,
+            210010,
+            210011,
+            210012,
+            210013,
+            210014,
+            210015,
+            210016,
+            210017,
+            210018,
+            210019,
+            210020,
+            210021,
+            210022,
+            210023,
+            210024,
+            210025,
+            210026,
+            210027,
+            210028,
+            210029,
+            210030,
+            210031
+          ],
+          "text_sha256": [
+            "ccff61f2ef1209b7cc2a079dd67ad0cdf554f3f71b25280c022f233a69f80cae",
+            "707d241bc3510b277344bf9cfd6345898a054e6db34b1e3566006a92fffcc622",
+            "cc6e97a473ebe9787c7c40ea4007c16c548ce608c065f39f33f462de0ef97d22",
+            "aa89ee2e50770b0ec677717da9e17aaa413d9a5f99847ef6409e7d1f07cd9967",
+            "520b8bdc76fe9038bf955e1fa6691e816ad1aff08defa80c7d23fe4923d9dd79",
+            "b4e9ebf59045ffb4a85ea6bd4673739c7020e7c0a05746b93c25e45276bbe619",
+            "01f0ebd4a34019c5c3e94e225671be03dc084b08afd19ad90da67d283c6abf03",
+            "574d9340dec0ec653f882eea629a9c73e64ada78f0d40b03c12c35e236a97094",
+            "9de8936517f5fe7c16f07a2c614487d8df2461d31743205711b7a35d9a905e21",
+            "40959650849e4d2cb43550d54049a959c4f377a309f0ee30bc7f08273238eed0",
+            "c486b28ecf7ed328d2859180c8496561cfd6277ef05a02fcbdd165cfd78ce575",
+            "3794c5144faeef737409a408462571ce3048111f71f488e3309d65adace74a49",
+            "bbed04836908db6df57405673f9141f14dfd33912b3434adde4c54fc8abbe4fe",
+            "7bd95d31a56e9d5d0a2251104faaa49903586f56e4783d98681fd544008302f8",
+            "046986d45e77577436d36d13b6d2ec0ad63440be5b643d5e7fb4bef6572b045b",
+            "e5acaead2e23f76f2f1791ecca4777c81d991b71b2f2ecdeaf33e0e558983f7c",
+            "4783deec89f33440593843a47f9b5c4def3360ca20e3f5905d53c2eaa079be41",
+            "7a5f4c7ad0805f79e475f9b184cbf973b76440f4f1c5d1902a8a0b099a11ba99",
+            "e1f1476a68a2e5fffc231c8846ff1360336251fe0c2a2de688c20f751c0b3f39",
+            "6fb2b0e58da45631efbf7b40f727e81686db59e1d30f5822962bda911d0aed78",
+            "a1b420a78923ab722e6856f9158137aee369e6c5e155c467f41b59df534de614",
+            "7c8ab61ac63a9084ed4af8867a3073cf50af56266b50d08c9d96319021635bc2",
+            "6d49081a7ed6c9b03dfa740a21a5aeb9351eb885d2b6ed21dd1338226d61e5f1",
+            "6fbb5a939f66c559911941a2aeae4a0ec965b64bed5959d80b2bff27ad1997fb",
+            "79c8355de1b6deb1024289e2ba5cfe2475308887d80032afb8c36ce2298a4233",
+            "1c964a9c20e7598b154c83d0b4e92c531e246162e00a1ca57d397a92953ea0f2",
+            "c778b8092c57f9008d288fee0597dafe109eafb79dc54d3f09caeed4724a6668",
+            "065df168f7197bdfbdb6ae948b5c0980b13bdd8d70a2b0c68cf4519afa9e3064",
+            "e1eed16e88ca6070adda5b685b0b90e7350e7e274fd32a3aba7ec886058372a4",
+            "ced8469bdf4b455022facbe0d14dbf16a11353e8f8fd00ee23f450118f2db17f",
+            "148cb71fae240f55a89d92fcc855277860ff954fbaf0ba92831aaa17203cce4f",
+            "2cb7847f1fd64f9e60c2e1a9c169e046754e51e26c13616353611a0c7d303bcb"
+          ],
+          "token_sha256": "77213d83c89850caa5d4e16790908f0b8fbeaecdd6467b2f725774ba434f2bd4"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210100&length=64",
+          "raw_sha256": "f88d27a824e32c6159bdcef8105a5a3971033d3d68f5c60259c7902a6823980d",
+          "indices": [
+            210100,
+            210101,
+            210102,
+            210103,
+            210104,
+            210105,
+            210106,
+            210107,
+            210108,
+            210109,
+            210110,
+            210111,
+            210112,
+            210113,
+            210114,
+            210115,
+            210116,
+            210117,
+            210118,
+            210119,
+            210120,
+            210121,
+            210122,
+            210123,
+            210124,
+            210125,
+            210126,
+            210127,
+            210128,
+            210129,
+            210130,
+            210131
+          ],
+          "text_sha256": [
+            "c5270a73ab82247a7d8754fae192328145e49e2762550e9b57e0ace6e0151251",
+            "8c0bd59ca192bfb631d6bf21906fecc69bb05929106a759029b661439ef24bb5",
+            "b6a147db29da99990d8033e9757d764722486ec1713d091813a896099cdfb958",
+            "f0df01055ad8d9b68a5c3fbd238ef407832126e854df11219701411a9cd61280",
+            "68540118241e114a56e73270413f687620e4bbcb29792a44643be68fc6b32109",
+            "cedb50788ad338b9f59f5aa316f12949cfcb8f28c5f3db305ad0cb77d240aefd",
+            "b51acefc56c5b01a707809470af2dc8cbde31d6bb3c8c5b4025d1500bb03fc86",
+            "8e198cff96144ffaddb8d92eeba67ea6fb3e3a7e8a11fdd702b437b95310b709",
+            "3157075b018cdda4c27b7164fabfcca37dbf911d8480b3a2a41fe41e1fcc4022",
+            "a1e002db4ad123ffad9d1e5ec54b7f80fabbca67e2b152229e477c23567aaf25",
+            "da27582bfa41a29c97a627db6b0ff4d96a515076b9cba8df5bf513fdb48234ef",
+            "b9c26deb61d6e4e7fbc914715adf014d78f46c815803e3563975461d956f18ab",
+            "17f465625811e570e8059ee54125c122d98ef360fd25c19e87edfc0754e75a16",
+            "4be9b2d4f982a17619f9850912e619c8e3c7dacb60429b535c6e77d113a1c35d",
+            "6a26c4d097c21927f71aeaed1e395c5ef1636b7422a508e3eb9ee6cc15b7928f",
+            "3e76e10d6f374a21b2fbcdd5f5c6abf1ec07fe3ae4775995ddd471b288929be9",
+            "1c2e8848aa2a606a5b5b7268ea841b2ecc51e374d1222dbf3e02eb9a209a0c60",
+            "aa52b07c4760ec433a84ed32658aed2d9a4ff4fd0ea65b24395d482e7c803c87",
+            "630c38479d8dc4decc06f37d62fabf31fc382fd8789ea156a8f4990a2ae1720f",
+            "3601e972a73ea1f41123c77a35172c00bc561217abf63b72c3fc87bb6db60e00",
+            "51b7dd036c7794f0b9d08447d6741508f23526a5535a8278596b10ee0804eaf3",
+            "e51d44ee6fb51c191b05fe6b42aabcf4092da280d8cb5d0ef8c5e3037226f184",
+            "b83e1eb3ecb74510a59b5ac1ef3ecea3604be02abfc55946564b6a2430e6dd95",
+            "14777208dc4bb93c6417dada6232c380cb35e19c5e5e223c489f9d4c2d8047cf",
+            "59acf170e2664ac5743f3d8ebf3d1c732b9e7808555d7172e5070d2d16627a29",
+            "09f3ad5ce4dab3d24c9cb297f67fe4beb65a9e81b09c3d63051023598e41a0a4",
+            "663a14d826249efb1cb5e8d4575d9685c0c98f5ae01f3bd125f93b3640520933",
+            "c760c6ef7d8bffed78e781f384ba10c6650a055862a5590fdbcc3642f77250f2",
+            "9cede7abc51cb8bec9aa829d8d859e4b07d2f6e84071446b9a0348172297f8a7",
+            "ae0e5b3e35bf2c0bde17627ff97b999bb194a034de0b8d159abf296cfb1ea6ef",
+            "a6759e90aabf77b48e6da113090fe5816e27212b97e627163c63c95911f88f87",
+            "dca153d1d1b2a5779c5acf95b9e515cbfed27ae1cbdcea48370ff5aae8ed21a1"
+          ],
+          "token_sha256": "1d17116608a6ee541c76235d861fa53aca1a745de5dbb05160a2e4ce460b5f88"
+        }
+      ],
+      "holdout": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211000&length=16",
+          "raw_sha256": "b7b48f69cab0c0c30185e52795cb15dcd363d951e5c0c693ae7163cd576979a0",
+          "indices": [
+            211000,
+            211001,
+            211002,
+            211003,
+            211004,
+            211005,
+            211006,
+            211007
+          ],
+          "text_sha256": [
+            "74d20a81979cd7f12efda3470bced90cd91e366fe6f2b7a6680a78482ce52530",
+            "3608b9adcf18791420c9c4bd7c7c1b988a9ebd9e56b5d3b60ed74d806daa5cd4",
+            "cc8209415861259cedc95b07c30a44ee32167807c5c51e5643182a19ff4140ad",
+            "a95f55a397b3399e467509e3fdf9f417d058f7e873f40176c64c7ca37a24510c",
+            "b4efc8752528a58734bb91bbca433a37c6cd51e8638c75348faa72ca9a90a6ce",
+            "5c59fe4c6907c51d646a7e5117925e5c9d0326db47cca2051ffda9e129d97ed5",
+            "7b8a646ec4425fa9b717e818328a104e674944c2455e938ff32ba40324aae6f3",
+            "56536d6131b4eb35d1dc5a87d1bba5637e61a53b5ac8dcde9a4c49ce6895f1de"
+          ],
+          "token_sha256": "b2bda6a0232195161b8440d2a80b67bd1c80a92eaaf92310fe2d776696decda7"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211100&length=16",
+          "raw_sha256": "cd285c0705d9cc2a45c1808fe06ff613d29af77392fde75f5ac572530c82b622",
+          "indices": [
+            211100,
+            211101,
+            211102,
+            211103,
+            211104,
+            211105,
+            211106,
+            211107
+          ],
+          "text_sha256": [
+            "ff50f8a072197b09861740f7601ac92ba847d1fee18d235765765c5003efc2d4",
+            "c3d3baf61745b3e53fa87e12abcdf6ea435c170449b999b915f334245ff63507",
+            "3c30ae61042d65d065826876ea529bf8ad4bad4e8a2f644e4b43d90b6fe93a55",
+            "183cb3278da1845a35ba9b922dc746eef29446d7cc2f10cff9e0e987aa937b30",
+            "5f1b93d6886ff9e3efa763a7084e4132fe36b24b03fc41bf259a7ecedd1434dd",
+            "081bca1c9eb345b62496a8c49a3df0582cc7b1027b0b56854b72b9b4e554a221",
+            "1e37634902178cf61deb42ebed97250dd9af17c9f1c2815e6b9875f689fcf65d",
+            "1d6df7c98150bc92b51631b5ebdbd1b53df374d736ec0493d64db5fa7dcb7391"
+          ],
+          "token_sha256": "e73d9f2b3eae6e7de70b314b8b68b7447b8b39972c6bf60e715fd3780f9a7629"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211200&length=16",
+          "raw_sha256": "4676984211b779cd394c3cad8e719324291d758e47c08908e7e37feaeaf11900",
+          "indices": [
+            211200,
+            211201,
+            211202,
+            211203,
+            211204,
+            211205,
+            211206,
+            211207
+          ],
+          "text_sha256": [
+            "ecfcfcb09aacd0d881aecda51b4f24e2fc636d5d2384f029d9673106705289e0",
+            "05741260ca7979f80a4e14df65d5480851cbd348fc93df93eb6b90d778b1251a",
+            "98966ca59e11dc72a6c1e19c51f198dc80a21a04edeb2707e06e5884df6fc76b",
+            "0dfa6b2d60c54a64538fff0c26084c1cdb9c5f6c816550081218bdbb77f16192",
+            "936cacca741a8212737895c6dd41d0dd9a871de2531af8730d48683676dabe9c",
+            "0ed8035335d5ea31967d257c77826eb515c9fe524f6ed43dedcf0ba3a3c6ba80",
+            "a2b052216a03c726d1365955454332f094eb3d50ecbfef9ad71197e4a6cf0592",
+            "c6535022d05cdacee9c27f3dee8a0664ce1dc2205078d0b125f24b90adc0670a"
+          ],
+          "token_sha256": "576883838d0d0e7c7ebd2077a35647d373bb23007cb416ed4bb482c2e18247d6"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211300&length=16",
+          "raw_sha256": "bd726aab78b8ace1a969cc8fe7963a9e1e6e8a2f74e6db67759533dbc663c801",
+          "indices": [
+            211300,
+            211301,
+            211302,
+            211303,
+            211304,
+            211305,
+            211306,
+            211307
+          ],
+          "text_sha256": [
+            "75fea2b1f6c0d1265c5d3caf25761866bff400c4f1ff1157337dd17cbc7de04f",
+            "eb824d9fd87f383f6818aab385ef2d04f45f90a3d5470dde2411a477868fdc58",
+            "ca7bc733ada3f81dc66edbb8e1be680cc0209261ce6bc8f6d6f22013b6fe1787",
+            "b4da1161b5cc9f4a19eca43dbc3643b03a8b60d0686918f6ccff3e1da2c382cf",
+            "bf8e6482767728deade5b777df55d2e2fd3ce09977426764c5a5a2e95949fa1b",
+            "93c9f7b5c81bfda58ebacf0aed626d0335d3bc254e0f700031a47a7cee4bcf64",
+            "070fdc1a0ebdc8e29b5795e247348069b86b3909ee15446057eddd243c462d74",
+            "5e86eedb3af15f2286e427ac43dbf5783f2a3d90322e0a910f8837c9a2096af9"
+          ],
+          "token_sha256": "8952efbc76b534bbb882035063ab7ded3f05a5f8afb8323de8bb7070264d09f2"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211400&length=16",
+          "raw_sha256": "dc92baf38895e94883fc1918267e31caae533b4fba147de4a5e6752985239b16",
+          "indices": [
+            211400,
+            211401,
+            211402,
+            211403,
+            211404,
+            211405,
+            211406,
+            211407
+          ],
+          "text_sha256": [
+            "a769f0569f7658988572dcd15933c8ec4d58d779f358ff4702b00657f430f376",
+            "5a7ba0c9cadebb3189a6f40fdee9f4b1770bd7cbfdab1dc8bd4249bd30ed7a72",
+            "29e14c2830161b8510c30c1f82cd49998d6857fe3605e41ded41ae43fe4fe41f",
+            "2991b9aeee8d6ce5ee1a621f720f39c28986fd76036f8a7a72395ef34c73a330",
+            "cc1fdc55900fb262abafccf2926958aed4461ee795b73f503b5098ec68fa15a7",
+            "440f7b8c13ce95957ea202f7eb37b1b1fe514b39a79550b028dd3384b0f2ebfc",
+            "b27b15f52fa716a53886e1cbe5c371a01466778eda3772dfb13717653ca9631c",
+            "35d204fe33f038e2c783d2301c796e993637e2188fe0b04bd3171d25a0bd5c63"
+          ],
+          "token_sha256": "9fb3c12d0dd3ff770e9b1a0c34a0937183ed6eeba6934f1e950b3910e990d83c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211500&length=16",
+          "raw_sha256": "5a56d0dbdeb82d0edb2402f266b983290ba103c6a506df061ec8b4abb70fa920",
+          "indices": [
+            211500,
+            211501,
+            211502,
+            211503,
+            211504,
+            211505,
+            211506,
+            211507
+          ],
+          "text_sha256": [
+            "aaa3f70e56dd951a7246825b017a135ce814d7a7a62f62727c17e8050608af05",
+            "9cfed6d2895cddecbbda3aba3ee6f0db36a3132f6c1d75d2e534e5d12f41291d",
+            "8a9fbb6153f5e787871418db0448fad1703a0a241b51e85c1fef3cdcab5b1137",
+            "d1707aaea99518fca47b44b4e84faccef5e76fc403109b6b55366bbbd9e5c862",
+            "eba0fd919d24bc9e7a6c3166a44ed7adc841ed4ab1219afe3cd853f7244f0751",
+            "c935a2af26a3c642027023dbe5f3f97dceae87d6901a8de3eed3ba6feffdfe12",
+            "33fc2a11df9a292cd0b63683c0ecf3405771d9595fea0712ad7b075b641c773e",
+            "67c077dc9ea0c886b82aefcd34ca2889938ba8e147d8338888d5a5da5cc3bf6b"
+          ],
+          "token_sha256": "fdbb47ba82bdcc5191595065055d290f939190a7f123eced9e1fde4c045df22c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211600&length=16",
+          "raw_sha256": "3dd65230708db56638aa1ae143860780583db7f381af73dde7ae7b4b3b6a9ed7",
+          "indices": [
+            211600,
+            211601,
+            211602,
+            211603,
+            211604,
+            211605,
+            211606,
+            211607
+          ],
+          "text_sha256": [
+            "7848a757fc942becded485db7cdbfe6b5c5e20142da43d114ef20828420e4f69",
+            "88c897bf9eb70b87486f74c327891c1f616ac232ed653f2d90eb36c291b821b6",
+            "c5cd60bef895835fc34176aad66c3b530d90e4a544ddd73321362b561e1acc0f",
+            "dbf033fa10fa4b8b643c2e9f60a5b95f00f8c5bf65e6b990e291447ee2556b84",
+            "65d4e692dfc2a986009ac2626209fc30be9d6014a05185bca2599c73ebb77ed0",
+            "7c5e2f05de3b7872e6567586d73aab0b6b82fac50923c238ec244bf738a94790",
+            "538e0546f071de7ea9209de96defdda8d580df6ceb1719b88540b20731691a34",
+            "bcde4a03194fbbb5b86dcb1f1431a1cf5cde535327fc1be5a274a7f5e032ec12"
+          ],
+          "token_sha256": "a09a3edff681ce7a0e5a15b95a3b4a35f1ccd51e310f7dda8acfe1f9b46ce601"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211700&length=16",
+          "raw_sha256": "a25888f7f1b965934e2d6788b0e0ddcd11e78428fd8596bc26aedd6ea5c8661b",
+          "indices": [
+            211700,
+            211701,
+            211702,
+            211703,
+            211704,
+            211705,
+            211706,
+            211707
+          ],
+          "text_sha256": [
+            "f8136c841c84fbdfac71402859907fccc6ae79c520a92a8e1e3025d8e1b44f7f",
+            "75cc02768c3dfd7c933be7695c30b39eae83b2645d716820d16468437931478a",
+            "80e06649cbcfd9ccfd315b84671ab252fbb2c583debe333eccc7bc6d8c36c7af",
+            "95c2e8f110e87a5c7f9d43fca413a7872aa37d5acf37520689af2c461084e558",
+            "39e21979900d49aeb8592408fe445abdc0025e624c6e57d5efb9120bc8e7af4e",
+            "25dc5b0f5a2706e9f5e67d7b959a53fe68ee3a147ac24f9df4c3468bbf1d8f49",
+            "8db6acf7685744d8c0539308a76328e8de9e8311eafc6cd83ca280580c856a14",
+            "794035238643586fedb99bb02ee436fb47d9d88087906b123e29b90db5bd3cde"
+          ],
+          "token_sha256": "99e1ac85b13168e3750d95c528762a3770b5c188f79a21a2ba0c99b41c5e1ca9"
+        }
+      ],
+      "sequence_length": 16,
+      "anchor_tokens": 1024,
+      "train_tokens": 1024,
+      "sampled_positions_per_sequence": 2,
+      "probes": 32,
+      "refresh_every": 4,
+      "update_rms": 0.015,
+      "pre_anchor_loss": 8.228945910930634,
+      "anchor_loss": 8.228860557079315,
+      "anchor_writer_norm": 0.071363165974617,
+      "arms": [
+        {
+          "method": "hadamard",
+          "loss": 8.225713014602661,
+          "seconds": 0.8855208000168204,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 5.225228960625827e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  11,
+                  1
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  4,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.446498446166515e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  1,
+                  14
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.676016836427152e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  14,
+                  7
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 5.4424162954092026e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.589593688957393e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  6,
+                  14
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.535877451417036e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  14,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0360963642597198e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  12,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.1972588254138827e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  5,
+                  1
+                ],
+                [
+                  4,
+                  13
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  9,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.7711499822326005e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  2,
+                  14
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  14,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0648363968357444e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  7,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.569424057379365e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  14
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.9503204384818673e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  3,
+                  8
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  0,
+                  14
+                ],
+                [
+                  5,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.006142262369394e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  12,
+                  2
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  13
+                ],
+                [
+                  12,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.660250851884484e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  7,
+                  3
+                ],
+                [
+                  10,
+                  9
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.945227268151939e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  7,
+                  12
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  1,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 2.2213498596102e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "loss": 8.225752830505371,
+          "seconds": 0.7621994009241462,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.640605766326189e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  11,
+                  1
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  4,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.005939212627709e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  1,
+                  14
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.3598764780908823e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  14,
+                  7
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 5.093170329928398e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 3.255627234466374e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  6,
+                  14
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.892605597386137e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  14,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.66247171163559e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  12,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.3107637641951442e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  5,
+                  1
+                ],
+                [
+                  4,
+                  13
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  9,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.7562342691235244e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  2,
+                  14
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  14,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.3260432751849294e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  7,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.554508344270289e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  14
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.070373739115894e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  3,
+                  8
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  0,
+                  14
+                ],
+                [
+                  5,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.80249582324177e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  12,
+                  2
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  13
+                ],
+                [
+                  12,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.442860467359424e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  7,
+                  3
+                ],
+                [
+                  10,
+                  9
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.166052581742406e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  7,
+                  12
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  1,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.902662916108966e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "sct",
+          "loss": 8.226282835006714,
+          "seconds": 0.8327402990544215,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  6,
+                  0
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  7,
+                  2
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 5.1575625548139215e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  11,
+                  1
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  4,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 5.4358679335564375e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  1,
+                  14
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.5030309441499412e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  14,
+                  7
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.958120942115784e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  0,
+                  9
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  14,
+                  0
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 3.0042428988963366e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  6,
+                  14
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.29596649762243e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  10,
+                  2
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  14,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0910298442468047e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  1,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  12,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0906660463660955e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  5,
+                  1
+                ],
+                [
+                  4,
+                  13
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  9,
+                  7
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 2.2519088815897703e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  2,
+                  14
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  14,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.5796103980392218e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  7,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.459193299524486e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  7,
+                  14
+                ],
+                [
+                  7,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.2326275939121842e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  3,
+                  8
+                ],
+                [
+                  10,
+                  1
+                ],
+                [
+                  0,
+                  14
+                ],
+                [
+                  5,
+                  3
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 4.827234079129994e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  12,
+                  2
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  13
+                ],
+                [
+                  12,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.7739165388047695e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  7,
+                  3
+                ],
+                [
+                  10,
+                  9
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.183514880016446e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  7,
+                  12
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  1,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.9765138858929276e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        }
+      ],
+      "boundary": "FP32 nonofficial FineWeb excerpts; common trained readout and final attention writer; train penultimate MLP output writer using complete causal suffix loss. Not full-model training or official Noise evidence."
+    },
+    {
+      "experiment": "SCT-WP03-contextual",
+      "base": "2fa24f2a309365e4749eb90ffe3c160244aa83f7",
+      "seed": 1,
+      "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+      "gpu": "NVIDIA GeForce RTX 2080",
+      "torch": "2.11.0+cu130",
+      "script_sha256": "1247e2aee03c7cadffb91fca3d43567fd9bbd5631243ae2e679b36615c9b87fc",
+      "anchor": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209000&length=64",
+          "raw_sha256": "56d91d05db8c3fd67115581243a95fed4077d900253ad08a6dfe725d5f2bdb38",
+          "indices": [
+            209000,
+            209001,
+            209002,
+            209003,
+            209004,
+            209005,
+            209006,
+            209007,
+            209008,
+            209009,
+            209010,
+            209011,
+            209012,
+            209013,
+            209014,
+            209015,
+            209016,
+            209017,
+            209018,
+            209019,
+            209020,
+            209021,
+            209022,
+            209023,
+            209024,
+            209025,
+            209026,
+            209027,
+            209028,
+            209029,
+            209030,
+            209031
+          ],
+          "text_sha256": [
+            "3d9864ace8558afa9c09ef3ca7b69ae8e01eee2aa0aaabf3c6ad5d381576d37b",
+            "cdcfd94da1705dd133212bc23694b29daa6634746746bcc117ea30b11591a2e9",
+            "479249e7fa33c2327f866b72e28a7a0e955600baf5cb8cae8d8d8deb48715f9e",
+            "4267be25fddab18f9b1b28de9892e907be5830fa171423df7c0629628b05a9e4",
+            "10dc54e6f136ca746a6e9f7291784f177ae2d92f136ffcf8013dd1bb79895ec3",
+            "14a115f57dd9be890a74cf4208b9cd567da061e00b6c335aabec88faf290af51",
+            "30a8771219f0093bec5a7b16da2e32448faa519db5a7308e4a8a584e28cf3ad1",
+            "8de758c3c1bbcbb2b76e567ab7bc4c40705d930f0226d4474bd6031554e1e2e3",
+            "1706bbacd07aa56e6b04b5297473ea41a948c7db1db44483a20050577b3b2daa",
+            "096f5245c38ef34332025d95087d942faabef56f6e50d11f2a50db2b0c7bf6c0",
+            "ab5f6cb92eb433badfb04b8bad9c2a948e85ec9d7b5cbce699018b345416e409",
+            "ff389ffdf3cef25b96ba0ba7c0830b8b2952cd5cd9836a696ac106bb4290cdf5",
+            "ceef778261045d22b2a264d896c3eaeb351be8618d9ebb51b7c8111d925b7a06",
+            "6d44f5c684e538c9830122fe5dadb37accb7aecf7488dab1e5e14e3c7202d120",
+            "4d28f1bbb167f05c481c512c7ee4058869d8c0189d17d1e2fe84229489f49b14",
+            "dddbf6e0a87932257f754b4f913492ca0eb1cc71b60867c2d4a1a9af88777014",
+            "ac779017589786d60e0ccf8d10afd1da79207d725ba6b002907eb0ecc0aca197",
+            "e83d72a7a204ac1fe39499b9111483ec6417b3647ec74722c433f2d26a682a79",
+            "a4fa2db75b46d0d103666b7781b1120598a7f7c7c6c877b40a8fb53eaca6aeaf",
+            "3c49dacab3f603c3d613e7b0fbff67c18b4d1fbddcdf49c05bb2e242ba7be939",
+            "e532115f87785203d86405a9a7708da0a037319110a402c00875acc3a4e785a3",
+            "5e1874cdfe48dc62eb393fb57b5df8d472021da3123d8fdbea97d9edb50d1e57",
+            "c8dbcf617d3ff49538d09d59fc369cb61ae9b8e20bcdf62ad27d4efc34c5f0c4",
+            "6ad85f60cc0bbe94b8841cba35c0be7099ddba96aad4e7ee2471e970d7630c17",
+            "b8ab88bf595191388443293debedce8a5d572de3db94dc81eacb81b111bb44c0",
+            "2e5e31e09f75a631637d8d77675318c256167010e6b594c55cd5119d407e5501",
+            "a9f58bfae31cd960c6e26fe50c3b90869b5393465e06df554b033df43701a323",
+            "eaa1de6f661c3815a2d3d062bad4f7724d95de5329494a7cea2e1b7963e3ba33",
+            "d12f5c80e37bffe0dad14ebfa1626d6ede7f6f985fad18b5c1e7505c8fa268fb",
+            "bb14342c9529437d034aa82ac7abcf304a0f181ff969a8478aede081091368cb",
+            "d5834e3ba840c9213cdbece652ce612742e93afc3a4242e964c15031fbe34802",
+            "cf74f7218d37bac0b4b46133aef3cd032d0345f88527a3dbdb5906e4f54c1f99"
+          ],
+          "token_sha256": "3fcd3247c267804f78deef7b4a9a97fc1150b6fd3b75b047ab83b50603adc8ce"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209100&length=64",
+          "raw_sha256": "7d31e258acc8c98dc6e21810ae1bb751d510c916b14e5c745832831311f45d7a",
+          "indices": [
+            209100,
+            209101,
+            209102,
+            209103,
+            209104,
+            209105,
+            209106,
+            209107,
+            209108,
+            209109,
+            209110,
+            209111,
+            209112,
+            209113,
+            209114,
+            209115,
+            209116,
+            209117,
+            209118,
+            209119,
+            209120,
+            209121,
+            209122,
+            209123,
+            209124,
+            209125,
+            209126,
+            209127,
+            209128,
+            209129,
+            209130,
+            209131
+          ],
+          "text_sha256": [
+            "e43bb5d958535b6a049f928211bd85665956809faaa159e1832e9e7da02b4d31",
+            "514c829dd086730b89065d2faf52042ca933a35ea5a15886b323fbcff5699cb5",
+            "68a009039439793c434df8c73c77a49f9a2892ec1461b0caeac88df3163c3e3c",
+            "0dc240aae7a08a5baed2d4a2f9775f8fbb455a9264c3d5f936814e8b794036c4",
+            "da7814a3d7a532fdb57e541747198dd99496c449d32404d318180885f983ce53",
+            "d2df742f99476336e6a53cb0bee1a291f4af59e1d323e41851f92ba5455666f2",
+            "b9aa2029dd8f59a9203e6488d8c6e84c56715736eb237e9941d5c2b0123a4b46",
+            "a9435485bda3f5ef5356c788abd6e11a4d40d26e2497d82a896e2fd8656233c9",
+            "6626006c169902d0fe914989b9a04cccc9e4daeecca003f24416434f2f9996c5",
+            "bae78658fcd686bcc107d6065cf4076e813ff03d11bee093c02530577b671d85",
+            "db2ef420f51e5b13aef4e8484e8b0d1fc80204e8a556a7d1f218f4a8d1c7c39d",
+            "5f4cd1c448e618980d90ce4a8b144b39befee8090a2410eff68d9781ba83d7a6",
+            "9a0e9e6ee9635183ca4421f36eb0a230faf855ed5c2f3bd724fad6d00c4c4eda",
+            "fb961999642d981e24f34d08c69da520881a953683f751750054f870adda2a48",
+            "487c3fc3ec3aebb769965425006e5704daf199b0dff1f151b8803a1af43d01bb",
+            "cd6255fff4fa508638abbf4923b2909993220e61b5051c01e91a0fc0e84559fc",
+            "fa48e23c49e00599f8f19050352cc1ec72ad9d8bae433ef4c07a3976f640fe69",
+            "12261cc4f8ad0f89d6390882e7d36e6c21da56fad16083c728cede03c6056dd8",
+            "5ca8aca8730cf1e252d6962ab49282dd4c1e1f996bd0835027fafca4407286c6",
+            "632448a4f87f3499b70cdab1c5a1bba54fbee4cb4730f7a02eb8d6661d5ec083",
+            "019a767bda91e6e2d97176a25ba979a4b78aa1865058a52090631160fe517043",
+            "524005d9fd04a7697ff141289fd0b6d21a8b315011610a9ab0292326f044b505",
+            "00a451ef4f7146d1b6307a0304ab0490c943eb8537530b84463609f7459e60bd",
+            "f23514175ca487e3d3671c0a902f8bd8ea3b8e70d12d1e3d324260f51bfd791e",
+            "bcb3c4ba795c78843e60ef4fbe3abf7d7ee518833bfcf74a18fd3ff2556b0e76",
+            "2b160d6182510c19f54d8e38ca4d9756728a3c11315c51915ab8d6debc77f22b",
+            "66266571691ab8f5a6ddc818aab6f58490321eb21b5c501c01f08e5e5fd4d0cb",
+            "6817960d4265e29d088e5e4bf24cf1a0bf8763b4e52abc2fdf72deb6545c753d",
+            "631736cac7d6a5b10a9b1f4e2815831edc47fb12fbbb241dc95d293c58fc82bf",
+            "317535088f72ae818a2544d8fa7e255a810fa613aa6882d5b6217d6b24910bc5",
+            "98c14b104aa277d97c62e0a9ddba972d10efa81ab5f0c245a1db42f0c12ae117",
+            "892aefe0e797a459014dd40cfc1d75879742208df319e623edffe58491763b84"
+          ],
+          "token_sha256": "2678cc1ad7222994aead859b93161ccde0c1d43925548d4058b21b85c5d93cb1"
+        }
+      ],
+      "train": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210000&length=64",
+          "raw_sha256": "868cee73b35d487a18755dc111a1c76242db0921c3b6a32236e6ec60d754d25d",
+          "indices": [
+            210000,
+            210001,
+            210002,
+            210003,
+            210004,
+            210005,
+            210006,
+            210007,
+            210008,
+            210009,
+            210010,
+            210011,
+            210012,
+            210013,
+            210014,
+            210015,
+            210016,
+            210017,
+            210018,
+            210019,
+            210020,
+            210021,
+            210022,
+            210023,
+            210024,
+            210025,
+            210026,
+            210027,
+            210028,
+            210029,
+            210030,
+            210031
+          ],
+          "text_sha256": [
+            "ccff61f2ef1209b7cc2a079dd67ad0cdf554f3f71b25280c022f233a69f80cae",
+            "707d241bc3510b277344bf9cfd6345898a054e6db34b1e3566006a92fffcc622",
+            "cc6e97a473ebe9787c7c40ea4007c16c548ce608c065f39f33f462de0ef97d22",
+            "aa89ee2e50770b0ec677717da9e17aaa413d9a5f99847ef6409e7d1f07cd9967",
+            "520b8bdc76fe9038bf955e1fa6691e816ad1aff08defa80c7d23fe4923d9dd79",
+            "b4e9ebf59045ffb4a85ea6bd4673739c7020e7c0a05746b93c25e45276bbe619",
+            "01f0ebd4a34019c5c3e94e225671be03dc084b08afd19ad90da67d283c6abf03",
+            "574d9340dec0ec653f882eea629a9c73e64ada78f0d40b03c12c35e236a97094",
+            "9de8936517f5fe7c16f07a2c614487d8df2461d31743205711b7a35d9a905e21",
+            "40959650849e4d2cb43550d54049a959c4f377a309f0ee30bc7f08273238eed0",
+            "c486b28ecf7ed328d2859180c8496561cfd6277ef05a02fcbdd165cfd78ce575",
+            "3794c5144faeef737409a408462571ce3048111f71f488e3309d65adace74a49",
+            "bbed04836908db6df57405673f9141f14dfd33912b3434adde4c54fc8abbe4fe",
+            "7bd95d31a56e9d5d0a2251104faaa49903586f56e4783d98681fd544008302f8",
+            "046986d45e77577436d36d13b6d2ec0ad63440be5b643d5e7fb4bef6572b045b",
+            "e5acaead2e23f76f2f1791ecca4777c81d991b71b2f2ecdeaf33e0e558983f7c",
+            "4783deec89f33440593843a47f9b5c4def3360ca20e3f5905d53c2eaa079be41",
+            "7a5f4c7ad0805f79e475f9b184cbf973b76440f4f1c5d1902a8a0b099a11ba99",
+            "e1f1476a68a2e5fffc231c8846ff1360336251fe0c2a2de688c20f751c0b3f39",
+            "6fb2b0e58da45631efbf7b40f727e81686db59e1d30f5822962bda911d0aed78",
+            "a1b420a78923ab722e6856f9158137aee369e6c5e155c467f41b59df534de614",
+            "7c8ab61ac63a9084ed4af8867a3073cf50af56266b50d08c9d96319021635bc2",
+            "6d49081a7ed6c9b03dfa740a21a5aeb9351eb885d2b6ed21dd1338226d61e5f1",
+            "6fbb5a939f66c559911941a2aeae4a0ec965b64bed5959d80b2bff27ad1997fb",
+            "79c8355de1b6deb1024289e2ba5cfe2475308887d80032afb8c36ce2298a4233",
+            "1c964a9c20e7598b154c83d0b4e92c531e246162e00a1ca57d397a92953ea0f2",
+            "c778b8092c57f9008d288fee0597dafe109eafb79dc54d3f09caeed4724a6668",
+            "065df168f7197bdfbdb6ae948b5c0980b13bdd8d70a2b0c68cf4519afa9e3064",
+            "e1eed16e88ca6070adda5b685b0b90e7350e7e274fd32a3aba7ec886058372a4",
+            "ced8469bdf4b455022facbe0d14dbf16a11353e8f8fd00ee23f450118f2db17f",
+            "148cb71fae240f55a89d92fcc855277860ff954fbaf0ba92831aaa17203cce4f",
+            "2cb7847f1fd64f9e60c2e1a9c169e046754e51e26c13616353611a0c7d303bcb"
+          ],
+          "token_sha256": "77213d83c89850caa5d4e16790908f0b8fbeaecdd6467b2f725774ba434f2bd4"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210100&length=64",
+          "raw_sha256": "f88d27a824e32c6159bdcef8105a5a3971033d3d68f5c60259c7902a6823980d",
+          "indices": [
+            210100,
+            210101,
+            210102,
+            210103,
+            210104,
+            210105,
+            210106,
+            210107,
+            210108,
+            210109,
+            210110,
+            210111,
+            210112,
+            210113,
+            210114,
+            210115,
+            210116,
+            210117,
+            210118,
+            210119,
+            210120,
+            210121,
+            210122,
+            210123,
+            210124,
+            210125,
+            210126,
+            210127,
+            210128,
+            210129,
+            210130,
+            210131
+          ],
+          "text_sha256": [
+            "c5270a73ab82247a7d8754fae192328145e49e2762550e9b57e0ace6e0151251",
+            "8c0bd59ca192bfb631d6bf21906fecc69bb05929106a759029b661439ef24bb5",
+            "b6a147db29da99990d8033e9757d764722486ec1713d091813a896099cdfb958",
+            "f0df01055ad8d9b68a5c3fbd238ef407832126e854df11219701411a9cd61280",
+            "68540118241e114a56e73270413f687620e4bbcb29792a44643be68fc6b32109",
+            "cedb50788ad338b9f59f5aa316f12949cfcb8f28c5f3db305ad0cb77d240aefd",
+            "b51acefc56c5b01a707809470af2dc8cbde31d6bb3c8c5b4025d1500bb03fc86",
+            "8e198cff96144ffaddb8d92eeba67ea6fb3e3a7e8a11fdd702b437b95310b709",
+            "3157075b018cdda4c27b7164fabfcca37dbf911d8480b3a2a41fe41e1fcc4022",
+            "a1e002db4ad123ffad9d1e5ec54b7f80fabbca67e2b152229e477c23567aaf25",
+            "da27582bfa41a29c97a627db6b0ff4d96a515076b9cba8df5bf513fdb48234ef",
+            "b9c26deb61d6e4e7fbc914715adf014d78f46c815803e3563975461d956f18ab",
+            "17f465625811e570e8059ee54125c122d98ef360fd25c19e87edfc0754e75a16",
+            "4be9b2d4f982a17619f9850912e619c8e3c7dacb60429b535c6e77d113a1c35d",
+            "6a26c4d097c21927f71aeaed1e395c5ef1636b7422a508e3eb9ee6cc15b7928f",
+            "3e76e10d6f374a21b2fbcdd5f5c6abf1ec07fe3ae4775995ddd471b288929be9",
+            "1c2e8848aa2a606a5b5b7268ea841b2ecc51e374d1222dbf3e02eb9a209a0c60",
+            "aa52b07c4760ec433a84ed32658aed2d9a4ff4fd0ea65b24395d482e7c803c87",
+            "630c38479d8dc4decc06f37d62fabf31fc382fd8789ea156a8f4990a2ae1720f",
+            "3601e972a73ea1f41123c77a35172c00bc561217abf63b72c3fc87bb6db60e00",
+            "51b7dd036c7794f0b9d08447d6741508f23526a5535a8278596b10ee0804eaf3",
+            "e51d44ee6fb51c191b05fe6b42aabcf4092da280d8cb5d0ef8c5e3037226f184",
+            "b83e1eb3ecb74510a59b5ac1ef3ecea3604be02abfc55946564b6a2430e6dd95",
+            "14777208dc4bb93c6417dada6232c380cb35e19c5e5e223c489f9d4c2d8047cf",
+            "59acf170e2664ac5743f3d8ebf3d1c732b9e7808555d7172e5070d2d16627a29",
+            "09f3ad5ce4dab3d24c9cb297f67fe4beb65a9e81b09c3d63051023598e41a0a4",
+            "663a14d826249efb1cb5e8d4575d9685c0c98f5ae01f3bd125f93b3640520933",
+            "c760c6ef7d8bffed78e781f384ba10c6650a055862a5590fdbcc3642f77250f2",
+            "9cede7abc51cb8bec9aa829d8d859e4b07d2f6e84071446b9a0348172297f8a7",
+            "ae0e5b3e35bf2c0bde17627ff97b999bb194a034de0b8d159abf296cfb1ea6ef",
+            "a6759e90aabf77b48e6da113090fe5816e27212b97e627163c63c95911f88f87",
+            "dca153d1d1b2a5779c5acf95b9e515cbfed27ae1cbdcea48370ff5aae8ed21a1"
+          ],
+          "token_sha256": "1d17116608a6ee541c76235d861fa53aca1a745de5dbb05160a2e4ce460b5f88"
+        }
+      ],
+      "holdout": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211000&length=16",
+          "raw_sha256": "b7b48f69cab0c0c30185e52795cb15dcd363d951e5c0c693ae7163cd576979a0",
+          "indices": [
+            211000,
+            211001,
+            211002,
+            211003,
+            211004,
+            211005,
+            211006,
+            211007
+          ],
+          "text_sha256": [
+            "74d20a81979cd7f12efda3470bced90cd91e366fe6f2b7a6680a78482ce52530",
+            "3608b9adcf18791420c9c4bd7c7c1b988a9ebd9e56b5d3b60ed74d806daa5cd4",
+            "cc8209415861259cedc95b07c30a44ee32167807c5c51e5643182a19ff4140ad",
+            "a95f55a397b3399e467509e3fdf9f417d058f7e873f40176c64c7ca37a24510c",
+            "b4efc8752528a58734bb91bbca433a37c6cd51e8638c75348faa72ca9a90a6ce",
+            "5c59fe4c6907c51d646a7e5117925e5c9d0326db47cca2051ffda9e129d97ed5",
+            "7b8a646ec4425fa9b717e818328a104e674944c2455e938ff32ba40324aae6f3",
+            "56536d6131b4eb35d1dc5a87d1bba5637e61a53b5ac8dcde9a4c49ce6895f1de"
+          ],
+          "token_sha256": "b2bda6a0232195161b8440d2a80b67bd1c80a92eaaf92310fe2d776696decda7"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211100&length=16",
+          "raw_sha256": "cd285c0705d9cc2a45c1808fe06ff613d29af77392fde75f5ac572530c82b622",
+          "indices": [
+            211100,
+            211101,
+            211102,
+            211103,
+            211104,
+            211105,
+            211106,
+            211107
+          ],
+          "text_sha256": [
+            "ff50f8a072197b09861740f7601ac92ba847d1fee18d235765765c5003efc2d4",
+            "c3d3baf61745b3e53fa87e12abcdf6ea435c170449b999b915f334245ff63507",
+            "3c30ae61042d65d065826876ea529bf8ad4bad4e8a2f644e4b43d90b6fe93a55",
+            "183cb3278da1845a35ba9b922dc746eef29446d7cc2f10cff9e0e987aa937b30",
+            "5f1b93d6886ff9e3efa763a7084e4132fe36b24b03fc41bf259a7ecedd1434dd",
+            "081bca1c9eb345b62496a8c49a3df0582cc7b1027b0b56854b72b9b4e554a221",
+            "1e37634902178cf61deb42ebed97250dd9af17c9f1c2815e6b9875f689fcf65d",
+            "1d6df7c98150bc92b51631b5ebdbd1b53df374d736ec0493d64db5fa7dcb7391"
+          ],
+          "token_sha256": "e73d9f2b3eae6e7de70b314b8b68b7447b8b39972c6bf60e715fd3780f9a7629"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211200&length=16",
+          "raw_sha256": "4676984211b779cd394c3cad8e719324291d758e47c08908e7e37feaeaf11900",
+          "indices": [
+            211200,
+            211201,
+            211202,
+            211203,
+            211204,
+            211205,
+            211206,
+            211207
+          ],
+          "text_sha256": [
+            "ecfcfcb09aacd0d881aecda51b4f24e2fc636d5d2384f029d9673106705289e0",
+            "05741260ca7979f80a4e14df65d5480851cbd348fc93df93eb6b90d778b1251a",
+            "98966ca59e11dc72a6c1e19c51f198dc80a21a04edeb2707e06e5884df6fc76b",
+            "0dfa6b2d60c54a64538fff0c26084c1cdb9c5f6c816550081218bdbb77f16192",
+            "936cacca741a8212737895c6dd41d0dd9a871de2531af8730d48683676dabe9c",
+            "0ed8035335d5ea31967d257c77826eb515c9fe524f6ed43dedcf0ba3a3c6ba80",
+            "a2b052216a03c726d1365955454332f094eb3d50ecbfef9ad71197e4a6cf0592",
+            "c6535022d05cdacee9c27f3dee8a0664ce1dc2205078d0b125f24b90adc0670a"
+          ],
+          "token_sha256": "576883838d0d0e7c7ebd2077a35647d373bb23007cb416ed4bb482c2e18247d6"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211300&length=16",
+          "raw_sha256": "bd726aab78b8ace1a969cc8fe7963a9e1e6e8a2f74e6db67759533dbc663c801",
+          "indices": [
+            211300,
+            211301,
+            211302,
+            211303,
+            211304,
+            211305,
+            211306,
+            211307
+          ],
+          "text_sha256": [
+            "75fea2b1f6c0d1265c5d3caf25761866bff400c4f1ff1157337dd17cbc7de04f",
+            "eb824d9fd87f383f6818aab385ef2d04f45f90a3d5470dde2411a477868fdc58",
+            "ca7bc733ada3f81dc66edbb8e1be680cc0209261ce6bc8f6d6f22013b6fe1787",
+            "b4da1161b5cc9f4a19eca43dbc3643b03a8b60d0686918f6ccff3e1da2c382cf",
+            "bf8e6482767728deade5b777df55d2e2fd3ce09977426764c5a5a2e95949fa1b",
+            "93c9f7b5c81bfda58ebacf0aed626d0335d3bc254e0f700031a47a7cee4bcf64",
+            "070fdc1a0ebdc8e29b5795e247348069b86b3909ee15446057eddd243c462d74",
+            "5e86eedb3af15f2286e427ac43dbf5783f2a3d90322e0a910f8837c9a2096af9"
+          ],
+          "token_sha256": "8952efbc76b534bbb882035063ab7ded3f05a5f8afb8323de8bb7070264d09f2"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211400&length=16",
+          "raw_sha256": "dc92baf38895e94883fc1918267e31caae533b4fba147de4a5e6752985239b16",
+          "indices": [
+            211400,
+            211401,
+            211402,
+            211403,
+            211404,
+            211405,
+            211406,
+            211407
+          ],
+          "text_sha256": [
+            "a769f0569f7658988572dcd15933c8ec4d58d779f358ff4702b00657f430f376",
+            "5a7ba0c9cadebb3189a6f40fdee9f4b1770bd7cbfdab1dc8bd4249bd30ed7a72",
+            "29e14c2830161b8510c30c1f82cd49998d6857fe3605e41ded41ae43fe4fe41f",
+            "2991b9aeee8d6ce5ee1a621f720f39c28986fd76036f8a7a72395ef34c73a330",
+            "cc1fdc55900fb262abafccf2926958aed4461ee795b73f503b5098ec68fa15a7",
+            "440f7b8c13ce95957ea202f7eb37b1b1fe514b39a79550b028dd3384b0f2ebfc",
+            "b27b15f52fa716a53886e1cbe5c371a01466778eda3772dfb13717653ca9631c",
+            "35d204fe33f038e2c783d2301c796e993637e2188fe0b04bd3171d25a0bd5c63"
+          ],
+          "token_sha256": "9fb3c12d0dd3ff770e9b1a0c34a0937183ed6eeba6934f1e950b3910e990d83c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211500&length=16",
+          "raw_sha256": "5a56d0dbdeb82d0edb2402f266b983290ba103c6a506df061ec8b4abb70fa920",
+          "indices": [
+            211500,
+            211501,
+            211502,
+            211503,
+            211504,
+            211505,
+            211506,
+            211507
+          ],
+          "text_sha256": [
+            "aaa3f70e56dd951a7246825b017a135ce814d7a7a62f62727c17e8050608af05",
+            "9cfed6d2895cddecbbda3aba3ee6f0db36a3132f6c1d75d2e534e5d12f41291d",
+            "8a9fbb6153f5e787871418db0448fad1703a0a241b51e85c1fef3cdcab5b1137",
+            "d1707aaea99518fca47b44b4e84faccef5e76fc403109b6b55366bbbd9e5c862",
+            "eba0fd919d24bc9e7a6c3166a44ed7adc841ed4ab1219afe3cd853f7244f0751",
+            "c935a2af26a3c642027023dbe5f3f97dceae87d6901a8de3eed3ba6feffdfe12",
+            "33fc2a11df9a292cd0b63683c0ecf3405771d9595fea0712ad7b075b641c773e",
+            "67c077dc9ea0c886b82aefcd34ca2889938ba8e147d8338888d5a5da5cc3bf6b"
+          ],
+          "token_sha256": "fdbb47ba82bdcc5191595065055d290f939190a7f123eced9e1fde4c045df22c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211600&length=16",
+          "raw_sha256": "3dd65230708db56638aa1ae143860780583db7f381af73dde7ae7b4b3b6a9ed7",
+          "indices": [
+            211600,
+            211601,
+            211602,
+            211603,
+            211604,
+            211605,
+            211606,
+            211607
+          ],
+          "text_sha256": [
+            "7848a757fc942becded485db7cdbfe6b5c5e20142da43d114ef20828420e4f69",
+            "88c897bf9eb70b87486f74c327891c1f616ac232ed653f2d90eb36c291b821b6",
+            "c5cd60bef895835fc34176aad66c3b530d90e4a544ddd73321362b561e1acc0f",
+            "dbf033fa10fa4b8b643c2e9f60a5b95f00f8c5bf65e6b990e291447ee2556b84",
+            "65d4e692dfc2a986009ac2626209fc30be9d6014a05185bca2599c73ebb77ed0",
+            "7c5e2f05de3b7872e6567586d73aab0b6b82fac50923c238ec244bf738a94790",
+            "538e0546f071de7ea9209de96defdda8d580df6ceb1719b88540b20731691a34",
+            "bcde4a03194fbbb5b86dcb1f1431a1cf5cde535327fc1be5a274a7f5e032ec12"
+          ],
+          "token_sha256": "a09a3edff681ce7a0e5a15b95a3b4a35f1ccd51e310f7dda8acfe1f9b46ce601"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211700&length=16",
+          "raw_sha256": "a25888f7f1b965934e2d6788b0e0ddcd11e78428fd8596bc26aedd6ea5c8661b",
+          "indices": [
+            211700,
+            211701,
+            211702,
+            211703,
+            211704,
+            211705,
+            211706,
+            211707
+          ],
+          "text_sha256": [
+            "f8136c841c84fbdfac71402859907fccc6ae79c520a92a8e1e3025d8e1b44f7f",
+            "75cc02768c3dfd7c933be7695c30b39eae83b2645d716820d16468437931478a",
+            "80e06649cbcfd9ccfd315b84671ab252fbb2c583debe333eccc7bc6d8c36c7af",
+            "95c2e8f110e87a5c7f9d43fca413a7872aa37d5acf37520689af2c461084e558",
+            "39e21979900d49aeb8592408fe445abdc0025e624c6e57d5efb9120bc8e7af4e",
+            "25dc5b0f5a2706e9f5e67d7b959a53fe68ee3a147ac24f9df4c3468bbf1d8f49",
+            "8db6acf7685744d8c0539308a76328e8de9e8311eafc6cd83ca280580c856a14",
+            "794035238643586fedb99bb02ee436fb47d9d88087906b123e29b90db5bd3cde"
+          ],
+          "token_sha256": "99e1ac85b13168e3750d95c528762a3770b5c188f79a21a2ba0c99b41c5e1ca9"
+        }
+      ],
+      "sequence_length": 16,
+      "anchor_tokens": 1024,
+      "train_tokens": 1024,
+      "sampled_positions_per_sequence": 2,
+      "probes": 32,
+      "refresh_every": 4,
+      "update_rms": 0.015,
+      "pre_anchor_loss": 8.217298328876495,
+      "anchor_loss": 8.217226445674896,
+      "anchor_writer_norm": 0.07121391594409943,
+      "arms": [
+        {
+          "method": "hadamard",
+          "loss": 8.214797854423523,
+          "seconds": 0.9368231979897246,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  9,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.977241481654346e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  1,
+                  14
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.869392331689596e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  9,
+                  13
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.038642949424684e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  12,
+                  6
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  6,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0244548320770264e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.393426257185638e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  4
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.3575800039689057e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  4,
+                  8
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.0639057513326406e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  14,
+                  10
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 7.075868779793382e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.289299689233303e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  0,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 2.3588654585182667e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  8,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  2,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0462827049195766e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  14,
+                  9
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.284934114664793e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  14,
+                  4
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.4915713109076023e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  14,
+                  4
+                ],
+                [
+                  7,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.959897629916668e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  9,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.713403414934874e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  1
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 2.0267179934307933e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "loss": 8.21373599767685,
+          "seconds": 0.863811498042196,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  9,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.7447746358811855e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  1,
+                  14
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0117219062522054e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  9,
+                  13
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.59745341585949e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  12,
+                  6
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  6,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.0437361197546124e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 2.181332092732191e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  4
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.636323738959618e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  4,
+                  8
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.172317519783974e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  14,
+                  10
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 6.344635039567947e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.2183591024950147e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  0,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.591332304291427e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  8,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  2,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.2001692084595561e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  14,
+                  9
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.2099917512387037e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  14,
+                  4
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.4646502677351236e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  14,
+                  4
+                ],
+                [
+                  7,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.130438461899757e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  9,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.338247425854206e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  1
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.006709109991789e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "sct",
+          "loss": 8.213251054286957,
+          "seconds": 0.948501697042957,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  9,
+                  8
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 1.7291313270106912e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  1,
+                  14
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.2056261766701937e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  9,
+                  13
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.718860383145511e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  6,
+                  3
+                ],
+                [
+                  12,
+                  6
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  6,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.641456037759781e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  11,
+                  0
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 2.1995219867676497e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  9,
+                  4
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.053695086739026e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  4,
+                  8
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  3,
+                  9
+                ],
+                [
+                  3,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.245440893806517e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  14,
+                  10
+                ],
+                [
+                  1,
+                  8
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  4,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.05040292814374e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  9,
+                  11
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 1.0739313438534737e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  3,
+                  5
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  10,
+                  3
+                ],
+                [
+                  0,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.896842150017619e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  8,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  2,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.91713022813201e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  14,
+                  9
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.3053067959845066e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  14,
+                  4
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  1,
+                  12
+                ],
+                [
+                  4,
+                  8
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.7062120605260134e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  10,
+                  11
+                ],
+                [
+                  14,
+                  4
+                ],
+                [
+                  7,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.785718819126487e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  9,
+                  2
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  6,
+                  13
+                ],
+                [
+                  14,
+                  11
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.1230440577492118e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  4,
+                  1
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  1,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.977241481654346e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        }
+      ],
+      "boundary": "FP32 nonofficial FineWeb excerpts; common trained readout and final attention writer; train penultimate MLP output writer using complete causal suffix loss. Not full-model training or official Noise evidence."
+    },
+    {
+      "experiment": "SCT-WP03-contextual",
+      "base": "2fa24f2a309365e4749eb90ffe3c160244aa83f7",
+      "seed": 2,
+      "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+      "gpu": "NVIDIA GeForce RTX 2080",
+      "torch": "2.11.0+cu130",
+      "script_sha256": "1247e2aee03c7cadffb91fca3d43567fd9bbd5631243ae2e679b36615c9b87fc",
+      "anchor": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209000&length=64",
+          "raw_sha256": "56d91d05db8c3fd67115581243a95fed4077d900253ad08a6dfe725d5f2bdb38",
+          "indices": [
+            209000,
+            209001,
+            209002,
+            209003,
+            209004,
+            209005,
+            209006,
+            209007,
+            209008,
+            209009,
+            209010,
+            209011,
+            209012,
+            209013,
+            209014,
+            209015,
+            209016,
+            209017,
+            209018,
+            209019,
+            209020,
+            209021,
+            209022,
+            209023,
+            209024,
+            209025,
+            209026,
+            209027,
+            209028,
+            209029,
+            209030,
+            209031
+          ],
+          "text_sha256": [
+            "3d9864ace8558afa9c09ef3ca7b69ae8e01eee2aa0aaabf3c6ad5d381576d37b",
+            "cdcfd94da1705dd133212bc23694b29daa6634746746bcc117ea30b11591a2e9",
+            "479249e7fa33c2327f866b72e28a7a0e955600baf5cb8cae8d8d8deb48715f9e",
+            "4267be25fddab18f9b1b28de9892e907be5830fa171423df7c0629628b05a9e4",
+            "10dc54e6f136ca746a6e9f7291784f177ae2d92f136ffcf8013dd1bb79895ec3",
+            "14a115f57dd9be890a74cf4208b9cd567da061e00b6c335aabec88faf290af51",
+            "30a8771219f0093bec5a7b16da2e32448faa519db5a7308e4a8a584e28cf3ad1",
+            "8de758c3c1bbcbb2b76e567ab7bc4c40705d930f0226d4474bd6031554e1e2e3",
+            "1706bbacd07aa56e6b04b5297473ea41a948c7db1db44483a20050577b3b2daa",
+            "096f5245c38ef34332025d95087d942faabef56f6e50d11f2a50db2b0c7bf6c0",
+            "ab5f6cb92eb433badfb04b8bad9c2a948e85ec9d7b5cbce699018b345416e409",
+            "ff389ffdf3cef25b96ba0ba7c0830b8b2952cd5cd9836a696ac106bb4290cdf5",
+            "ceef778261045d22b2a264d896c3eaeb351be8618d9ebb51b7c8111d925b7a06",
+            "6d44f5c684e538c9830122fe5dadb37accb7aecf7488dab1e5e14e3c7202d120",
+            "4d28f1bbb167f05c481c512c7ee4058869d8c0189d17d1e2fe84229489f49b14",
+            "dddbf6e0a87932257f754b4f913492ca0eb1cc71b60867c2d4a1a9af88777014",
+            "ac779017589786d60e0ccf8d10afd1da79207d725ba6b002907eb0ecc0aca197",
+            "e83d72a7a204ac1fe39499b9111483ec6417b3647ec74722c433f2d26a682a79",
+            "a4fa2db75b46d0d103666b7781b1120598a7f7c7c6c877b40a8fb53eaca6aeaf",
+            "3c49dacab3f603c3d613e7b0fbff67c18b4d1fbddcdf49c05bb2e242ba7be939",
+            "e532115f87785203d86405a9a7708da0a037319110a402c00875acc3a4e785a3",
+            "5e1874cdfe48dc62eb393fb57b5df8d472021da3123d8fdbea97d9edb50d1e57",
+            "c8dbcf617d3ff49538d09d59fc369cb61ae9b8e20bcdf62ad27d4efc34c5f0c4",
+            "6ad85f60cc0bbe94b8841cba35c0be7099ddba96aad4e7ee2471e970d7630c17",
+            "b8ab88bf595191388443293debedce8a5d572de3db94dc81eacb81b111bb44c0",
+            "2e5e31e09f75a631637d8d77675318c256167010e6b594c55cd5119d407e5501",
+            "a9f58bfae31cd960c6e26fe50c3b90869b5393465e06df554b033df43701a323",
+            "eaa1de6f661c3815a2d3d062bad4f7724d95de5329494a7cea2e1b7963e3ba33",
+            "d12f5c80e37bffe0dad14ebfa1626d6ede7f6f985fad18b5c1e7505c8fa268fb",
+            "bb14342c9529437d034aa82ac7abcf304a0f181ff969a8478aede081091368cb",
+            "d5834e3ba840c9213cdbece652ce612742e93afc3a4242e964c15031fbe34802",
+            "cf74f7218d37bac0b4b46133aef3cd032d0345f88527a3dbdb5906e4f54c1f99"
+          ],
+          "token_sha256": "3fcd3247c267804f78deef7b4a9a97fc1150b6fd3b75b047ab83b50603adc8ce"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=209100&length=64",
+          "raw_sha256": "7d31e258acc8c98dc6e21810ae1bb751d510c916b14e5c745832831311f45d7a",
+          "indices": [
+            209100,
+            209101,
+            209102,
+            209103,
+            209104,
+            209105,
+            209106,
+            209107,
+            209108,
+            209109,
+            209110,
+            209111,
+            209112,
+            209113,
+            209114,
+            209115,
+            209116,
+            209117,
+            209118,
+            209119,
+            209120,
+            209121,
+            209122,
+            209123,
+            209124,
+            209125,
+            209126,
+            209127,
+            209128,
+            209129,
+            209130,
+            209131
+          ],
+          "text_sha256": [
+            "e43bb5d958535b6a049f928211bd85665956809faaa159e1832e9e7da02b4d31",
+            "514c829dd086730b89065d2faf52042ca933a35ea5a15886b323fbcff5699cb5",
+            "68a009039439793c434df8c73c77a49f9a2892ec1461b0caeac88df3163c3e3c",
+            "0dc240aae7a08a5baed2d4a2f9775f8fbb455a9264c3d5f936814e8b794036c4",
+            "da7814a3d7a532fdb57e541747198dd99496c449d32404d318180885f983ce53",
+            "d2df742f99476336e6a53cb0bee1a291f4af59e1d323e41851f92ba5455666f2",
+            "b9aa2029dd8f59a9203e6488d8c6e84c56715736eb237e9941d5c2b0123a4b46",
+            "a9435485bda3f5ef5356c788abd6e11a4d40d26e2497d82a896e2fd8656233c9",
+            "6626006c169902d0fe914989b9a04cccc9e4daeecca003f24416434f2f9996c5",
+            "bae78658fcd686bcc107d6065cf4076e813ff03d11bee093c02530577b671d85",
+            "db2ef420f51e5b13aef4e8484e8b0d1fc80204e8a556a7d1f218f4a8d1c7c39d",
+            "5f4cd1c448e618980d90ce4a8b144b39befee8090a2410eff68d9781ba83d7a6",
+            "9a0e9e6ee9635183ca4421f36eb0a230faf855ed5c2f3bd724fad6d00c4c4eda",
+            "fb961999642d981e24f34d08c69da520881a953683f751750054f870adda2a48",
+            "487c3fc3ec3aebb769965425006e5704daf199b0dff1f151b8803a1af43d01bb",
+            "cd6255fff4fa508638abbf4923b2909993220e61b5051c01e91a0fc0e84559fc",
+            "fa48e23c49e00599f8f19050352cc1ec72ad9d8bae433ef4c07a3976f640fe69",
+            "12261cc4f8ad0f89d6390882e7d36e6c21da56fad16083c728cede03c6056dd8",
+            "5ca8aca8730cf1e252d6962ab49282dd4c1e1f996bd0835027fafca4407286c6",
+            "632448a4f87f3499b70cdab1c5a1bba54fbee4cb4730f7a02eb8d6661d5ec083",
+            "019a767bda91e6e2d97176a25ba979a4b78aa1865058a52090631160fe517043",
+            "524005d9fd04a7697ff141289fd0b6d21a8b315011610a9ab0292326f044b505",
+            "00a451ef4f7146d1b6307a0304ab0490c943eb8537530b84463609f7459e60bd",
+            "f23514175ca487e3d3671c0a902f8bd8ea3b8e70d12d1e3d324260f51bfd791e",
+            "bcb3c4ba795c78843e60ef4fbe3abf7d7ee518833bfcf74a18fd3ff2556b0e76",
+            "2b160d6182510c19f54d8e38ca4d9756728a3c11315c51915ab8d6debc77f22b",
+            "66266571691ab8f5a6ddc818aab6f58490321eb21b5c501c01f08e5e5fd4d0cb",
+            "6817960d4265e29d088e5e4bf24cf1a0bf8763b4e52abc2fdf72deb6545c753d",
+            "631736cac7d6a5b10a9b1f4e2815831edc47fb12fbbb241dc95d293c58fc82bf",
+            "317535088f72ae818a2544d8fa7e255a810fa613aa6882d5b6217d6b24910bc5",
+            "98c14b104aa277d97c62e0a9ddba972d10efa81ab5f0c245a1db42f0c12ae117",
+            "892aefe0e797a459014dd40cfc1d75879742208df319e623edffe58491763b84"
+          ],
+          "token_sha256": "2678cc1ad7222994aead859b93161ccde0c1d43925548d4058b21b85c5d93cb1"
+        }
+      ],
+      "train": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210000&length=64",
+          "raw_sha256": "868cee73b35d487a18755dc111a1c76242db0921c3b6a32236e6ec60d754d25d",
+          "indices": [
+            210000,
+            210001,
+            210002,
+            210003,
+            210004,
+            210005,
+            210006,
+            210007,
+            210008,
+            210009,
+            210010,
+            210011,
+            210012,
+            210013,
+            210014,
+            210015,
+            210016,
+            210017,
+            210018,
+            210019,
+            210020,
+            210021,
+            210022,
+            210023,
+            210024,
+            210025,
+            210026,
+            210027,
+            210028,
+            210029,
+            210030,
+            210031
+          ],
+          "text_sha256": [
+            "ccff61f2ef1209b7cc2a079dd67ad0cdf554f3f71b25280c022f233a69f80cae",
+            "707d241bc3510b277344bf9cfd6345898a054e6db34b1e3566006a92fffcc622",
+            "cc6e97a473ebe9787c7c40ea4007c16c548ce608c065f39f33f462de0ef97d22",
+            "aa89ee2e50770b0ec677717da9e17aaa413d9a5f99847ef6409e7d1f07cd9967",
+            "520b8bdc76fe9038bf955e1fa6691e816ad1aff08defa80c7d23fe4923d9dd79",
+            "b4e9ebf59045ffb4a85ea6bd4673739c7020e7c0a05746b93c25e45276bbe619",
+            "01f0ebd4a34019c5c3e94e225671be03dc084b08afd19ad90da67d283c6abf03",
+            "574d9340dec0ec653f882eea629a9c73e64ada78f0d40b03c12c35e236a97094",
+            "9de8936517f5fe7c16f07a2c614487d8df2461d31743205711b7a35d9a905e21",
+            "40959650849e4d2cb43550d54049a959c4f377a309f0ee30bc7f08273238eed0",
+            "c486b28ecf7ed328d2859180c8496561cfd6277ef05a02fcbdd165cfd78ce575",
+            "3794c5144faeef737409a408462571ce3048111f71f488e3309d65adace74a49",
+            "bbed04836908db6df57405673f9141f14dfd33912b3434adde4c54fc8abbe4fe",
+            "7bd95d31a56e9d5d0a2251104faaa49903586f56e4783d98681fd544008302f8",
+            "046986d45e77577436d36d13b6d2ec0ad63440be5b643d5e7fb4bef6572b045b",
+            "e5acaead2e23f76f2f1791ecca4777c81d991b71b2f2ecdeaf33e0e558983f7c",
+            "4783deec89f33440593843a47f9b5c4def3360ca20e3f5905d53c2eaa079be41",
+            "7a5f4c7ad0805f79e475f9b184cbf973b76440f4f1c5d1902a8a0b099a11ba99",
+            "e1f1476a68a2e5fffc231c8846ff1360336251fe0c2a2de688c20f751c0b3f39",
+            "6fb2b0e58da45631efbf7b40f727e81686db59e1d30f5822962bda911d0aed78",
+            "a1b420a78923ab722e6856f9158137aee369e6c5e155c467f41b59df534de614",
+            "7c8ab61ac63a9084ed4af8867a3073cf50af56266b50d08c9d96319021635bc2",
+            "6d49081a7ed6c9b03dfa740a21a5aeb9351eb885d2b6ed21dd1338226d61e5f1",
+            "6fbb5a939f66c559911941a2aeae4a0ec965b64bed5959d80b2bff27ad1997fb",
+            "79c8355de1b6deb1024289e2ba5cfe2475308887d80032afb8c36ce2298a4233",
+            "1c964a9c20e7598b154c83d0b4e92c531e246162e00a1ca57d397a92953ea0f2",
+            "c778b8092c57f9008d288fee0597dafe109eafb79dc54d3f09caeed4724a6668",
+            "065df168f7197bdfbdb6ae948b5c0980b13bdd8d70a2b0c68cf4519afa9e3064",
+            "e1eed16e88ca6070adda5b685b0b90e7350e7e274fd32a3aba7ec886058372a4",
+            "ced8469bdf4b455022facbe0d14dbf16a11353e8f8fd00ee23f450118f2db17f",
+            "148cb71fae240f55a89d92fcc855277860ff954fbaf0ba92831aaa17203cce4f",
+            "2cb7847f1fd64f9e60c2e1a9c169e046754e51e26c13616353611a0c7d303bcb"
+          ],
+          "token_sha256": "77213d83c89850caa5d4e16790908f0b8fbeaecdd6467b2f725774ba434f2bd4"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=210100&length=64",
+          "raw_sha256": "f88d27a824e32c6159bdcef8105a5a3971033d3d68f5c60259c7902a6823980d",
+          "indices": [
+            210100,
+            210101,
+            210102,
+            210103,
+            210104,
+            210105,
+            210106,
+            210107,
+            210108,
+            210109,
+            210110,
+            210111,
+            210112,
+            210113,
+            210114,
+            210115,
+            210116,
+            210117,
+            210118,
+            210119,
+            210120,
+            210121,
+            210122,
+            210123,
+            210124,
+            210125,
+            210126,
+            210127,
+            210128,
+            210129,
+            210130,
+            210131
+          ],
+          "text_sha256": [
+            "c5270a73ab82247a7d8754fae192328145e49e2762550e9b57e0ace6e0151251",
+            "8c0bd59ca192bfb631d6bf21906fecc69bb05929106a759029b661439ef24bb5",
+            "b6a147db29da99990d8033e9757d764722486ec1713d091813a896099cdfb958",
+            "f0df01055ad8d9b68a5c3fbd238ef407832126e854df11219701411a9cd61280",
+            "68540118241e114a56e73270413f687620e4bbcb29792a44643be68fc6b32109",
+            "cedb50788ad338b9f59f5aa316f12949cfcb8f28c5f3db305ad0cb77d240aefd",
+            "b51acefc56c5b01a707809470af2dc8cbde31d6bb3c8c5b4025d1500bb03fc86",
+            "8e198cff96144ffaddb8d92eeba67ea6fb3e3a7e8a11fdd702b437b95310b709",
+            "3157075b018cdda4c27b7164fabfcca37dbf911d8480b3a2a41fe41e1fcc4022",
+            "a1e002db4ad123ffad9d1e5ec54b7f80fabbca67e2b152229e477c23567aaf25",
+            "da27582bfa41a29c97a627db6b0ff4d96a515076b9cba8df5bf513fdb48234ef",
+            "b9c26deb61d6e4e7fbc914715adf014d78f46c815803e3563975461d956f18ab",
+            "17f465625811e570e8059ee54125c122d98ef360fd25c19e87edfc0754e75a16",
+            "4be9b2d4f982a17619f9850912e619c8e3c7dacb60429b535c6e77d113a1c35d",
+            "6a26c4d097c21927f71aeaed1e395c5ef1636b7422a508e3eb9ee6cc15b7928f",
+            "3e76e10d6f374a21b2fbcdd5f5c6abf1ec07fe3ae4775995ddd471b288929be9",
+            "1c2e8848aa2a606a5b5b7268ea841b2ecc51e374d1222dbf3e02eb9a209a0c60",
+            "aa52b07c4760ec433a84ed32658aed2d9a4ff4fd0ea65b24395d482e7c803c87",
+            "630c38479d8dc4decc06f37d62fabf31fc382fd8789ea156a8f4990a2ae1720f",
+            "3601e972a73ea1f41123c77a35172c00bc561217abf63b72c3fc87bb6db60e00",
+            "51b7dd036c7794f0b9d08447d6741508f23526a5535a8278596b10ee0804eaf3",
+            "e51d44ee6fb51c191b05fe6b42aabcf4092da280d8cb5d0ef8c5e3037226f184",
+            "b83e1eb3ecb74510a59b5ac1ef3ecea3604be02abfc55946564b6a2430e6dd95",
+            "14777208dc4bb93c6417dada6232c380cb35e19c5e5e223c489f9d4c2d8047cf",
+            "59acf170e2664ac5743f3d8ebf3d1c732b9e7808555d7172e5070d2d16627a29",
+            "09f3ad5ce4dab3d24c9cb297f67fe4beb65a9e81b09c3d63051023598e41a0a4",
+            "663a14d826249efb1cb5e8d4575d9685c0c98f5ae01f3bd125f93b3640520933",
+            "c760c6ef7d8bffed78e781f384ba10c6650a055862a5590fdbcc3642f77250f2",
+            "9cede7abc51cb8bec9aa829d8d859e4b07d2f6e84071446b9a0348172297f8a7",
+            "ae0e5b3e35bf2c0bde17627ff97b999bb194a034de0b8d159abf296cfb1ea6ef",
+            "a6759e90aabf77b48e6da113090fe5816e27212b97e627163c63c95911f88f87",
+            "dca153d1d1b2a5779c5acf95b9e515cbfed27ae1cbdcea48370ff5aae8ed21a1"
+          ],
+          "token_sha256": "1d17116608a6ee541c76235d861fa53aca1a745de5dbb05160a2e4ce460b5f88"
+        }
+      ],
+      "holdout": [
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211000&length=16",
+          "raw_sha256": "b7b48f69cab0c0c30185e52795cb15dcd363d951e5c0c693ae7163cd576979a0",
+          "indices": [
+            211000,
+            211001,
+            211002,
+            211003,
+            211004,
+            211005,
+            211006,
+            211007
+          ],
+          "text_sha256": [
+            "74d20a81979cd7f12efda3470bced90cd91e366fe6f2b7a6680a78482ce52530",
+            "3608b9adcf18791420c9c4bd7c7c1b988a9ebd9e56b5d3b60ed74d806daa5cd4",
+            "cc8209415861259cedc95b07c30a44ee32167807c5c51e5643182a19ff4140ad",
+            "a95f55a397b3399e467509e3fdf9f417d058f7e873f40176c64c7ca37a24510c",
+            "b4efc8752528a58734bb91bbca433a37c6cd51e8638c75348faa72ca9a90a6ce",
+            "5c59fe4c6907c51d646a7e5117925e5c9d0326db47cca2051ffda9e129d97ed5",
+            "7b8a646ec4425fa9b717e818328a104e674944c2455e938ff32ba40324aae6f3",
+            "56536d6131b4eb35d1dc5a87d1bba5637e61a53b5ac8dcde9a4c49ce6895f1de"
+          ],
+          "token_sha256": "b2bda6a0232195161b8440d2a80b67bd1c80a92eaaf92310fe2d776696decda7"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211100&length=16",
+          "raw_sha256": "cd285c0705d9cc2a45c1808fe06ff613d29af77392fde75f5ac572530c82b622",
+          "indices": [
+            211100,
+            211101,
+            211102,
+            211103,
+            211104,
+            211105,
+            211106,
+            211107
+          ],
+          "text_sha256": [
+            "ff50f8a072197b09861740f7601ac92ba847d1fee18d235765765c5003efc2d4",
+            "c3d3baf61745b3e53fa87e12abcdf6ea435c170449b999b915f334245ff63507",
+            "3c30ae61042d65d065826876ea529bf8ad4bad4e8a2f644e4b43d90b6fe93a55",
+            "183cb3278da1845a35ba9b922dc746eef29446d7cc2f10cff9e0e987aa937b30",
+            "5f1b93d6886ff9e3efa763a7084e4132fe36b24b03fc41bf259a7ecedd1434dd",
+            "081bca1c9eb345b62496a8c49a3df0582cc7b1027b0b56854b72b9b4e554a221",
+            "1e37634902178cf61deb42ebed97250dd9af17c9f1c2815e6b9875f689fcf65d",
+            "1d6df7c98150bc92b51631b5ebdbd1b53df374d736ec0493d64db5fa7dcb7391"
+          ],
+          "token_sha256": "e73d9f2b3eae6e7de70b314b8b68b7447b8b39972c6bf60e715fd3780f9a7629"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211200&length=16",
+          "raw_sha256": "4676984211b779cd394c3cad8e719324291d758e47c08908e7e37feaeaf11900",
+          "indices": [
+            211200,
+            211201,
+            211202,
+            211203,
+            211204,
+            211205,
+            211206,
+            211207
+          ],
+          "text_sha256": [
+            "ecfcfcb09aacd0d881aecda51b4f24e2fc636d5d2384f029d9673106705289e0",
+            "05741260ca7979f80a4e14df65d5480851cbd348fc93df93eb6b90d778b1251a",
+            "98966ca59e11dc72a6c1e19c51f198dc80a21a04edeb2707e06e5884df6fc76b",
+            "0dfa6b2d60c54a64538fff0c26084c1cdb9c5f6c816550081218bdbb77f16192",
+            "936cacca741a8212737895c6dd41d0dd9a871de2531af8730d48683676dabe9c",
+            "0ed8035335d5ea31967d257c77826eb515c9fe524f6ed43dedcf0ba3a3c6ba80",
+            "a2b052216a03c726d1365955454332f094eb3d50ecbfef9ad71197e4a6cf0592",
+            "c6535022d05cdacee9c27f3dee8a0664ce1dc2205078d0b125f24b90adc0670a"
+          ],
+          "token_sha256": "576883838d0d0e7c7ebd2077a35647d373bb23007cb416ed4bb482c2e18247d6"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211300&length=16",
+          "raw_sha256": "bd726aab78b8ace1a969cc8fe7963a9e1e6e8a2f74e6db67759533dbc663c801",
+          "indices": [
+            211300,
+            211301,
+            211302,
+            211303,
+            211304,
+            211305,
+            211306,
+            211307
+          ],
+          "text_sha256": [
+            "75fea2b1f6c0d1265c5d3caf25761866bff400c4f1ff1157337dd17cbc7de04f",
+            "eb824d9fd87f383f6818aab385ef2d04f45f90a3d5470dde2411a477868fdc58",
+            "ca7bc733ada3f81dc66edbb8e1be680cc0209261ce6bc8f6d6f22013b6fe1787",
+            "b4da1161b5cc9f4a19eca43dbc3643b03a8b60d0686918f6ccff3e1da2c382cf",
+            "bf8e6482767728deade5b777df55d2e2fd3ce09977426764c5a5a2e95949fa1b",
+            "93c9f7b5c81bfda58ebacf0aed626d0335d3bc254e0f700031a47a7cee4bcf64",
+            "070fdc1a0ebdc8e29b5795e247348069b86b3909ee15446057eddd243c462d74",
+            "5e86eedb3af15f2286e427ac43dbf5783f2a3d90322e0a910f8837c9a2096af9"
+          ],
+          "token_sha256": "8952efbc76b534bbb882035063ab7ded3f05a5f8afb8323de8bb7070264d09f2"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211400&length=16",
+          "raw_sha256": "dc92baf38895e94883fc1918267e31caae533b4fba147de4a5e6752985239b16",
+          "indices": [
+            211400,
+            211401,
+            211402,
+            211403,
+            211404,
+            211405,
+            211406,
+            211407
+          ],
+          "text_sha256": [
+            "a769f0569f7658988572dcd15933c8ec4d58d779f358ff4702b00657f430f376",
+            "5a7ba0c9cadebb3189a6f40fdee9f4b1770bd7cbfdab1dc8bd4249bd30ed7a72",
+            "29e14c2830161b8510c30c1f82cd49998d6857fe3605e41ded41ae43fe4fe41f",
+            "2991b9aeee8d6ce5ee1a621f720f39c28986fd76036f8a7a72395ef34c73a330",
+            "cc1fdc55900fb262abafccf2926958aed4461ee795b73f503b5098ec68fa15a7",
+            "440f7b8c13ce95957ea202f7eb37b1b1fe514b39a79550b028dd3384b0f2ebfc",
+            "b27b15f52fa716a53886e1cbe5c371a01466778eda3772dfb13717653ca9631c",
+            "35d204fe33f038e2c783d2301c796e993637e2188fe0b04bd3171d25a0bd5c63"
+          ],
+          "token_sha256": "9fb3c12d0dd3ff770e9b1a0c34a0937183ed6eeba6934f1e950b3910e990d83c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211500&length=16",
+          "raw_sha256": "5a56d0dbdeb82d0edb2402f266b983290ba103c6a506df061ec8b4abb70fa920",
+          "indices": [
+            211500,
+            211501,
+            211502,
+            211503,
+            211504,
+            211505,
+            211506,
+            211507
+          ],
+          "text_sha256": [
+            "aaa3f70e56dd951a7246825b017a135ce814d7a7a62f62727c17e8050608af05",
+            "9cfed6d2895cddecbbda3aba3ee6f0db36a3132f6c1d75d2e534e5d12f41291d",
+            "8a9fbb6153f5e787871418db0448fad1703a0a241b51e85c1fef3cdcab5b1137",
+            "d1707aaea99518fca47b44b4e84faccef5e76fc403109b6b55366bbbd9e5c862",
+            "eba0fd919d24bc9e7a6c3166a44ed7adc841ed4ab1219afe3cd853f7244f0751",
+            "c935a2af26a3c642027023dbe5f3f97dceae87d6901a8de3eed3ba6feffdfe12",
+            "33fc2a11df9a292cd0b63683c0ecf3405771d9595fea0712ad7b075b641c773e",
+            "67c077dc9ea0c886b82aefcd34ca2889938ba8e147d8338888d5a5da5cc3bf6b"
+          ],
+          "token_sha256": "fdbb47ba82bdcc5191595065055d290f939190a7f123eced9e1fde4c045df22c"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211600&length=16",
+          "raw_sha256": "3dd65230708db56638aa1ae143860780583db7f381af73dde7ae7b4b3b6a9ed7",
+          "indices": [
+            211600,
+            211601,
+            211602,
+            211603,
+            211604,
+            211605,
+            211606,
+            211607
+          ],
+          "text_sha256": [
+            "7848a757fc942becded485db7cdbfe6b5c5e20142da43d114ef20828420e4f69",
+            "88c897bf9eb70b87486f74c327891c1f616ac232ed653f2d90eb36c291b821b6",
+            "c5cd60bef895835fc34176aad66c3b530d90e4a544ddd73321362b561e1acc0f",
+            "dbf033fa10fa4b8b643c2e9f60a5b95f00f8c5bf65e6b990e291447ee2556b84",
+            "65d4e692dfc2a986009ac2626209fc30be9d6014a05185bca2599c73ebb77ed0",
+            "7c5e2f05de3b7872e6567586d73aab0b6b82fac50923c238ec244bf738a94790",
+            "538e0546f071de7ea9209de96defdda8d580df6ceb1719b88540b20731691a34",
+            "bcde4a03194fbbb5b86dcb1f1431a1cf5cde535327fc1be5a274a7f5e032ec12"
+          ],
+          "token_sha256": "a09a3edff681ce7a0e5a15b95a3b4a35f1ccd51e310f7dda8acfe1f9b46ce601"
+        },
+        {
+          "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=211700&length=16",
+          "raw_sha256": "a25888f7f1b965934e2d6788b0e0ddcd11e78428fd8596bc26aedd6ea5c8661b",
+          "indices": [
+            211700,
+            211701,
+            211702,
+            211703,
+            211704,
+            211705,
+            211706,
+            211707
+          ],
+          "text_sha256": [
+            "f8136c841c84fbdfac71402859907fccc6ae79c520a92a8e1e3025d8e1b44f7f",
+            "75cc02768c3dfd7c933be7695c30b39eae83b2645d716820d16468437931478a",
+            "80e06649cbcfd9ccfd315b84671ab252fbb2c583debe333eccc7bc6d8c36c7af",
+            "95c2e8f110e87a5c7f9d43fca413a7872aa37d5acf37520689af2c461084e558",
+            "39e21979900d49aeb8592408fe445abdc0025e624c6e57d5efb9120bc8e7af4e",
+            "25dc5b0f5a2706e9f5e67d7b959a53fe68ee3a147ac24f9df4c3468bbf1d8f49",
+            "8db6acf7685744d8c0539308a76328e8de9e8311eafc6cd83ca280580c856a14",
+            "794035238643586fedb99bb02ee436fb47d9d88087906b123e29b90db5bd3cde"
+          ],
+          "token_sha256": "99e1ac85b13168e3750d95c528762a3770b5c188f79a21a2ba0c99b41c5e1ca9"
+        }
+      ],
+      "sequence_length": 16,
+      "anchor_tokens": 1024,
+      "train_tokens": 1024,
+      "sampled_positions_per_sequence": 2,
+      "probes": 32,
+      "refresh_every": 4,
+      "update_rms": 0.015,
+      "pre_anchor_loss": 8.225580096244812,
+      "anchor_loss": 8.225515007972717,
+      "anchor_writer_norm": 0.06512399017810822,
+      "arms": [
+        {
+          "method": "hadamard",
+          "loss": 8.223643600940704,
+          "seconds": 0.7774321980541572,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  10,
+                  7
+                ],
+                [
+                  0,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  9,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.0761141311377287e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  6,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  8,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.2948370315134525e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  8,
+                  7
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.690687198191881e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  12,
+                  6
+                ],
+                [
+                  7,
+                  13
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 4.041794454678893e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  8,
+                  10
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.0859366739168763e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  10,
+                  14
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 6.466052582254633e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  9,
+                  4
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.648004399612546e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  14,
+                  3
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  2,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.45421857573092e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  13,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.7150235837325454e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  13,
+                  9
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.3098331186920404e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  7,
+                  10
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.290509529411793e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.6985723050311208e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  2,
+                  12
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  14,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 2.349042915739119e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  14,
+                  5
+                ],
+                [
+                  8,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.850758265703917e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  11,
+                  0
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.1190422810614109e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  12,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 2.5309418560937047e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "loss": 8.22379606962204,
+          "seconds": 0.7693375990493223,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  10,
+                  7
+                ],
+                [
+                  0,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  9,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.658389560878277e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  6,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  8,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.7470377972349524e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  8,
+                  7
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 7.22138793207705e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  12,
+                  6
+                ],
+                [
+                  7,
+                  13
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 3.126842784695327e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  8,
+                  10
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 1.648368197493255e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  10,
+                  14
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.157485353876837e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  9,
+                  4
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.9212166080251336e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  14,
+                  3
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  2,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 6.908521754667163e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  13,
+                  3
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.317028702236712e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  13,
+                  9
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.1694071367383e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  7,
+                  10
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 9.335053618997335e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.3773387763649225e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  2,
+                  12
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  14,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.7092028176411986e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  14,
+                  5
+                ],
+                [
+                  8,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.782525012269616e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  11,
+                  0
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.32413968257606e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  12,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.23444658331573e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        },
+        {
+          "method": "sct",
+          "loss": 8.223765790462494,
+          "seconds": 0.7631031979108229,
+          "rows": [
+            {
+              "step": 0,
+              "positions": [
+                [
+                  10,
+                  7
+                ],
+                [
+                  0,
+                  7
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  9,
+                  13
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 1.1663360055536032e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 1,
+              "positions": [
+                [
+                  6,
+                  8
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  8,
+                  14
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 2.1020241547375917e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 2,
+              "positions": [
+                [
+                  8,
+                  7
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  8,
+                  11
+                ],
+                [
+                  9,
+                  5
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 7.246853783726692e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 3,
+              "positions": [
+                [
+                  12,
+                  6
+                ],
+                [
+                  7,
+                  13
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  1,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.6026904126629233e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 4,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  8,
+                  10
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  4,
+                  10
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015,
+              "future_response_squared": 1.1423253454267979e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 5,
+              "positions": [
+                [
+                  10,
+                  14
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 6.486516213044524e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 6,
+              "positions": [
+                [
+                  9,
+                  4
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  8
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.9786966731771827e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 7,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  14,
+                  3
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  2,
+                  7
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 7.152266334742308e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 8,
+              "positions": [
+                [
+                  4,
+                  2
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  2,
+                  11
+                ],
+                [
+                  13,
+                  3
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.015000000000000001,
+              "future_response_squared": 2.1867890609428287e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 9,
+              "positions": [
+                [
+                  13,
+                  9
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  13
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 3.9362930692732334e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 10,
+              "positions": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  7,
+                  10
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.971699910238385e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 11,
+              "positions": [
+                [
+                  3,
+                  9
+                ],
+                [
+                  4,
+                  11
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.645821612328291e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 12,
+              "positions": [
+                [
+                  2,
+                  12
+                ],
+                [
+                  1,
+                  4
+                ],
+                [
+                  1,
+                  10
+                ],
+                [
+                  14,
+                  1
+                ]
+              ],
+              "refresh": true,
+              "update_rms": 0.014999999999999998,
+              "future_response_squared": 2.6968336896970868e-08,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 13,
+              "positions": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  11
+                ],
+                [
+                  14,
+                  5
+                ],
+                [
+                  8,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 8.447386790066957e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 14,
+              "positions": [
+                [
+                  11,
+                  0
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  12
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 9.797076927497983e-09,
+              "sequence_forwards": 512
+            },
+            {
+              "step": 15,
+              "positions": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  1,
+                  5
+                ],
+                [
+                  12,
+                  9
+                ]
+              ],
+              "refresh": false,
+              "update_rms": 0.015,
+              "future_response_squared": 1.902662916108966e-08,
+              "sequence_forwards": 512
+            }
+          ],
+          "sequence_forwards": 8192,
+          "source_parity_abs_mean": 0.0
+        }
+      ],
+      "boundary": "FP32 nonofficial FineWeb excerpts; common trained readout and final attention writer; train penultimate MLP output writer using complete causal suffix loss. Not full-model training or official Noise evidence."
+    }
+  ],
+  "execution": {
+    "script": "contextual_screen.py",
+    "rows": [
+      {
+        "seed": 0,
+        "raw_sha256": "8a99441d24ff5f50b7c97836bde5ea5a6b2137dfb88e3d723196c112d4572ee8",
+        "capture_id": "440104051f914393bf0ee4dd7b8a40ef",
+        "receipt_sha256": "1a839308ab770cfb42e7820cb0a275bc36495dbe363691821cf0669c1764b217"
+      },
+      {
+        "seed": 1,
+        "raw_sha256": "6610f661640dbe03927c488248199315ba7a28c93dfca61569e55d89f81b815e",
+        "capture_id": "52420e55f6774b4a91b00ab0fa7c3b76",
+        "receipt_sha256": "9b949168ce67723a43b7e17cddd9a26c81ed10616b987bc65b1c89be70e32990"
+      },
+      {
+        "seed": 2,
+        "raw_sha256": "ef9a0628582e6b238e1da131fd716eb46c6b43517ec8696e83c27574d8283fc3",
+        "capture_id": "52420e55f6774b4a91b00ab0fa7c3b76",
+        "receipt_sha256": "9b949168ce67723a43b7e17cddd9a26c81ed10616b987bc65b1c89be70e32990"
+      }
+    ],
+    "independent_execution_attested": false
+  }
+}
