@@ -46,3 +46,13 @@ python experiments/sct/amortization_screen.py
 ```
 
 See SCT_WP00_AMORTIZATION_RESULT.json for every group, source hashes and exact executed script hash. The prior result remains immutable. The next test is persistence under actual forward-only checkpoint evolution.
+
+## Post-initialization: actual readout learning, then credit geometry
+
+Three independently initialized source models learn only the output head for 32 one-pass updates on 128 new real FineWeb documents (16,384 token predictions per seed). The actual forward score perturbs pre-softcap logit coordinates and measures the exact resulting loss differences; the vectorized denominator identity is checked against literal forward evaluation (maximum discrepancy 7.63e-6). The head is updated through its linear feature outer product. No autograd, no contextual writer training, no Noise official split. Held-out loss falls from 8.31787 to 8.22966 (mean); the head-only model remains an identity-path/bigram diagnostic.
+
+Acquire the original basis before training, freeze it, and compare with a basis refreshed after training on the same disjoint calibration documents; 12 entirely new held-out groups. Mean credit metric: Hadamard 0.062348, weight-Gram 0.062943, original SCT 0.068870, refreshed SCT 0.255856. All 36 group/seed comparisons favor refreshed SCT over weight-Gram. Mean normalized projector overlap between original and refreshed rank-24 bases: 0.156330. Charge the acquisition of each alternative (two calibration blocks): refreshed SCT 0.219305 versus weight-Gram 0.062943, 3.484x. Charging both initial and refreshed acquisition to the latter gives 0.191892, 3.049x. The old basis alone gives 0.059031 after its acquisition charge. These are probe-count-normalized reconstruction proxies; they do not establish downstream training gains, wall-clock speedup, or competition eligibility. Both calibrations are research diagnostics, not repeated training updates.
+
+The immediate scientific obligation is to use actual SCT-selected credit to update a residual writer under equal logical forward-evaluation budgets, with acquisition charged inside the training stream rather than from repeated calibration rows. Only then assess the official Noise split and multi-H100 eligibility.
+
+Replay: python experiments/sct/postinit_screen.py. All document identities, seed results, script hash and execution receipt are retained in SCT_POSTINIT_RESULT.json.

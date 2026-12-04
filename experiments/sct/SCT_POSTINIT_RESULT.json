@@ -1,0 +1,1394 @@
+{
+  "experiment": "SCT-POSTINIT-READOUT",
+  "base": "a0cbd30a8e92f87217bafc34bea3df059a7d54d3",
+  "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.11.0+cu130",
+  "implementation_sha256": "080635d1c5394db216c5194c1a0fccf7adabf7657299643db0b94f5d0401df7c",
+  "train": [
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=205000&length=64",
+      "raw_sha256": "696b1544633582fa32911cb574f8987ff3648c00d0e2345fde6197170f80a899",
+      "indices": [
+        205000,
+        205001,
+        205002,
+        205003,
+        205004,
+        205005,
+        205006,
+        205007,
+        205008,
+        205009,
+        205010,
+        205011,
+        205012,
+        205013,
+        205014,
+        205015,
+        205016,
+        205017,
+        205018,
+        205020,
+        205021,
+        205022,
+        205023,
+        205024,
+        205025,
+        205026,
+        205027,
+        205028,
+        205029,
+        205030,
+        205031,
+        205032
+      ],
+      "text_sha256": [
+        "7309cd8c952c294ad86fc7a6e0ec62ffba8a958c5e33b6e0d3ac21a7e14015c5",
+        "77a7ebfa346625d88a6d28f661d9ee4af22a7c8ee1e4a8967e7162910953f64d",
+        "448686b235b9714b4f6b4119fb8003052094624ac20309baf2dc2efd3a670718",
+        "6b8a5533a1141a000f10820b54ba53e69918934dd098f71af16d5c5782d1bb84",
+        "7eb09a72dbd8f22090cb8644b6b7898310d564322b2334bda92106822a6a3566",
+        "e22bb98d0e39f5b7b36538d18b647dd943d3be86c3bd6c0b7a9805fb29d892b2",
+        "42b1d00902c9dfd96aa4562d5ce890d8fa66509c258c49f05e404e02cae92a6e",
+        "27884ec46374cfcf6079cd369aeacb98acd93bb126d8ac26f2912cc6517d1f2e",
+        "a24f494576cfcd51820b42c6a000bdde49adbc52899c5d2a08fb249d3e4a2a4e",
+        "94ba88cdcf14e23b953a6bc0eefde9b0130ba4fb11c224587ec9b1cdca3b5e1c",
+        "ec89acf84f1936b9c2365644e846fa954374eb8e0dbb7f933a4de3f6d1d7ef1d",
+        "7b93dac7e07b4a9016a2981bbbadd96cec3fc78852ac74e1aea7190c4ec5e1f8",
+        "cf5a817f97e0414eab30a7fed4313c2ab1018af88151e240e02c79126c89586b",
+        "ca281503a179e59954af6ecd95ddd147fed81211181da3a913c2f4876242a44c",
+        "23579437e55ee3a921ab3f42303e56b4fe7cc1ac5d04f46a13dc26b6a63c8a8a",
+        "65b210acbd0f49f8525a07b0556b5919234aba35b8461f29bf2a4f90d0cfca2a",
+        "d3d7c8e97504c75acce0676bbc3914978d0668188be1ab3959c3e33cea76dd85",
+        "4aba07b56326c4c89b67b41cb0895c59a10eb38b17f45089822a65d940584e9d",
+        "df875c4ee38176e0daf964cde1ff526f3728b26c84291e33fb0dab508e878802",
+        "c9bffda4c98d29b569f2f3cad9bebb4eb269f4a1bbfcba3c3feea14f4085ba52",
+        "8d03a9354f261b23f6e484acc42d712cae6372d5822875d5dab338c8f1d1d221",
+        "08483c2c0edb6c47753b661454cab1a297edb16e58eb9304f8bc80c5e890d55f",
+        "bfa82befaf63e1271427bb89d0f820cb7747827c4b8fbb34c87a472bfa07a880",
+        "37234a3e028e77747b936b6119cc66f19741e8560c31917de1b2b1cf9ad64408",
+        "94d0f5d4e5452bce91f3a65cce7e5640fe668ed870d3ae05d88dd38982f7816e",
+        "a9be03853b58d930a2e11f811cdb15da48775046db3fb1ab32ffcd243fe4cea4",
+        "25f0f4dfca41b5947bea8239af4ead7db31ad43a4072634a834e1301320af86e",
+        "a06d9fc0c6f01a4a86570a71adc52e23c544a23c2a3286450ef8f6b4e7e0e49a",
+        "52b5913f15ce0f5aa57f9e61ccbb051266793058790dda2ece861b2a1a9c9e3f",
+        "901e0e5a7eec3af5c0d8cd89374db9bcac738e4af80cbd5d2e3043cd98762267",
+        "46310273ecd202d1b7d1dca91991b8cc05a9b84d2d734a18629ac22418e8d3ca",
+        "aa12007c4e717974f987d2a64a8253101fe21d1f6544e0eb340cead3dcbcee1c"
+      ],
+      "token_sha256": "a86e898cce7c9ab26b36b2d1fb6e9bc8495278ce8f3897b3a4ddea72134ccbaa"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=205100&length=64",
+      "raw_sha256": "f193a247457cfc794b35010b2b2a5d63f5f9122a871c7f4b074ee6967e418844",
+      "indices": [
+        205100,
+        205101,
+        205102,
+        205103,
+        205104,
+        205105,
+        205106,
+        205107,
+        205108,
+        205110,
+        205111,
+        205112,
+        205113,
+        205114,
+        205115,
+        205116,
+        205117,
+        205118,
+        205119,
+        205120,
+        205121,
+        205122,
+        205123,
+        205124,
+        205125,
+        205127,
+        205128,
+        205129,
+        205130,
+        205131,
+        205132,
+        205133
+      ],
+      "text_sha256": [
+        "76dbed37647a309cbc8e017c63a47cb533fab1cda7e17d5618782584c3ea9e15",
+        "1f0e2ec66f49d57d51648fc04f8091bfca3fb90641785269760f1d03b9da3c51",
+        "6b8a841422d3254a2c3bc997a64387cbba87bdbe677ec8b47efda107a4ff8f63",
+        "ebc5e52656f7cb581b8e2cb78318a4155aefa9eb5b31d5ddf5ca38dda0ef7307",
+        "8b54242c708151efcc5fb2ad43f7fc66de6ce756449d91ad9fe19fbd138aad3d",
+        "60668526f281fa19510d8a437da704c661385886620dfcc474da6345348c806f",
+        "c3308fcf78df08be4fbf1b07c239d9cf8db6345942e8290896d2389077df74c7",
+        "d1ba8bf2a9c8b7e084b161b1b3c6d4dc18503345d3af60a02c0481cd234d2d7c",
+        "dd35fc5a5c0241dc7b68641878c5d08108540762e7dd5d13a5530c7155379598",
+        "6a2ce35bc708be7422795ccd55d9a527b4c22b1b304e38f3b49745483e5daea4",
+        "449fc96a28b474c66b7a48daeec141a1703da2f234a45bdf73fa3bd87a8d46f9",
+        "50aec76507c46caba9a3b0179db5d6327e57e2c10ed6281626c2206d9fa7c397",
+        "f8d77a69b6928f4eae46c8dabb7fa53bda619c2df6d88a6f1509ca900792cd58",
+        "c7a0cebeeed3b1c5cf914a0c3b54acc5cdee990961cd885dda00fbedd31a5733",
+        "824051e62d58c643b996195d74f4687c962198fbe97eca0d62bc5911d9d75b42",
+        "600a8949c09756caf6dc05c4fca4b204046a3f1a6d288fd206bf1066e7a49ba2",
+        "5882f0762de9a3f52f37d39c6b311b545604cc0777ba05200ec0df00140fb000",
+        "db60fb75923021502a4d00643563db50642a07920d6d717e8e269201d1e48fda",
+        "a7e46628a809dad38173d9df421542a08e98ab016ff8f64c7059f6535aa4ab16",
+        "25c382d18178b6fe44d2fb64cbac729b7aaf122579006967f6ebce8bb1bb78c5",
+        "aaaec357a3f65a4b8c476e822e50e52b31a86d641710842fce15565ac40edd86",
+        "b9f470037716d97b2bde46196850c9f0b8ef70160dce3180f2ed45e11cc0d952",
+        "6d6c1385f440c35c075d4ee0a49ab01982afe1d03440b11e693022e1128dae3c",
+        "519fb4640e39c6d2038f470b4f430ffece5a89164b7fa991da4695683fe9aa60",
+        "858940fca303ce059b95a2046bc2db3f436e8d5c7a1ff95da7814c14ff267467",
+        "fac25eda5b561d9ef2d2a83d10f7104c2fe57bbff203fce1558a3df83a63fc2a",
+        "3913b82f5ea954bc3d88fe8f8d6bb04b2f5a7a48f12606d2f4037aa7ec9dfc62",
+        "a7470b1f4dc5f366242b0a05ebd2ef8d7db75292e1280cfaa830fcda097d028d",
+        "0caec06323846f73130eac3fc9669cb10332f4331a21d7c824291ab9cd9465d3",
+        "2b6f15c96eba995c6ab45d4f512f392158da11fbc2207fac0c9bb88914eeb430",
+        "968a293cae002e0450fb706f7f33022e4539580bf0fe9c144c10da66052d7991",
+        "22ccc624b12e6cbccae0e9219023ca87892796272dd3cca05c91f53d5c4ca5a5"
+      ],
+      "token_sha256": "bb804c3782229f3ba4c80437dcb7860f293a7a8e092fdb1ba48b81fe97675f16"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=205200&length=64",
+      "raw_sha256": "627945d7ead0cab4f0db7d282002c7fce492545b20c9b53c367a081ac7aa16a7",
+      "indices": [
+        205200,
+        205201,
+        205202,
+        205203,
+        205204,
+        205205,
+        205206,
+        205207,
+        205208,
+        205210,
+        205211,
+        205213,
+        205214,
+        205216,
+        205217,
+        205218,
+        205219,
+        205220,
+        205221,
+        205222,
+        205223,
+        205224,
+        205225,
+        205226,
+        205227,
+        205228,
+        205229,
+        205230,
+        205231,
+        205232,
+        205233,
+        205234
+      ],
+      "text_sha256": [
+        "64babff30fafee96d2a7b0cc253f8231976fc4d8ec232e15aa913fb17c06052a",
+        "fceec7c9c5b59b1a485c836745f88b3c0760ac03009eee35b5b646d605a89b9d",
+        "339854f89e120f8a86d21461fcb96187be7bd120fd1daef7d8dd8e7992b15d32",
+        "83a34de7b6ba32bf0d40848a1115d662e1549311c0659c97e8258b3d601a112a",
+        "7d0f5f642b9256eb73d586f7cef4e7c21b3cbabfe54f686843ffe28de8805a28",
+        "c514ed07a5f3255ab0a55905c47350f5ee6eb6020ab40c2f19a320d6d64d89a8",
+        "b5aaa2136977352dcc0469afbcc5f0670263a5fd06387cc364271c3963dbd151",
+        "146ad8de15668cd96d4b4af72e8ae7a564756b5f6fe96edc859b20a5f8919b71",
+        "b4265f8c564243805d327805edbc94e2ead9508d967af7663771038938fdbe6b",
+        "e4cc9f0c4dbd4efbb7dfd104a6e48153f43e37e566b1764ea17a6f735b0cd642",
+        "0be56ee0e737c8b5ce8d932ab6b72856cc5e5785ed7b4dfa808e46fe4f3ed59d",
+        "bb083f1bb4babcca358b3c4dff6a1f7a2560713dafec6e299270d89afa326da9",
+        "169923870a1ab22678f517b8238aaeead571c2692867e9f3b7f6c3cbb8fee446",
+        "fa8e7f3257457f5b215efaee017eeb3a72c01dfca19e9413fb9df49898334d59",
+        "205c7359c14e7c4f5a5fd4b5eefa329cb46813afb1f29a60e67179db16c6afa9",
+        "c215e56ea5c4ac1ecdd53985d92ae3e4dd3f5da5ad49cfd1966ef57d6b4f9365",
+        "fba806774a2adfc5c3988f22cb10c60e855e9df97bce30b69ba728011eaf57ee",
+        "858c88334de57c420d4a11b4e30b3d0f0debc315e8c2579d314323ea9ef7a3fc",
+        "7276294150ca37db7fde32d3b011e94676221f7ee647ec7d117b725c7b6e13ae",
+        "902962caf9d6326e411a5e0ef56b47c2afe163d528212ed91813ac89e5e16175",
+        "8ed7164249cb71dbe33a30e57d215759582aaed599d463ccc8b70c546804f690",
+        "4c3c3491b8412fa307e6df13988fcf3955de175a5ef23d87c2fc9e05f170e51d",
+        "3ee7cbd6208210c82f59fe82b8526df3098044fc2a300f475dd56a0980b437de",
+        "3ec4c29a39ec8c2535b441cce3d64fba06d08168a15b556bd11218b0870cf2b6",
+        "00e506e0e4b5555a4db57a9affab27652720d53b6b91866e9b24e39702f5e6db",
+        "03b9fbe62c1cbcefc28487ab7282d6859569ac84773d63a6822df5129fe11187",
+        "2a33138ef1107682518f9607943972ddc047855b6dcc2a03071a5c1a7ccf23cd",
+        "85df8a0ecb5cb66b3411a05f7ac030984140b25e6a86981516c7ed9f144e32ab",
+        "0930c05ea2ad0fee6a7d4d873d9071339ab6cd0c22c7b1608cc9e1b1550e2760",
+        "42bdb021c1124a755344f9d9c2f63ece10db42d9ce174797daef5c06e56b88ed",
+        "f6a91110d44c6057c7d0cfcac879fd91f4e33111501424223f6d52d5be8ea7c5",
+        "0f4228498a038c94ac39f567ced44ec4eaecd5c14aa24180dee5c56eb8453d95"
+      ],
+      "token_sha256": "b91d98c5596315aa5e2579964e9c22a6e9c9bdd338ee1a9cd5b8ef716e7f8123"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=205300&length=64",
+      "raw_sha256": "6b1e707b3a8ea3a49d69617cfc6725ae97ed570af496ff751b75c8e2ebcb2e5e",
+      "indices": [
+        205300,
+        205301,
+        205302,
+        205303,
+        205304,
+        205305,
+        205306,
+        205307,
+        205308,
+        205309,
+        205310,
+        205311,
+        205312,
+        205313,
+        205314,
+        205315,
+        205316,
+        205317,
+        205318,
+        205319,
+        205320,
+        205322,
+        205323,
+        205324,
+        205325,
+        205326,
+        205327,
+        205328,
+        205329,
+        205330,
+        205331,
+        205332
+      ],
+      "text_sha256": [
+        "40c077f01bff3a3c8fcd5eaf478361c8417364bcb8a28c4f777f97795cb43e36",
+        "2427cbccfd131aadca9c82420b97cc9121f73cd93c9a71d3d76dca3e199e9313",
+        "8b87231df1745f927d2ba975f4dac9a5a678ded1a995d1b7bf892970df13714f",
+        "dba076918345adf1a52ccb5581980d13b383dd54aad38ec9152d885326abe97f",
+        "52fef28246f4a07e84896334493732826027a7a0602ef2130fb20f8ec2b1477b",
+        "50ed2163370120cb6bcfde53a4b7eec3ea2f5e4fb056f6c2391fa0c8f98e3794",
+        "21d078b1b7a294a0a5c9b7429ce66493c5d038a4be536dd0863441c848aabc8d",
+        "e07a5db84a65ffd9a73e6d120fa25fa2dfb08080789f5b23bc143ca6788fa641",
+        "06ba1f026253e6989cc9c0c2ecaac279f52ae8badc3f49196e31a7defd2c7b52",
+        "5ce7d9773dd4877e566cc45fc60a75fb22529f065fd39ac88caa81bafe487e55",
+        "8837af965d1a640acceeccaaa7d33e5ca123b5e98c77c3ab629cb18d4d38f2d3",
+        "9717078486e2260c1bccdd7ea2558d4f51b6dec8cfbd2b164dded5d01f05f30d",
+        "8528dcd478ad62d01de121d062e3dc747032cab79ba271070764479363390d35",
+        "ec2b9fa71e7d7693ed8f18c98a6c1b4a09bc729b2ed69c1c4216bdac9935d713",
+        "8a5ffd390a3f995646b2424bf7220708244f2e124fc78b7a936807b21f640b70",
+        "d68819b000f1cc09f51959081a53845ad9231b2416aec73805f7bb3c76e25ca5",
+        "c613401ccb518b3eede867af78c22e860b708712dada58f974de0ea71326e581",
+        "51c01d18fa828ac660354a86e02be6bb66312a5dd76e8010db03aa1e66d73397",
+        "dbe5ab5d1436bc54f0f67a568e8c135eebe126b593e9ebfde0ef3293327364c1",
+        "c18512a19d4ddd0a616d03a8df45e3cedb50dae6247a7fd28d99390f07e8a8f8",
+        "4ea90504b676700290eaa565dced587f25a96165e43c5b6815a03d965f0a3a88",
+        "5d2cbebe057920ef42950dff8b211e52dc94aa6688713a28d3f887adfce65d09",
+        "99cc8891c817d451806c13aa223f939dbf33b94b48fbbe10c46cd45ffeadee16",
+        "d91273ad0b8b147e88297988577c1796be3c5ee527bec8db2be05f5692e07d3a",
+        "ef37f6513129e4b48ccc6e6d14fe178ba199a5555c3c1fe75b14855457e7cc99",
+        "eb8204fdaf4b8180df9e97764b50c128e5acd9aea2a7ce4e4a4e310677a36438",
+        "8c58fdd5aff19852ce71699aef47f54b748dd45ade582968d8702adff1f4b09b",
+        "0666289c96f27ecfc7d1e6197f2d083f119c23f7a5ac833178e9cc3cd9d0c320",
+        "3bac56003212380475457f0d80762b87fc28782a5b295845c5fbf955c8ee9983",
+        "6b49a68b4623e9e0dafb22fcd9b5af07f8c4edf76883e1299bff097e0c27a888",
+        "b1fef2a4e664185bdbd2fd3adaf34337a3163acd5e70af30c9444faa95387e0e",
+        "6a4ca718d3ff1614389ecfe9894aa1de087415211dd1f01610b0706db67e605e"
+      ],
+      "token_sha256": "0f0a25746294349c1253aab11e9129b9f5e5156faf8132060b145bde528376f0"
+    }
+  ],
+  "calibration": {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=200000&length=16",
+    "response_sha256": "201785640c8552c7d6da7a6a5317077d0fe1f2d394425c33a6c4f508166352ad",
+    "indices": [
+      200000,
+      200001,
+      200002,
+      200003,
+      200004,
+      200005,
+      200006,
+      200007
+    ],
+    "text_sha256": [
+      "06dfece73598c90189565fad38dc198d1bb750a52631641df4750fda8b07d817",
+      "7a2b7cc983d5d6dab69b34b24e70fff1d842c4ae95cd16b708b933bd01aeb699",
+      "d8e8d45bf3876b3c0b2e4ca59c1bc6f9e6382f84ce71bfe2a4dd3b9f43720170",
+      "199f879169f8f19bab9211f94491e72b4c52a6414f45d27158dd90ab7664ebc7",
+      "81f4d4b7cd2fae008483257077e0bcbdef3788faa267c584c3ecf02c1eea3aae",
+      "6203ce700e5d1a6fc3d34f9548547251fc39a8ef223b5ba2b189c2c23068a5ee",
+      "271c08aa92cb7942f93c7268a5afc8a673f66ff6fd7839519df1d71929947905",
+      "b6d6e0d860d7de0b514823750ade2dcd4424c1bccf1a079c39abb1a93c1280ba"
+    ],
+    "token_sha256": "54faa732a26467ee4a556f58dfad3843e6e82617403261b07567f0739c9fab34"
+  },
+  "holdout": [
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201500&length=16",
+      "raw_sha256": "5f54b5561aeb4efa9881c62563a0427462c859503582822235e0be0eac300e3f",
+      "indices": [
+        201500,
+        201501,
+        201502,
+        201503,
+        201504,
+        201505,
+        201506,
+        201507
+      ],
+      "text_sha256": [
+        "4db90a61f83aaa38271505a52ea21d582d7f83b6cba368889ea03b52e03f75cd",
+        "982504056a27b4a4ad3a86332b7a76b1e96d1ce50921780977560564594907a4",
+        "cf52ea3443c2bbdb3fc2db2683853f3fc7de0329745a68260e5826ac87203cc0",
+        "38131d16e364452f76b591d4d1e5858f5855408f82e130d2a41d7b12f553115b",
+        "f73082eb958f13d05201976ccb2b8b30073c631106078fbc1e5741205e950462",
+        "07b9ac3598a37394452dad325d2cca239d4c7b742a9efe590dbbb47557b9f1aa",
+        "deafd3e2e2b61304dfc93e424eb909429e799c46a1e164af09bf066aed0f6353",
+        "2bf84be96b1ccea9977cc9b4156bd3e49b6b9e076eab6aa2c5f4973a833a4968"
+      ],
+      "token_sha256": "dc453e86a8050d3764863dafd5c5916136359494e66cf11fe985f49dd7ef140a"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201600&length=16",
+      "raw_sha256": "8969918aaef6325432a1bdf16a284f666dde43916caff4021998ef98d2b3ee90",
+      "indices": [
+        201600,
+        201601,
+        201602,
+        201603,
+        201604,
+        201605,
+        201606,
+        201607
+      ],
+      "text_sha256": [
+        "c78184f25b57e9023115ea1b519951025b3a1aec3dd91843455ce1af0d7ce0f2",
+        "bf260938bb3577eadb7c5bbdf599df7ad4dfc0174f40a6cc903bf80978137f4c",
+        "0d19377a6af2f4c7e499df25d9ada2c06ad1fb4de7c8955ef6576570bddef159",
+        "0b2995f260b50d7a883f1560ec961bd2429153f849ab3bc0637d77b9a2854184",
+        "934a68851371f242193444e96d573c8f31ded8ea6feefbf06727308d2b7229cd",
+        "9fbbadd93e7489966866504dc5e636ec7e7db163c042e9bf9ea1bac165bdd27c",
+        "0fd8f5fd5fd970b84cc89d54249f01da6c94ec49676d938bfe6198b30faf7c3b",
+        "8ad3de4345a3cc0c90e9ab07d3ae4c4d97eba68a40084ac0291c9ba8ca0c46f2"
+      ],
+      "token_sha256": "ab3b19196123be2b5bf63f6c5c7c0555e2995d60ef7d9163c3e6f93b9d015d76"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201700&length=16",
+      "raw_sha256": "d0b0015ca1e563450934c8c3db333222260f49fe815ee584bb054edd6341dd08",
+      "indices": [
+        201700,
+        201701,
+        201702,
+        201703,
+        201704,
+        201705,
+        201706,
+        201707
+      ],
+      "text_sha256": [
+        "fd0259e075c560dcabd7ac8d197eb375aa71ac4b2b1e2a3eee1369585d541d84",
+        "a3301c26aa7b5628fc8096113b7ce785d089adfb45684460d644ab93be39ae58",
+        "fc70f8c2ec65b9ba980be1ba0a8233f25644dbcbcba38ffc0c2c15091e065340",
+        "0cdc8f7b7fb87093a475763baa2b2a755a6d0290e9b3a045b2d0d9d70e67e8ac",
+        "d5e97bfa0b3b5e1ee94b2f57f99e170de2c778a51e382943fda1edcfc2d74025",
+        "5cfffb7b8318b4e5a24ff1a09116121bee81fc1849bd196ad526b267ff53e3a3",
+        "b83a63c890fc1db9164c24eb4d6bcadea581169086e2983847a8ddf6094084c8",
+        "9034e1aca39a259e3ae85019f97dfabe0f18e912250ef7ecfcb782e86c63c645"
+      ],
+      "token_sha256": "eedb664a8f21ffc234a2eca9a9595fb9f0d8f397e2082726c307cfeb4e4f62a7"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201800&length=16",
+      "raw_sha256": "49ebd8d7b438538e1058812b8cf52a784349542bf1037feb91dd7ea2bf10744b",
+      "indices": [
+        201800,
+        201801,
+        201802,
+        201803,
+        201804,
+        201805,
+        201806,
+        201807
+      ],
+      "text_sha256": [
+        "502bf5d2ff3f9bf4f71c49bb066b00e434f8e962f8b0ff451bdcb6a0115ccd4b",
+        "298e6bf72b1c618673f0639469a82007c4f7d7feca5fb7b9d54a8a16a7cecbf2",
+        "0ca3249748cf8d5e49e2d080629afb7b6ce174c61d44074332b6243f90a8ecf9",
+        "9e21fa2496cf999d9f5181cab1030b31da8eae7f5793e42d0a65ca9fefcff243",
+        "65b5992ce2af3de9e2451c22695ded8898e6115a609e86aa0a58145be599ed1d",
+        "65b8c0836755d5537ef3631f300ded0628c8d3d48ed20f3e4217c67980af0b55",
+        "dcda58366cac1f08c5287755965aee678db67f438cc9dce53e3611464d0407a4",
+        "722d366f55bf3441a0851188e83dcd45ea00d9f0ad8a1438c271b24be38c3cda"
+      ],
+      "token_sha256": "4223b40493d3cb8cc6615149011cac8f13cf85ed186d383d83ba9ccee1a8a085"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=201900&length=16",
+      "raw_sha256": "f06789c204de59081308666fb41765a0b9fec484cfd4af198a759cbadcbb2fdf",
+      "indices": [
+        201900,
+        201901,
+        201902,
+        201903,
+        201904,
+        201905,
+        201906,
+        201907
+      ],
+      "text_sha256": [
+        "c3ecab1274d0039c3e804e8143f9a4dd19edfd57b25b7eede7a954962ce1d1ee",
+        "4112aa5a8e724d9ccf5362a796600116c410e2c25fdd190bca9d81037bfb719c",
+        "014379c1f9bddb81e9d7ccf8aac72d803d76571664c9589f10ed6e524fb81cfc",
+        "ffb933b82a5f1dae714068e9178e1fcac455ed692220c0cf5f37115bd2e72af3",
+        "c693f0709a306174f2ce3ece4c25d1f3cfd4ca0bdcf1845f1f726403d80fe6b2",
+        "e6959963050b62929996f7960c02f6a18dfc57ec6761b255bc9f9608001bc609",
+        "b53328bf40d3d3107166e99947aba54d1e4a329a51546351af2088c1cab1d924",
+        "52c14ffcb3e215f10e1ef008d796040e0181e0c47d708716591e27e19d66e06c"
+      ],
+      "token_sha256": "fd4e9e9d3e4b9d069b202407a600cf1f4f8d0407494dd563141ebb63dd569ce2"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202000&length=16",
+      "raw_sha256": "711070945c1e4032294e137757a1dcc8b2404b376afc0c21c5e76333fb52a835",
+      "indices": [
+        202000,
+        202001,
+        202002,
+        202003,
+        202004,
+        202005,
+        202006,
+        202007
+      ],
+      "text_sha256": [
+        "7ee845c0318252fa5f940136868ee2124fb8f0a7a238570c2375dab102cbd3fa",
+        "c00c0f1bac5bd048d4f968818325d37a11456c71a8885247ea65992b83e9cc20",
+        "3f8cc96d8227162965c7659edbcbfa22360bfa10330c2c34312c78249c7bebc5",
+        "604904a1432cea70f5d56c0ba8d755d225260e78e827d123430773cba4f40106",
+        "91c7eb1a10f32515c5c83822b0f6d4eb96270a60a4234ab9db5be8571eb93bbe",
+        "a317c1f5c67d06870ab2a23db304ef0e8c2e76ca9eb2cdf533d2f066ed3ead49",
+        "11bf1c48a41eb0e05cfa76b69e3a9a154110a156cc143d6b0529f441c70f3fd2",
+        "9551a6f24be4e97273122c44ee0822ef04864d7cf52f39e034df5b6f5a2ef1f3"
+      ],
+      "token_sha256": "51f4e738377ff119c480e1fed9dd849c56b103bea3d4eb1eef2a3803810ff55a"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202100&length=16",
+      "raw_sha256": "6306c8f7c6c5925a43dffca20de6d53b8dc19cbe3a942c0d099b77a85fa681ea",
+      "indices": [
+        202100,
+        202101,
+        202102,
+        202103,
+        202104,
+        202105,
+        202106,
+        202107
+      ],
+      "text_sha256": [
+        "817f012cfea9d875c507c466b29759b29e21b127fbd9e38dc7782eb7b9c36383",
+        "a28e7e817b42abea9f19362fd3bc22311517ca39e6d599ad330a86e690c84e8f",
+        "d49590929cc8f7b7daeacf568fef7a70d665c046d5dbebfcfcf33ab834333e72",
+        "ea286044a9873c06903b029b998811aa1559ae8f9fd4f4c493b25b5c39eb1efd",
+        "8f600d1012f10be50f8fac91cdd5c7200fa55c3597f00e0252422331f2960c62",
+        "5d926ac50dda45e37f64d3cb324c3862e9e76a6f605f463c7fe6afc9153b9bf2",
+        "54c6f95861465be84abf230180a84e94ad67be1145250f9f38784f864ca3b192",
+        "4dadf7097469d1495065fed98025d854df51a7dd6aec75ae4ce5e673f58dda89"
+      ],
+      "token_sha256": "c416554379fb4072947ea89688ccaef86ba2f0744b9a9c887b3168650467f07b"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202200&length=16",
+      "raw_sha256": "80e9cdae05ce2266987cc8f111729adc55d6f4bba218bcb377d85a0a05b60cc3",
+      "indices": [
+        202200,
+        202201,
+        202202,
+        202203,
+        202204,
+        202205,
+        202206,
+        202207
+      ],
+      "text_sha256": [
+        "5b7a0d5296d2042bab16633130ce36b53bb1b33850da93029e2375e003d713c2",
+        "45c4ab820a4120dc8aa74cafabe3858ee02a4969b8710386fe2e53a03537b9be",
+        "d96445897c8ca79b915f0150d65c9d7485fbc2478a76138fea17f48fd93219f4",
+        "0c4c826f557bf1a75224b1fbbeeed50f9c6c86a7d66bca3f54a4d2a6289356ab",
+        "b5846829ce35dba8840cc73dbeff4b9a152cc1467a8ce7142b01af28167139b9",
+        "5815f474d3c3df3f308e76951d55241acbfee3f801e21a46385669ea4274a414",
+        "4e0f2bc8ed8456e34585820bf81922ef2614ea0d08c6efc1f24a55cc8f47be60",
+        "db0a1840f108a2950718bef45ad591079c4bceeda401d59636838be61f317050"
+      ],
+      "token_sha256": "cb01d1dae885f8ada357be2dcfb665a0598a76985c2fc9412d5b7d2e79e9b8b8"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202300&length=16",
+      "raw_sha256": "385a07c8b25982984519b6249150f1b7e7715e10bbf8d1ae194324d088cf46f2",
+      "indices": [
+        202300,
+        202301,
+        202302,
+        202303,
+        202304,
+        202305,
+        202306,
+        202307
+      ],
+      "text_sha256": [
+        "25fab04c64602416a19d04504b26b6e9d48574a95e90607f9f4606717ad061dd",
+        "ea29a7b59107cb34539f9b3274c262e88fff6e38c963dd696419c34ad52b4d57",
+        "99554196eded9bbaaab1fea09d07981e40ae7647c5301a8786d74cc1ed61d5b5",
+        "7a57fa59991badfb3b4177d6bca5af63acde88d70edef1ff470e8b3a9b7391a0",
+        "d2d98fa8bf2ab50b392d553e9c7b9483a903006cf6118f41758bd1cbe9d1f881",
+        "dfa4414f42beaba18e167ac4861fa366f71cec3ad27b66c8e4da64ceefc369b4",
+        "caeb0286fed0adb86425530cc10c08d96810a632b1179076fedc1a3a0e19938f",
+        "ee7356c354a5d61234492c970e43c4de66c592157fb521aa05e6e2c73c71ed35"
+      ],
+      "token_sha256": "a081f74425895fd4dfd9d6127b18064277f81fcfdfd3cde50247607ceab528d4"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202400&length=16",
+      "raw_sha256": "76bfff0eb4934ec44af4a90ca7930583ad5ff0b41a4c3d87a5825a882207667a",
+      "indices": [
+        202400,
+        202401,
+        202402,
+        202403,
+        202404,
+        202405,
+        202406,
+        202407
+      ],
+      "text_sha256": [
+        "1fe2af7f7064dccfa6ee04e56aedd6d4913776bcaed3474545168989342d7c52",
+        "40fc3a0eda64267b98861f20dd5ead6bdd67e67583d085ab53b3a200c46a0bee",
+        "69d1b9444c271ceecd3250b65f2ac71709f41d142f30f37236fdbb234e83d1c3",
+        "00c1c8d44a468908983411d98c3f120ad98d68761e25e2fb8c7718c1c3a89cd2",
+        "17f848349f87c446c7fa0bde7d9ae7266653089741b8bf2391e68ab507026908",
+        "a2828599f13335232654dee155054aa7d0c692aa93889f38efa1948b0436ad58",
+        "72e0d2e949b3b2f91722c32276db477e9ffc4db2e3396f68839f2d01505a5576",
+        "d8f8ee883e975cca3dd910391106f19606f8772d6cf18948f06618c2c50411f9"
+      ],
+      "token_sha256": "86872349ce513ef2f7c8cd959d7325e3bde5f805778327f161e9435afaaadabf"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202500&length=16",
+      "raw_sha256": "6a0762d0766090654d617a0b6da46e0a0967123bceb7aedb5c3e6799863ce78e",
+      "indices": [
+        202500,
+        202501,
+        202502,
+        202503,
+        202504,
+        202505,
+        202506,
+        202507
+      ],
+      "text_sha256": [
+        "bc623a005fd73c68be901fb58c095109b02e75c809df47fd563fe050d75058e3",
+        "a0789013b1a4ea126ad7d4d53f856deb812336e9c4ef86ec75f38e4238fa782f",
+        "7c1dd5da605e0dceb04ae169c94b9a0d01caafb7f29735fc41de8e51876e31cd",
+        "4958f4e21cad022cdeb65ed98bd25f40dc031bc9f1094a27152d6db35d04d751",
+        "9da41cd913594b2fd44b908e92b95588803cf8d622a5642efd5678cc7da5d741",
+        "c2c1a81cc0e6850b47235fe9752422d02c0822b46d9d636f7e092d3a584ddc51",
+        "d0e0a5fe7f81b817d9688b25d662d531173824ad4766fdd44f230ac675fa7042",
+        "adbc4fc3bac526d01198a8fcb859b8a3002a385bfef0676a1705e4b150d4c360"
+      ],
+      "token_sha256": "1702ffb542a67f3d74afe528e85c5a89588615a80a06e64f63c0caa3c570ae8b"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=202600&length=16",
+      "raw_sha256": "15e9d42cf12218efcc96a681509742c30f0f64403133e96076be7c1742dfb45d",
+      "indices": [
+        202600,
+        202601,
+        202602,
+        202603,
+        202604,
+        202605,
+        202606,
+        202607
+      ],
+      "text_sha256": [
+        "d3634211c75298467896b58698b108859bef3b6c69ace8658e4715fe1ff5791c",
+        "a0d314e24b80de9925514558b85d28d04403c6070f7b55f8054fa74940c15ada",
+        "f17ef1ff6efe5170af4de6c37ccc2616d919e14e1f089223dabcc5272ad8bf7b",
+        "0b4d90828306f08e001b59cc54ca837887634a9003f339a51a84c1074995a54f",
+        "4dff9c9451cbdf7abaeaa5ff5637a02a7a8c3bd4ad3cd91e3b802f8cc4a133d7",
+        "60cdc8dfb62b4b3b9989cf27c3b5c916252b80229f50d542b5be8220f90edc3b",
+        "fa0de4c9a281e27901aff8ac00899b9eeefd71e0f72b2c04c19e80312b0a589a",
+        "6163dabf423a4d0aa0aabbc032d91f939342f313aa89e6c56e9914e00b787d28"
+      ],
+      "token_sha256": "5af5ee786c8c019266274c41336e64d4a2013f45ccb6b6505edb5d693147d408"
+    }
+  ],
+  "training_tokens": 16384,
+  "updates": 32,
+  "sequence_predictions": 128,
+  "learning_rate": 0.1,
+  "logit_probe_radius": 0.125,
+  "head_training_logical_token_direction_forwards": 134217728,
+  "calibration_forwards_per_basis": 16384,
+  "evaluation_forwards_per_method_per_group": 8192,
+  "seeds": [
+    {
+      "seed": 0,
+      "train_preupdate_loss": [
+        8.31804084777832,
+        8.306323051452637,
+        8.311746597290039,
+        8.301883697509766,
+        8.292503356933594,
+        8.272043228149414,
+        8.28575611114502,
+        8.272590637207031,
+        8.27044677734375,
+        8.270576477050781,
+        8.284025192260742,
+        8.262015342712402,
+        8.25718879699707,
+        8.245330810546875,
+        8.227892875671387,
+        8.214822769165039,
+        8.202910423278809,
+        8.210545539855957,
+        8.268415451049805,
+        8.194720268249512,
+        8.240838050842285,
+        8.214896202087402,
+        8.26819896697998,
+        8.17040729522705,
+        8.177323341369629,
+        8.157244682312012,
+        8.211464881896973,
+        8.16208267211914,
+        8.188387870788574,
+        8.125688552856445,
+        8.1570463180542,
+        8.191190719604492
+      ],
+      "coordinate_score_check_max_error": 3.814697265625e-06,
+      "holdout_loss_before": 8.317936102549234,
+      "holdout_loss_after": 8.230217695236206,
+      "basis_overlap": 0.14466258306159563,
+      "covariance_relative_change": 58.723876953125,
+      "groups": [
+        {
+          "offset": 201500,
+          "reference_energy": 0.30553311109542847,
+          "errors": {
+            "hadamard": 0.2873687562532723,
+            "weight_gram": 0.2866888903081417,
+            "frozen": 0.288692734669894,
+            "refreshed": 0.22255353862419724
+          },
+          "metric": {
+            "hadamard": 0.05945134645810224,
+            "weight_gram": 0.061676525728175724,
+            "frozen": 0.05511800788188437,
+            "refreshed": 0.2715894594000774
+          }
+        },
+        {
+          "offset": 201600,
+          "reference_energy": 0.27804964780807495,
+          "errors": {
+            "hadamard": 0.25980554427951574,
+            "weight_gram": 0.2619071928784251,
+            "frozen": 0.26054335199296474,
+            "refreshed": 0.20841726567596197
+          },
+          "metric": {
+            "hadamard": 0.06561455363235091,
+            "weight_gram": 0.058056016459306026,
+            "frozen": 0.06296104294005078,
+            "refreshed": 0.25043147035444924
+          }
+        },
+        {
+          "offset": 201700,
+          "reference_energy": 0.2103865146636963,
+          "errors": {
+            "hadamard": 0.19700771290808916,
+            "weight_gram": 0.19823435600847006,
+            "frozen": 0.19851717445999384,
+            "refreshed": 0.15424450300633907
+          },
+          "metric": {
+            "hadamard": 0.06359153663909112,
+            "weight_gram": 0.05776111018641816,
+            "frozen": 0.05641682986514429,
+            "refreshed": 0.26685175971045694
+          }
+        },
+        {
+          "offset": 201800,
+          "reference_energy": 0.21799802780151367,
+          "errors": {
+            "hadamard": 0.20576203148812056,
+            "weight_gram": 0.2061345186084509,
+            "frozen": 0.20531378127634525,
+            "refreshed": 0.15734541323035955
+          },
+          "metric": {
+            "hadamard": 0.056128931242139246,
+            "weight_gram": 0.0544202592688795,
+            "frozen": 0.05818514347623993,
+            "refreshed": 0.2782255196656095
+          }
+        },
+        {
+          "offset": 201900,
+          "reference_energy": 0.2520281970500946,
+          "errors": {
+            "hadamard": 0.23588629998266697,
+            "weight_gram": 0.2376437522470951,
+            "frozen": 0.2351422654464841,
+            "refreshed": 0.1871362440288067
+          },
+          "metric": {
+            "hadamard": 0.06404798056869476,
+            "weight_gram": 0.05707474390312117,
+            "frozen": 0.06700016824012023,
+            "refreshed": 0.2574789399790437
+          }
+        },
+        {
+          "offset": 202000,
+          "reference_energy": 0.2753390669822693,
+          "errors": {
+            "hadamard": 0.2590411289129406,
+            "weight_gram": 0.25935566518455744,
+            "frozen": 0.25924876099452376,
+            "refreshed": 0.20007036114111543
+          },
+          "metric": {
+            "hadamard": 0.05919224702820025,
+            "weight_gram": 0.058049887264058686,
+            "frozen": 0.05843815105533745,
+            "refreshed": 0.27336733092801846
+          }
+        },
+        {
+          "offset": 202100,
+          "reference_energy": 0.2420339584350586,
+          "errors": {
+            "hadamard": 0.22723348904401064,
+            "weight_gram": 0.22702927235513926,
+            "frozen": 0.2270336663350463,
+            "refreshed": 0.18357055727392435
+          },
+          "metric": {
+            "hadamard": 0.06115038355255897,
+            "weight_gram": 0.06199413576894963,
+            "frozen": 0.0619759813746843,
+            "refreshed": 0.24155040697242025
+          }
+        },
+        {
+          "offset": 202200,
+          "reference_energy": 0.21970915794372559,
+          "errors": {
+            "hadamard": 0.20606007985770702,
+            "weight_gram": 0.20652951393276453,
+            "frozen": 0.20571349002420902,
+            "refreshed": 0.16615413967519999
+          },
+          "metric": {
+            "hadamard": 0.06212339173187542,
+            "weight_gram": 0.05998677585545509,
+            "frozen": 0.06370088552749942,
+            "refreshed": 0.24375414648051552
+          }
+        },
+        {
+          "offset": 202300,
+          "reference_energy": 0.19943109154701233,
+          "errors": {
+            "hadamard": 0.1858131354674697,
+            "weight_gram": 0.18526602955535054,
+            "frozen": 0.1873824903741479,
+            "refreshed": 0.1654730192385614
+          },
+          "metric": {
+            "hadamard": 0.06828401717057464,
+            "weight_gram": 0.0710273502580846,
+            "frozen": 0.06041485848270656,
+            "refreshed": 0.1702747151661953
+          }
+        },
+        {
+          "offset": 202400,
+          "reference_energy": 0.3627419173717499,
+          "errors": {
+            "hadamard": 0.34100466780364513,
+            "weight_gram": 0.3385928776115179,
+            "frozen": 0.3393761683255434,
+            "refreshed": 0.28919033519923687
+          },
+          "metric": {
+            "hadamard": 0.059924835060701565,
+            "weight_gram": 0.06657361226737757,
+            "frozen": 0.06441425136500145,
+            "refreshed": 0.202765599039206
+          }
+        },
+        {
+          "offset": 202500,
+          "reference_energy": 0.3148549199104309,
+          "errors": {
+            "hadamard": 0.2955965232104063,
+            "weight_gram": 0.29548203106969595,
+            "frozen": 0.2956244060769677,
+            "refreshed": 0.2404931467026472
+          },
+          "metric": {
+            "hadamard": 0.06116593860277997,
+            "weight_gram": 0.061529573195953535,
+            "frozen": 0.06107738077884839,
+            "refreshed": 0.23617789815365742
+          }
+        },
+        {
+          "offset": 202600,
+          "reference_energy": 0.19814841449260712,
+          "errors": {
+            "hadamard": 0.18620041199028492,
+            "weight_gram": 0.18759048590436578,
+            "frozen": 0.18726497841998935,
+            "refreshed": 0.14058236172422767
+          },
+          "metric": {
+            "hadamard": 0.060298249334556075,
+            "weight_gram": 0.05328293246896132,
+            "frozen": 0.054925678312827575,
+            "refreshed": 0.2905198758001025
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.0615925220600958,
+        "weight_gram": 0.060397950858933735,
+        "frozen": 0.06059342147448055,
+        "refreshed": 0.24738631249931786
+      },
+      "cost_adjusted": {
+        "hadamard": 0.0615925220600958,
+        "weight_gram": 0.060397950858933735,
+        "frozen": 0.051937218406697606,
+        "refreshed": 0.212045410713701
+      },
+      "seconds": 5.264480464044027
+    },
+    {
+      "seed": 1,
+      "train_preupdate_loss": [
+        8.317937850952148,
+        8.305709838867188,
+        8.311986923217773,
+        8.30391788482666,
+        8.29149055480957,
+        8.270500183105469,
+        8.287918090820312,
+        8.27109146118164,
+        8.265995025634766,
+        8.264877319335938,
+        8.273516654968262,
+        8.257237434387207,
+        8.251296997070312,
+        8.24256706237793,
+        8.222415924072266,
+        8.20621395111084,
+        8.202020645141602,
+        8.206197738647461,
+        8.26479721069336,
+        8.188127517700195,
+        8.240142822265625,
+        8.202409744262695,
+        8.26611042022705,
+        8.161792755126953,
+        8.177804946899414,
+        8.159736633300781,
+        8.205428123474121,
+        8.156606674194336,
+        8.184782981872559,
+        8.115352630615234,
+        8.147514343261719,
+        8.189506530761719
+      ],
+      "coordinate_score_check_max_error": 7.62939453125e-06,
+      "holdout_loss_before": 8.317012786865234,
+      "holdout_loss_after": 8.225164333979288,
+      "basis_overlap": 0.15731069954500956,
+      "covariance_relative_change": 60.47744369506836,
+      "groups": [
+        {
+          "offset": 201500,
+          "reference_energy": 0.3109667897224426,
+          "errors": {
+            "hadamard": 0.2912670695222914,
+            "weight_gram": 0.28657622914761305,
+            "frozen": 0.2894412190653384,
+            "refreshed": 0.21988174878060818
+          },
+          "metric": {
+            "hadamard": 0.06334991661885969,
+            "weight_gram": 0.07843461546681463,
+            "frozen": 0.0692214454035982,
+            "refreshed": 0.2929092235962997
+          }
+        },
+        {
+          "offset": 201600,
+          "reference_energy": 0.29156988859176636,
+          "errors": {
+            "hadamard": 0.2736056833527982,
+            "weight_gram": 0.26961748907342553,
+            "frozen": 0.27198841562494636,
+            "refreshed": 0.2125317754689604
+          },
+          "metric": {
+            "hadamard": 0.06161200433190217,
+            "weight_gram": 0.07529035190968192,
+            "frozen": 0.06715876272887855,
+            "refreshed": 0.27107776288061425
+          }
+        },
+        {
+          "offset": 201700,
+          "reference_energy": 0.20902138948440552,
+          "errors": {
+            "hadamard": 0.19618316739797592,
+            "weight_gram": 0.19300055084750056,
+            "frozen": 0.1943053132854402,
+            "refreshed": 0.14966500690206885
+          },
+          "metric": {
+            "hadamard": 0.06142061402470689,
+            "weight_gram": 0.07664688612215076,
+            "frozen": 0.07040464248786005,
+            "refreshed": 0.28397276818775086
+          }
+        },
+        {
+          "offset": 201800,
+          "reference_energy": 0.21675685048103333,
+          "errors": {
+            "hadamard": 0.20355611573904753,
+            "weight_gram": 0.20012632571160793,
+            "frozen": 0.20200180262327194,
+            "refreshed": 0.15226057404652238
+          },
+          "metric": {
+            "hadamard": 0.060901118985122404,
+            "weight_gram": 0.07672433296810888,
+            "frozen": 0.06807188711690793,
+            "refreshed": 0.2975512713502658
+          }
+        },
+        {
+          "offset": 201900,
+          "reference_energy": 0.2554562985897064,
+          "errors": {
+            "hadamard": 0.23850886151194572,
+            "weight_gram": 0.236784222535789,
+            "frozen": 0.23781020939350128,
+            "refreshed": 0.1843657111749053
+          },
+          "metric": {
+            "hadamard": 0.0663418250844553,
+            "weight_gram": 0.07309303453075944,
+            "frozen": 0.06907674343370518,
+            "refreshed": 0.2782886458751255
+          }
+        },
+        {
+          "offset": 202000,
+          "reference_energy": 0.27858126163482666,
+          "errors": {
+            "hadamard": 0.2634430774487555,
+            "weight_gram": 0.2563867988064885,
+            "frozen": 0.2591055459342897,
+            "refreshed": 0.19392987340688705
+          },
+          "metric": {
+            "hadamard": 0.054340281529469014,
+            "weight_gram": 0.07966961847359055,
+            "frozen": 0.06991035788353328,
+            "refreshed": 0.303866052336655
+          }
+        },
+        {
+          "offset": 202100,
+          "reference_energy": 0.2567484378814697,
+          "errors": {
+            "hadamard": 0.24013174045830965,
+            "weight_gram": 0.2386195259168744,
+            "frozen": 0.23972258158028126,
+            "refreshed": 0.19025379279628396
+          },
+          "metric": {
+            "hadamard": 0.06471976055734108,
+            "weight_gram": 0.07060962907577528,
+            "frozen": 0.06631337834681827,
+            "refreshed": 0.2589875351681151
+          }
+        },
+        {
+          "offset": 202200,
+          "reference_energy": 0.22663022577762604,
+          "errors": {
+            "hadamard": 0.21205695252865553,
+            "weight_gram": 0.21013765968382359,
+            "frozen": 0.2111004050821066,
+            "refreshed": 0.1671626092866063
+          },
+          "metric": {
+            "hadamard": 0.06430419066550319,
+            "weight_gram": 0.07277302062075897,
+            "frozen": 0.06852493149240213,
+            "refreshed": 0.2623993171562672
+          }
+        },
+        {
+          "offset": 202300,
+          "reference_energy": 0.2189030945301056,
+          "errors": {
+            "hadamard": 0.20513032423332334,
+            "weight_gram": 0.2067453390918672,
+            "frozen": 0.2045910181477666,
+            "refreshed": 0.18176260218024254
+          },
+          "metric": {
+            "hadamard": 0.06291720236457454,
+            "weight_gram": 0.055539440702453535,
+            "frozen": 0.06538087738348841,
+            "refreshed": 0.16966636506253296
+          }
+        },
+        {
+          "offset": 202400,
+          "reference_energy": 0.4069574177265167,
+          "errors": {
+            "hadamard": 0.3796414267271757,
+            "weight_gram": 0.38246989995241165,
+            "frozen": 0.3810562863945961,
+            "refreshed": 0.31973053980618715
+          },
+          "metric": {
+            "hadamard": 0.06712247967353158,
+            "weight_gram": 0.06017218683690673,
+            "frozen": 0.06364580224785754,
+            "refreshed": 0.21433907853953338
+          }
+        },
+        {
+          "offset": 202500,
+          "reference_energy": 0.3347715735435486,
+          "errors": {
+            "hadamard": 0.3142835767939687,
+            "weight_gram": 0.3114429274573922,
+            "frozen": 0.31173165747895837,
+            "refreshed": 0.25012984964996576
+          },
+          "metric": {
+            "hadamard": 0.061199929649686124,
+            "weight_gram": 0.06968526580445056,
+            "frozen": 0.06882279705147387,
+            "refreshed": 0.252834262472325
+          }
+        },
+        {
+          "offset": 202600,
+          "reference_energy": 0.19480252265930176,
+          "errors": {
+            "hadamard": 0.1810358758084476,
+            "weight_gram": 0.18040567450225353,
+            "frozen": 0.18029346270486712,
+            "refreshed": 0.13531646458432078
+          },
+          "metric": {
+            "hadamard": 0.07066975654586993,
+            "weight_gram": 0.07390483429327799,
+            "frozen": 0.07448086275458621,
+            "refreshed": 0.3053659534944453
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.06320256271037983,
+        "weight_gram": 0.0714905524186561,
+        "frozen": 0.06810576217897268,
+        "refreshed": 0.2637086824932343
+      },
+      "cost_adjusted": {
+        "hadamard": 0.06320256271037983,
+        "weight_gram": 0.0714905524186561,
+        "frozen": 0.05837636758197658,
+        "refreshed": 0.2260360135656294
+      },
+      "seconds": 4.6242097299546
+    },
+    {
+      "seed": 2,
+      "train_preupdate_loss": [
+        8.317863464355469,
+        8.306207656860352,
+        8.312581062316895,
+        8.300154685974121,
+        8.29170036315918,
+        8.270519256591797,
+        8.286094665527344,
+        8.271596908569336,
+        8.267589569091797,
+        8.264596939086914,
+        8.284027099609375,
+        8.262872695922852,
+        8.256677627563477,
+        8.246379852294922,
+        8.231744766235352,
+        8.215887069702148,
+        8.204872131347656,
+        8.208852767944336,
+        8.269304275512695,
+        8.194952011108398,
+        8.24705982208252,
+        8.213311195373535,
+        8.272542953491211,
+        8.1759033203125,
+        8.184904098510742,
+        8.165157318115234,
+        8.211034774780273,
+        8.168651580810547,
+        8.182869911193848,
+        8.123868942260742,
+        8.15493392944336,
+        8.201587677001953
+      ],
+      "coordinate_score_check_max_error": 3.814697265625e-06,
+      "holdout_loss_before": 8.318652311960856,
+      "holdout_loss_after": 8.233596165974935,
+      "basis_overlap": 0.16701565206100702,
+      "covariance_relative_change": 57.477264404296875,
+      "groups": [
+        {
+          "offset": 201500,
+          "reference_energy": 0.30325931310653687,
+          "errors": {
+            "hadamard": 0.28561732079833746,
+            "weight_gram": 0.28595864260569215,
+            "frozen": 0.27975556440651417,
+            "refreshed": 0.2167719486169517
+          },
+          "metric": {
+            "hadamard": 0.05817461012978575,
+            "weight_gram": 0.05704909875188857,
+            "frozen": 0.07750379851241596,
+            "refreshed": 0.2851927731538507
+          }
+        },
+        {
+          "offset": 201600,
+          "reference_energy": 0.2747999429702759,
+          "errors": {
+            "hadamard": 0.2567233107984066,
+            "weight_gram": 0.2593434832524508,
+            "frozen": 0.2524004166480154,
+            "refreshed": 0.20245222514495254
+          },
+          "metric": {
+            "hadamard": 0.0657810623120273,
+            "weight_gram": 0.05624622607544327,
+            "frozen": 0.08151212143695163,
+            "refreshed": 0.2632741369715238
+          }
+        },
+        {
+          "offset": 201700,
+          "reference_energy": 0.21006640791893005,
+          "errors": {
+            "hadamard": 0.19649064727127552,
+            "weight_gram": 0.19948675762861967,
+            "frozen": 0.19378428859636188,
+            "refreshed": 0.1524730366654694
+          },
+          "metric": {
+            "hadamard": 0.0646260426983345,
+            "weight_gram": 0.05036336078252612,
+            "frozen": 0.07750939088201036,
+            "refreshed": 0.27416744935100423
+          }
+        },
+        {
+          "offset": 201800,
+          "reference_energy": 0.21677497029304504,
+          "errors": {
+            "hadamard": 0.20146805979311466,
+            "weight_gram": 0.20573303010314703,
+            "frozen": 0.19957439228892326,
+            "refreshed": 0.1547169080004096
+          },
+          "metric": {
+            "hadamard": 0.07061198292052762,
+            "weight_gram": 0.05093733919082577,
+            "frozen": 0.07934762016513874,
+            "refreshed": 0.2862787258544789
+          }
+        },
+        {
+          "offset": 201900,
+          "reference_energy": 0.2527340054512024,
+          "errors": {
+            "hadamard": 0.23711992241442204,
+            "weight_gram": 0.23826676700264215,
+            "frozen": 0.2333067413419485,
+            "refreshed": 0.18424782156944275
+          },
+          "metric": {
+            "hadamard": 0.06178069709655709,
+            "weight_gram": 0.05724294371361738,
+            "frozen": 0.07686842170119002,
+            "refreshed": 0.27098127835821795
+          }
+        },
+        {
+          "offset": 202000,
+          "reference_energy": 0.2723359167575836,
+          "errors": {
+            "hadamard": 0.2541815210133791,
+            "weight_gram": 0.25604068324901164,
+            "frozen": 0.24998245341703296,
+            "refreshed": 0.19283001450821757
+          },
+          "metric": {
+            "hadamard": 0.06666177550265773,
+            "weight_gram": 0.05983505114779619,
+            "frozen": 0.08208048209978969,
+            "refreshed": 0.291940568089435
+          }
+        },
+        {
+          "offset": 202100,
+          "reference_energy": 0.24225400388240814,
+          "errors": {
+            "hadamard": 0.22654041554778814,
+            "weight_gram": 0.22893816139549017,
+            "frozen": 0.223810451105237,
+            "refreshed": 0.18381337635219097
+          },
+          "metric": {
+            "hadamard": 0.06486410165690182,
+            "weight_gram": 0.05496644956746133,
+            "frozen": 0.07613311846900894,
+            "refreshed": 0.2412369933773506
+          }
+        },
+        {
+          "offset": 202200,
+          "reference_energy": 0.2191474735736847,
+          "errors": {
+            "hadamard": 0.20763912238180637,
+            "weight_gram": 0.20568529423326254,
+            "frozen": 0.20133897475898266,
+            "refreshed": 0.16276587825268507
+          },
+          "metric": {
+            "hadamard": 0.052514186014600894,
+            "weight_gram": 0.06142977202014477,
+            "frozen": 0.08126262431546682,
+            "refreshed": 0.2572769578474846
+          }
+        },
+        {
+          "offset": 202300,
+          "reference_energy": 0.20233888924121857,
+          "errors": {
+            "hadamard": 0.19055974716320634,
+            "weight_gram": 0.1904229773208499,
+            "frozen": 0.18809997523203492,
+            "refreshed": 0.16987091908231378
+          },
+          "metric": {
+            "hadamard": 0.05821491914967325,
+            "weight_gram": 0.05889086356584228,
+            "frozen": 0.07037161300321615,
+            "refreshed": 0.16046332111766248
+          }
+        },
+        {
+          "offset": 202400,
+          "reference_energy": 0.3634876608848572,
+          "errors": {
+            "hadamard": 0.34123818576335907,
+            "weight_gram": 0.3414207622408867,
+            "frozen": 0.33628519531339407,
+            "refreshed": 0.28821590822190046
+          },
+          "metric": {
+            "hadamard": 0.06121108779135731,
+            "weight_gram": 0.060708797075124554,
+            "frozen": 0.07483738376494742,
+            "refreshed": 0.207082002397877
+          }
+        },
+        {
+          "offset": 202500,
+          "reference_energy": 0.31213364005088806,
+          "errors": {
+            "hadamard": 0.2930148309096694,
+            "weight_gram": 0.29413321940228343,
+            "frozen": 0.2873213468119502,
+            "refreshed": 0.23334090504795313
+          },
+          "metric": {
+            "hadamard": 0.061251998144454034,
+            "weight_gram": 0.057668954380149406,
+            "frozen": 0.07949253158003933,
+            "refreshed": 0.2524326919395459
+          }
+        },
+        {
+          "offset": 202600,
+          "reference_energy": 0.19584020972251892,
+          "errors": {
+            "hadamard": 0.18377504544332623,
+            "weight_gram": 0.18520611617714167,
+            "frozen": 0.1807031943462789,
+            "refreshed": 0.13753831526264548
+          },
+          "metric": {
+            "hadamard": 0.061607186268271996,
+            "weight_gram": 0.05429984761783313,
+            "frozen": 0.07729268365106057,
+            "refreshed": 0.29770134816787586
+          }
+        }
+      ],
+      "metric": {
+        "hadamard": 0.062249125839619834,
+        "weight_gram": 0.05694183378201212,
+        "frozen": 0.07791060527262872,
+        "refreshed": 0.256473393942078
+      },
+      "cost_adjusted": {
+        "hadamard": 0.062249125839619834,
+        "weight_gram": 0.05694183378201212,
+        "frozen": 0.06678051880511032,
+        "refreshed": 0.21983433766463828
+      },
+      "seconds": 4.597716527990997
+    }
+  ],
+  "boundary": "Actual one-pass readout-only learning; all residual writers remain zero, so model has no learned contextual computation. Not official Noise data, validation, full-model training or elapsed-time comparison.",
+  "execution": {
+    "capture_id": "7717490fe0de4306aa48f026b7b6e7ab",
+    "receipt_sha256": "22e071c897932ad1279837156f1314ce6fd4e06d880d5dd2c1f027117617fd43",
+    "raw_result_sha256": "8539e1fbf4767d88016a15fd1210031c23adab6dc4898feb360575d6feed72a2",
+    "script_sha256": "03f2ba318f71097e290c0357a28bf87cfbdc0cca32560aae6bf56662cf1cebba",
+    "independent_execution_attested": false
+  }
+}
