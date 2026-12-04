@@ -1,0 +1,2350 @@
+{
+  "experiment": "SCT-WRITER-TRAIN",
+  "base": "73d2c57b3c697230f9a821f6afdcc3586c8cad33",
+  "source": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.11.0+cu130",
+  "train": [
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=206000&length=64",
+      "raw_sha256": "12a22b180788a59403178a99625f77cf949671afad8d7d31dda9f9ffba30c551",
+      "indices": [
+        206000,
+        206001,
+        206002,
+        206003,
+        206004,
+        206005,
+        206006,
+        206007,
+        206008,
+        206009,
+        206010,
+        206011,
+        206012,
+        206013,
+        206014,
+        206015,
+        206016,
+        206017,
+        206018,
+        206019,
+        206020,
+        206021,
+        206022,
+        206023,
+        206024,
+        206025,
+        206026,
+        206027,
+        206028,
+        206029,
+        206030,
+        206031
+      ],
+      "text_sha256": [
+        "0d0cb1afe9cc2555d0d7b90f651ce5a06719fe3c17c51b93363acac2f92b3906",
+        "f2f962acffb5b302e773a8f35139c7bccbcc35170e27f51705c6424b3ad29e0a",
+        "255c8a4728a75815fb800b9fdf33d85c94853b12312d6ced2fa3ab49b677a441",
+        "4ef6a2eb0b7a4ce85bc08e85b16994a2fdb5cb182ef425be04e0b84f5ad42a4c",
+        "dcb7898027f6c0f66f544f4c4f3bf87172fbfd809ed2dc9e30e167374c8b4478",
+        "fbe714a00dc497c9017b273a07d0944fb4dfa5fa5cca4bd4f05630eb66e63462",
+        "2e71a532e09a67f5e6ebdb62594bdb28e11e4860324c741740934d2b0f4fcc62",
+        "04bc548bc3abd60d8aaf656e2adc05ef640183f54efe25af7739f1cd59192e15",
+        "0c47b12bbdbe5f80930e47490d6dee8d847e16f08a8d024879e2a3f0cec462bd",
+        "1f73dcabce15a586b08015905b3131a4142d45b2099048bf21898581152d1343",
+        "03352f29b8a6de2184e87d99477c7b35e641dee8344e75adca8ef39994240c1b",
+        "5558e7055e368097ad31bac9a510e6cc6a2f616711d8617117b868b9425a464f",
+        "b4ca4b2fb19d09f313e3e19bd1c8f5496f4fef538fcc78a630f08968ac95179d",
+        "cc98b02d1a0ca625f511b2eaf20c84b6f9283122e92c82b8f97205b72e8273f1",
+        "729e7479381f61059ad34d2fdabd13126f8c5cd60a7a751ff26b8ff8f4799b5a",
+        "269ad7e6e63216c248748f79a0a395333a9e807008533133a3665823d35f5c3a",
+        "dad0ae475ad0d7b195724cba90f45f5fc1cb50227f8d42dfd16eefe87f50da16",
+        "b2a4fc8b3b9a2afc8957edff92641352320e6cb6f3fcfd384fff5e7b09463b62",
+        "6ace9e3e49106a5e19e836c520d2de0b5d8dfc3684406d0b78362cf3f71aa0d3",
+        "720c9f306bed6837bf1e2c86fe222c3ca6c0f588fa1b9ba3d01d990ccd637bd5",
+        "58f38b91f1358849459ef8dbac7723023cf502af256a7c69bed6507f45c75aa2",
+        "160d9df861f410186963c9a92bf095af0da549d3605af16a1e0c805044b84e69",
+        "b999819300994c3af232c54c97db5c0307f996f607b667c29810a285ccdc109d",
+        "74ad64c1bcf8930ccc2eb710577dbae88d2a4672d9a0d52a831cae5bc7c64506",
+        "dff7752c34362a7f88090c2c3ad06796fe361ab19f2772f6953990b03bd986ab",
+        "879a456d1b4a6cc45a3bc1281c9ee102a8c57f2bd883f1b441fd68064561b1f2",
+        "1f795f9116685037c0151775a7d0d6e3c1ff62cb3f926b5260aec6da78b88a79",
+        "dc26e6156bdf00d1103bd46672852cbab4afb7521ed71f0a7f67f7a048d7075a",
+        "3b1299f926e4850df0a5b628ac05830294ef74804c11a5c9a57113b669944544",
+        "65c4fdc8c87c5744f0884e3b9c054b073d4e5fec96670bd205eff2a8a9deeda8",
+        "3eb805dcf351661a1bbd623701f55d865b7fca6f8f7cb748cfdf57b5561e5acb",
+        "09bfca18ecd39f4e627cac4f6e40d3ed3f4ceb06b672de6ae99b555bd4f18881"
+      ],
+      "token_sha256": "3f88377b5c5afc3af0d749a61b153ac827bc1e07da6da07cc6297596477d2d84"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=206100&length=64",
+      "raw_sha256": "2272d72adac762d775a8b8868a37d6d7cd2b706d84489d31b38155adfceb5c46",
+      "indices": [
+        206100,
+        206101,
+        206102,
+        206103,
+        206104,
+        206105,
+        206106,
+        206107,
+        206108,
+        206109,
+        206110,
+        206111,
+        206112,
+        206113,
+        206114,
+        206115,
+        206116,
+        206117,
+        206118,
+        206119,
+        206120,
+        206121,
+        206122,
+        206123,
+        206124,
+        206125,
+        206126,
+        206127,
+        206128,
+        206129,
+        206130,
+        206131
+      ],
+      "text_sha256": [
+        "2e6cd55fe280d39b2da135cf25078ae6076c79fbfdac52bf5ceced5f1aeff6c8",
+        "8b27d947e8ea2c6d0183aed2e39aa6cea396cdf9e9afd8255e9b083191a63d55",
+        "f29c5e2b6e14aa5c6f00802a99eed8e4b5522a4472588dfa00c06d2f407f2042",
+        "ee6adbcf9ccc873e2ba4c973517c4ecfa6c992513bb16eaa51f46deb5d8ddbd2",
+        "eaacf1ee7dafb3dcf1e22ad2c99408af01e4b577b6bafbce144566921d3649db",
+        "b1579ea402ce63b0d791a655244afe3faa6c8a74688ab1b955f3a0e545794d74",
+        "eac11bc2b08f46d88599d6cc097c97f7d6bc4693cf6f38fd170b157a77af1c7c",
+        "c752c131b471fb3da1d6491c1765d0d96879f39a490de4bf0bfbf7df339d0379",
+        "995abd4729af046aabc5791b5ae04490d9cc63f749a311b086b38eaa162c4cc8",
+        "6ff1475559c9547b81f8a713bb2b3db90a28eb3b0716a1679ee6ff92e14cd6c2",
+        "9ddca2d6d95eca98a81e853ef529df02396613c0e8f8632ea92a6ffd51e0f85b",
+        "c815f5be72d39e1d16241ff1fffd9bc1410909e1a972b5e3e89cdd17681a0cec",
+        "f36cbfa85edfc97af94325d274bbc4557222ede0e0dce3aecc2848605e1f6527",
+        "7d191812b4b49432a8979e0fd0ae9299aa9110888ef4fc785ad066e455c5838c",
+        "523a2d014ace0559743208c46608dd8035ed12a5e722dd3734ccc3aa3727cc77",
+        "5c7bf18439e8a19ee4f8b2214e140a3a46986a9a3a5d9b13d33d0c7a47b96ea2",
+        "80c7f35762f5dff70c62c7ce5a3fece0c129b6af653aa28bfef19c27475e9ec0",
+        "9a4b979c9a8e8057bc587b51e8fa188301a4d0586361bd182d8c23780580fd22",
+        "fd35b92cbb066d7fd8d9a3da92aa175e06ff31cd843c080ce9634a8c1f4c3a64",
+        "c79ebcb441e15e50886a8cc831154ee6e0d75f37e6a2cf59e8993a2c5f5be38a",
+        "4b97b79d90d86cb50add23882dfdcdf76f57736a657378632c91c70951e4dcd4",
+        "9081f544e886d782956a7ffba2f2143f5d7ba80cb6db4f832660f6cc835e40b3",
+        "4d4624a92182f294237318d341b840b2c0f190775ef8c9a57794699a8f496f5b",
+        "e0fbb7e0fc35e6092fed63bc700c568b16f1e31c6f9026fcb316e0471dc33ecc",
+        "1a70ca20d38c300f01f513f7811657cd8fec7c74f7f14c5aadc8371c198e0f7e",
+        "a84dbef465f197ed75b358d776b8bc4c4bd24f8285fb1040126b26e2eac8d394",
+        "1a14e9d50bdf116427a6f0fdfe15f5a394e98a709f55029b252f6b4802406c4e",
+        "89679cec0536490d05529c0529e5727b3b05e00b834132814297b610c4276f69",
+        "e16d55e5805111972b31ac1cd7120109f4bd8210dedc30bdcb560013d00685f0",
+        "e8d26e71dc9a450beffb3ea1c4f7a3be7964b3fe125d70ec4d61e5ed07dd784d",
+        "525464818ddabfce81bd66f7c52b603b6a3ca6606694a6b5ef561e32a8f36d4c",
+        "1e30c305d1cdecc7b73ebb2a3e56ad2abf400e88d55ab57384439b58df03df19"
+      ],
+      "token_sha256": "7611e9061c4a6a2a910a5e28520a8391710a43339e7f46c4e753ae5bac9dfcc5"
+    }
+  ],
+  "holdout": [
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207000&length=16",
+      "raw_sha256": "b082127fc780c3a28046f86df981f2097a89cea7a966a4fe70139515230c8861",
+      "indices": [
+        207000,
+        207001,
+        207002,
+        207003,
+        207004,
+        207005,
+        207006,
+        207007
+      ],
+      "text_sha256": [
+        "e1cabbbe1f14d71c866b210091c65e07c8dca062fea9ace4d5020de9dac8cadb",
+        "6c15ee03693cc7ad1b4eddf62e994fa92843c964319c2604fc65bb8690966257",
+        "c20492438189989c3955d6a0bddccdf1db13b17032ad60bd84e8eb9b1fb06dbd",
+        "6aa8925ced59a1242f1954711d1bbfd1633f28009727782c4808d1b56d3c47f5",
+        "8c92afd125db2efc1a803aee7656f807dd72ee18e26db7bc4840331bbe1f54e2",
+        "eca9f0b384c62dbc476e0bcb34bddcccabc2e6bfffa607db42b63ee7ad82849b",
+        "a45bf01ed39aa06e27e4b15498157dc1d4431ba0a41df6365d79df6af09d7cba",
+        "da3a6e7c15952f51840f5ba6798f061a4a5333c1fc3b97dbf56aa6bf0c989117"
+      ],
+      "token_sha256": "1a11a3c6d4a9df423a7f4d1c862d5d90ce38e1b2dd25f1f8378fad19cac1d7e1"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207100&length=16",
+      "raw_sha256": "1c0caef45b664b8f85d5b99bc2985154786e289c7216b4dacf97971c06cd9a6e",
+      "indices": [
+        207100,
+        207101,
+        207102,
+        207103,
+        207104,
+        207105,
+        207106,
+        207107
+      ],
+      "text_sha256": [
+        "6e0e1d518f61833a87696da978d2826c9c6e6e4455c07f07f7d77b93a236f451",
+        "0be52a2f9d4217692bda7fb99144d70b44578809bef807e7240f48c53f5abdcd",
+        "4d97ab488de20398d391a9fcb6af05f1cce65dcb91817d91d0fb32f592a4d496",
+        "fa186047f91d2f28b4fd4cf1891d921de256f5257756a21c80efc3e6381ff321",
+        "1f302183e30ddd5ca731165a8947b89000514f9b25c1e74fbbcc9c3798e1c24b",
+        "eac0875f125407e2213f53d525f449c326a273fb5ea250d32276d1dc1fa84463",
+        "f2f42c3d2a22287d5202c09d6d6ad9fad1ba9c1c51836014d0fabd893dfc8cc2",
+        "a4c1bb324ee9e85e07b5b9884f1a2809c179a784fb4f29e2000e1851893c851d"
+      ],
+      "token_sha256": "6711c3e68d013499dfcf7d47b5a2ceb6971ff2b07d18cb00a4ca3d0785ed1a2e"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207200&length=16",
+      "raw_sha256": "44623da5066aa10672335c3a7750921956e788f7349b2f8229c1ab337e1ec4dc",
+      "indices": [
+        207200,
+        207201,
+        207202,
+        207203,
+        207204,
+        207205,
+        207206,
+        207207
+      ],
+      "text_sha256": [
+        "2f4688610af854e2c35474b1ee166b7b68a219e78d0e64dec065bf260810ec0e",
+        "d6f695b162469d14465592d236047fca11ce1459f079202d4971dcdf03d9f678",
+        "fd323c7cca172c4c8e9628be8ba652d2019f1b0418f9c08427de69366f8510db",
+        "b7832d5e95a407435ce34a30a17b8cd28020e99325d62c90a253af3fffec453d",
+        "cdbd4ff1ea9df3029216429098f3280b3a32f0fd091eb67848be0103af9842c5",
+        "45f04c1937ff5ab567f9fabc8e5fbfb7d3cfd361e3be7d2c77d57f20f19cf38a",
+        "5c69dbfa6afdb3a330edb81c3730f98696e03af3b2dce6a42096213856996ae3",
+        "fee8171043a658b05d34cf25da9282a3c43a8c8d71a48d502e8920f92b63e346"
+      ],
+      "token_sha256": "4372f65f1279be175d97fc4ce97ddfed0e4c551c0b46e2c72188b4a7d43ae306"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207300&length=16",
+      "raw_sha256": "8bb1cd8bda752d60ce721e697e0b5054bf06237e5cf2e8a41912800f67ad1a0a",
+      "indices": [
+        207300,
+        207301,
+        207302,
+        207303,
+        207304,
+        207305,
+        207306,
+        207307
+      ],
+      "text_sha256": [
+        "de91c5931d1b86f28e6bada50e1fc28e10b19460fe5a527ae2cc072df9498845",
+        "038b27af26a55ad427396bc98b87047e3bcc2fdabdb86b5f7b3d2f61e6d62ed2",
+        "7b60172c3380947e7347ead32468840f58d2454ba166f96f074192f83d4bd36c",
+        "93d5c6025327d66c6fd90fa542e03f17cb232fe1f038886b20baec173bf5f496",
+        "202b75cfaf914c665b03992a58f56db8f4626ff42a39b12cd0e415ec1ee49b12",
+        "c9ccca89cc6da734d38926c6db9e5e5102d347dc738f55d6665dcd9c896ed048",
+        "4b48edc6982506e13693ec3710eefcf7b940238628027d38a083640fa4c7ea42",
+        "5c106fac6b07638c89e171ca1a9a9a028adeffc31ae6a2071233187b97fc4bcf"
+      ],
+      "token_sha256": "c70fa4797bd5e8c66fcc2a8c99a14063fc6ba25fbf72e4435a814cc582c7e009"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207400&length=16",
+      "raw_sha256": "b0d54a3e8d5ed90ad78d71e87931cb5538c589c43371c6519fa7c5693b85e1c1",
+      "indices": [
+        207400,
+        207401,
+        207402,
+        207403,
+        207404,
+        207405,
+        207406,
+        207407
+      ],
+      "text_sha256": [
+        "001695adfbbc029ea6953a887ed5dd8dc869ebce784e77a42ca61c407cd1ae08",
+        "63e82531dd31526d2f29784c217e1d4c303b6e4dc9c12d870f37a51b2329feab",
+        "851244e3f79e1bf79b0546230af1caf83bc70f1faf5408bfde0de76375634d22",
+        "3a48f05c78760777a3319aa93fdd062f382afed2065527aa620aa2038a06eefb",
+        "18bfda4185929107a4669e9338da68f8a9d36fb5be32aefa013ab77d2a07d43e",
+        "ad86d67cdaf6691fa967fd2ae68205a1af0e3d86e871acf684ddfb359ba91621",
+        "8055b1f0b3894fa68ef0326968bd37c17bebae8a3225fc21e9ec239ad3e7d5ee",
+        "c4666b9c31075a669d3620a9469d1423e7e2b4cf0dfd0457d1f10bdfa8fc623d"
+      ],
+      "token_sha256": "4edf5195c040a4c3d5c1efb1324ce704c38924a30128385688173a868157d54d"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207500&length=16",
+      "raw_sha256": "0cc3d4b127f7ee6a07c78af893991077f63ac333b021c75a93b9da22e56b091b",
+      "indices": [
+        207500,
+        207501,
+        207502,
+        207503,
+        207504,
+        207505,
+        207506,
+        207507
+      ],
+      "text_sha256": [
+        "4aafa6e3ba725b95b850685a522d460bf5b1ba45a74a1d07c19057cf3e01b754",
+        "be2adc31346fcfaa9d10cbc59cdd9b25a243a003ab605a582654acee4f4df201",
+        "d94b139ec7c7e6dab7f3a147f90c480b72e4a609eaf20a82cb64da96d70bded2",
+        "b778a9986cf14ab2f7077a342f4818e4a24141ebed060aa342326dd766c8ed78",
+        "cd0f048729ed774942c67177768b81fe235742c73a323926387329c0bf9ed750",
+        "a26b02c0962b67e54a09b69172127ac01cb748440b52122f8446cfb992107a8f",
+        "024530e30f9bd36f6f6e9db539af789e8ef467d3fe27cf04bc906907d31bed91",
+        "63981534ed7442055a8d56103e2f5a3ad1a855cd209921804e2e026bd4536886"
+      ],
+      "token_sha256": "8279ab56440103471a97413f005afbc3b572f9628b8bbd689d9421fc73931da4"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207600&length=16",
+      "raw_sha256": "3ef921b8e6b448402aaf6983070d1604909d818ce270e4e4fad8e0e50ec7ac75",
+      "indices": [
+        207600,
+        207601,
+        207602,
+        207603,
+        207604,
+        207605,
+        207606,
+        207607
+      ],
+      "text_sha256": [
+        "7a626fb19606f60fea3008c1ee1e130c91b1141e8d8cc15518a0340c66a5c48e",
+        "ac53095f1b23314fd201cf4435eb79165ed30241234a2180366ee3370f793aea",
+        "4f827c785785f0994f43d14e8a16ebb7671b10ca7c9fdf123de37f5cf6b2dfd5",
+        "104dce9c94b71abb6da67e7418a3c9a9d5064515ae74ea21044113b29ef10bb5",
+        "0a9405c12d113a51ebf299e2b0381e0dc9c13a6d5ae89d6bc3bb99157887ca8b",
+        "aa314f30a56df48b519315a29a1fe171a8be638240e9ed2364f117e07b39c164",
+        "7c1f2b1aa0d43b1a9b4ae20801e3b92115bc42ef6e434ee7a3293653aab197bd",
+        "92bb219987904cce78a4c8b4f4fef6ce76c41b66d2c44bd8218d700ed529383d"
+      ],
+      "token_sha256": "48576bbb1f9ba86d346c7cf69d818b4a63f2e1cfff8c8cbcab88479d03229fee"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207700&length=16",
+      "raw_sha256": "7e04a58602e020a24f6cf1de484d42bb949e1551ab10a7f0b991d3347af7e4df",
+      "indices": [
+        207700,
+        207701,
+        207702,
+        207703,
+        207704,
+        207705,
+        207706,
+        207707
+      ],
+      "text_sha256": [
+        "76fd2ca92902a068cd296c6ea05c9352cb9b5905c13dfa9426900eed098ecafe",
+        "e0116b589eb950f9433fc6f3e8f66e54088fdb73a64121f4c0e669b78abc9d13",
+        "4768a71c11414961259177f5bb85f43f481ca6c12e75adb9bc9df034c663562b",
+        "3ea83c2a9353b619ce60942d1a2ca1e913f008a208b747a67042776dc571125b",
+        "c73f72282d5e88f99e2cd63f86c6b0891cd2a8fa08ecc231a7ea0f814ee12f1e",
+        "040946aa0aa085eb049c5a181546eb68eb3e9f428b9f3939b70d9aa9c33761b0",
+        "e7d881da98ae2d8d66a472aaae09e25df8e9f94d15c9e6b200eb1cc56ea5d1c8",
+        "8a9613f879cf981e75e00bbe5d1a77c85096452dee76c64505930a13006d0705"
+      ],
+      "token_sha256": "9e15f7ebf9cb0507cfc48d15b9eb45dd964a4b109c8e9eb852a0bd595f898d63"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207800&length=16",
+      "raw_sha256": "404857d468b4936df7c4239ea741ca0cc7b403262fbeba2282da18c55fc8d2fa",
+      "indices": [
+        207800,
+        207801,
+        207802,
+        207803,
+        207804,
+        207805,
+        207806,
+        207807
+      ],
+      "text_sha256": [
+        "27b974a944250da557e5303dbcb026b31937d3a06f6e43ee207f45dc8a70b5c4",
+        "c43ae2fb7b137a34982e1b5e7474ed0c7f49ef25a64a33ff2d72c3b46b1a3b47",
+        "20f32aba82ae6c2cc343810b2cb46dcb0d06776beaf6b68ae780782c287799cf",
+        "a09438e1f40a771df12458569a91ffc5ac4d3d35f17c2d925611702f55b13104",
+        "528365976f46d2a761f3c3237a74bd6497a06f861fc5e27aea3b1784f7ec1ff8",
+        "5ec83ee206309031f329fea1ece82aba228c6773c52c4066f33ad7aa41071ac2",
+        "f09ee9c7c7867e05a655b8318f1c6eec5e22b870d4acc54a76b645401232a07f",
+        "185179a9912ad7cb224b8c3f2213bc84737bf8293c271a2d8b8b518670be9eef"
+      ],
+      "token_sha256": "459bf07078f2885ccff85ed352e82ee076b67b749617c40f5c88c03a9a25606b"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=207900&length=16",
+      "raw_sha256": "110cda291cd11695f3ca74c6c4b7619ba661a98caf6fd8dfc327aabcb7bcc31a",
+      "indices": [
+        207900,
+        207901,
+        207902,
+        207903,
+        207904,
+        207905,
+        207906,
+        207907
+      ],
+      "text_sha256": [
+        "e020f6441e271d2b5dd5ddd354acbd5f32847995c40cff3fe4be8f6209026064",
+        "6eba5aa278b730ea36d80aebeb01247ce800526df7152ad394d8c521d1fb3373",
+        "9d1459a491344409cf61db0554e8cdaafc85946fc393ee7eccd29735c84eca47",
+        "c1920e9a5726e2efa5511b5682b301ae0a24445d9178f27c04e11dccfd0ace93",
+        "597dee78a10dc379edaae922e06882fb1a80c89ae6bb6ff1231c06da627cc11b",
+        "64b046cf136724498bfbd5ea41477f492eb501ff415b7b5e3e85f385babb5c2b",
+        "a1e6ccadd8a4546e775af9111d3008451ba8131644a07045cfcddd2e315fc989",
+        "b89b122e7465d2757b30645f310fc05352c21c53f456643451a742fcb989b68a"
+      ],
+      "token_sha256": "878bf4aa43e2cb89d100cb0321dc1c003a89eafdceb8d994f4f66a9b15bda7e6"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=208000&length=16",
+      "raw_sha256": "ef1f8480e2d52cf7694461402ee13249d83b4ef0ca16e8118cf62105629045ae",
+      "indices": [
+        208000,
+        208001,
+        208002,
+        208003,
+        208004,
+        208005,
+        208006,
+        208007
+      ],
+      "text_sha256": [
+        "475d8beef9d105616c36efc8abfc19d178591c1580503f080f9af6a8427cb2fe",
+        "f00cb6634d55537be3afc6f2cacac26e7e6041f203d322ab113fb1f7552dafce",
+        "472e59dc6d4cf1350c77aea474aa05728cc350da3ce5c45d87709296e992e4b2",
+        "c495e92cca12afbfb0c750415bf3fecf44989dff7a8aabdb6777fbe15763607a",
+        "222bdd82e346f0b1d1b9fc2e0566e4ccf7277cfda640dfdf5a9d9f79880e84af",
+        "303098e3dd3cd138e1e18b60b3cfdc2664497dfeed55df6c04ff359073d0a743",
+        "3da788352090b9371b006a3730f471f77a40e10e815053a2f8d2bea065efeaab",
+        "a2786451594d56595527e5fb6f88cb54b4d08445ec917d6dfbf6e4f8da838ae1"
+      ],
+      "token_sha256": "e595549f0020dfbd4c2104779a303adf9f2af69f650cf048e000356a2fb3352f"
+    },
+    {
+      "url": "https://datasets-server.huggingface.co/rows?dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train&offset=208100&length=16",
+      "raw_sha256": "0493fd1ae9bb1431c0dfd47f00e86bd7c1d6805886824ef324faed8bd0ce9d30",
+      "indices": [
+        208100,
+        208101,
+        208102,
+        208103,
+        208104,
+        208105,
+        208106,
+        208107
+      ],
+      "text_sha256": [
+        "98193a385ff00fce04c12c23c7a27209eacca8a48a43fdc1f6450caffd788b83",
+        "25807b240f6b729611f6ccb03fd001901e502e0686f9943f3a004ff1457ca1b1",
+        "3ebc8481555c3c8db06570bf323e65599039e466e03c40cd08f39b60f934a6b9",
+        "d0ae7f0c1765a1fad9d63df337a5ddff966689636466b6b95ca882340a19f337",
+        "0dbf8ce904078ab8cbabdda4e749ce1659ecb9d36b6c238a7d0174c31c65e8b1",
+        "feef1ae5d532e73a3df4f4ff9379c06255eb7173232aa2e50a7f7fb9b15f47aa",
+        "e77acb22e574ae4889e1f387e2647767c39e86ef0fa3e55e59f2930c23ab1275",
+        "69b85fa2bec7db8bdce71f7169f7a6a08d9301529f712e14df00cb2622d6c9f7"
+      ],
+      "token_sha256": "c0c3d4ddf35b44809c64fc1828996f201f51be4d99e755effae0ecd6b5b9e325"
+    }
+  ],
+  "head_train_token_hashes": [
+    "a86e898cce7c9ab26b36b2d1fb6e9bc8495278ce8f3897b3a4ddea72134ccbaa",
+    "bb804c3782229f3ba4c80437dcb7860f293a7a8e092fdb1ba48b81fe97675f16",
+    "b91d98c5596315aa5e2579964e9c22a6e9c9bdd338ee1a9cd5b8ef716e7f8123",
+    "0f0a25746294349c1253aab11e9129b9f5e5156faf8132060b145bde528376f0"
+  ],
+  "train_tokens": 4096,
+  "probes": 32,
+  "refresh_every": 4,
+  "update_rule": "shared SGD on writer outer product, bounded residual RMS step",
+  "lr": 0.5,
+  "rms_cap": 0.05,
+  "methods": [
+    "hadamard",
+    "weight_gram",
+    "sct"
+  ],
+  "seeds": [
+    {
+      "seed": 0,
+      "baseline_holdout_loss": 8.227829694747925,
+      "arms": [
+        {
+          "method": "hadamard",
+          "holdout_loss": 8.210986057917276,
+          "holdout": [
+            {
+              "loss_sum": 1052.72314453125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.438720703125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1046.6328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1048.02294921875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1055.054931640625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1058.3829345703125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.093505859375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.922607421875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1048.57861328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.0423583984375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.1160888671875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.06591796875,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.229423522949219,
+              "post_loss": 8.2271728515625,
+              "effective_lr": 0.5,
+              "update_rms": 0.019840676337480545,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.219998359680176,
+              "post_loss": 8.218137741088867,
+              "effective_lr": 0.5,
+              "update_rms": 0.016141243278980255,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.14693832397461,
+              "post_loss": 8.145164489746094,
+              "effective_lr": 0.5,
+              "update_rms": 0.01686013676226139,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.137700080871582,
+              "post_loss": 8.13640022277832,
+              "effective_lr": 0.5,
+              "update_rms": 0.014743199571967125,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.148338317871094,
+              "post_loss": 8.146149635314941,
+              "effective_lr": 0.5,
+              "update_rms": 0.01711176335811615,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.196149826049805,
+              "post_loss": 8.192866325378418,
+              "effective_lr": 0.5,
+              "update_rms": 0.02198893390595913,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.161447525024414,
+              "post_loss": 8.158411026000977,
+              "effective_lr": 0.5,
+              "update_rms": 0.023588057607412338,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.16091251373291,
+              "post_loss": 8.158548355102539,
+              "effective_lr": 0.5,
+              "update_rms": 0.017650170251727104,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.233795166015625,
+              "post_loss": 8.232540130615234,
+              "effective_lr": 0.5,
+              "update_rms": 0.011855865828692913,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.193777084350586,
+              "post_loss": 8.192368507385254,
+              "effective_lr": 0.5,
+              "update_rms": 0.013197585009038448,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.176379203796387,
+              "post_loss": 8.174444198608398,
+              "effective_lr": 0.5,
+              "update_rms": 0.016606727614998817,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.160819053649902,
+              "post_loss": 8.158576965332031,
+              "effective_lr": 0.5,
+              "update_rms": 0.017315702512860298,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.178354263305664,
+              "post_loss": 8.176762580871582,
+              "effective_lr": 0.5,
+              "update_rms": 0.01504701841622591,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.203686714172363,
+              "post_loss": 8.201566696166992,
+              "effective_lr": 0.5,
+              "update_rms": 0.018127281218767166,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.232919692993164,
+              "post_loss": 8.231069564819336,
+              "effective_lr": 0.5,
+              "update_rms": 0.015356715768575668,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.121713638305664,
+              "post_loss": 8.118955612182617,
+              "effective_lr": 0.5,
+              "update_rms": 0.020093172788619995,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.5208680080249906,
+          "writer_norm": 0.1380607932806015,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "holdout_loss": 8.215270598729452,
+          "holdout": [
+            {
+              "loss_sum": 1053.4820556640625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.9478759765625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.239990234375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1048.4180908203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1055.5,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1059.10693359375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.5242919921875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1046.520751953125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.0401611328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.5250244140625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.53515625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.8153076171875,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.229423522949219,
+              "post_loss": 8.227561950683594,
+              "effective_lr": 0.5,
+              "update_rms": 0.02230876497924328,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.220221519470215,
+              "post_loss": 8.218493461608887,
+              "effective_lr": 0.5,
+              "update_rms": 0.021339986473321915,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.147188186645508,
+              "post_loss": 8.145617485046387,
+              "effective_lr": 0.5,
+              "update_rms": 0.021052956581115723,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.137676239013672,
+              "post_loss": 8.13636589050293,
+              "effective_lr": 0.5,
+              "update_rms": 0.02018924430012703,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.14857006072998,
+              "post_loss": 8.146791458129883,
+              "effective_lr": 0.5,
+              "update_rms": 0.02251005358994007,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.197681427001953,
+              "post_loss": 8.195560455322266,
+              "effective_lr": 0.5,
+              "update_rms": 0.02242874540388584,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.164716720581055,
+              "post_loss": 8.161789894104004,
+              "effective_lr": 0.5,
+              "update_rms": 0.027714058756828308,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.162456512451172,
+              "post_loss": 8.160786628723145,
+              "effective_lr": 0.5,
+              "update_rms": 0.020411351695656776,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.235204696655273,
+              "post_loss": 8.234020233154297,
+              "effective_lr": 0.5,
+              "update_rms": 0.017408713698387146,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.19569206237793,
+              "post_loss": 8.194540977478027,
+              "effective_lr": 0.5,
+              "update_rms": 0.016618337482213974,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.177927017211914,
+              "post_loss": 8.176412582397461,
+              "effective_lr": 0.5,
+              "update_rms": 0.020916923880577087,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.164350509643555,
+              "post_loss": 8.16279411315918,
+              "effective_lr": 0.5,
+              "update_rms": 0.01882348768413067,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.180521965026855,
+              "post_loss": 8.179203987121582,
+              "effective_lr": 0.5,
+              "update_rms": 0.018384497612714767,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.208786964416504,
+              "post_loss": 8.207120895385742,
+              "effective_lr": 0.5,
+              "update_rms": 0.020880764350295067,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.237752914428711,
+              "post_loss": 8.236026763916016,
+              "effective_lr": 0.5,
+              "update_rms": 0.02098858170211315,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.126989364624023,
+              "post_loss": 8.124576568603516,
+              "effective_lr": 0.5,
+              "update_rms": 0.025190643966197968,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.41768210602458566,
+          "writer_norm": 0.28752580285072327,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "sct",
+          "holdout_loss": 8.188946088155111,
+          "holdout": [
+            {
+              "loss_sum": 1049.74365234375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.8084716796875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1044.34521484375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.493408203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.42236328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1055.3240966796875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.72900390625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1042.356689453125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.683349609375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.953857421875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.1015625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.259521484375,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": true,
+              "pre_loss": 8.229423522949219,
+              "post_loss": 8.227100372314453,
+              "effective_lr": 0.5,
+              "update_rms": 0.020454883575439453,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.219870567321777,
+              "post_loss": 8.214829444885254,
+              "effective_lr": 0.5,
+              "update_rms": 0.042237941175699234,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.14472770690918,
+              "post_loss": 8.140117645263672,
+              "effective_lr": 0.5,
+              "update_rms": 0.040006618946790695,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.133685111999512,
+              "post_loss": 8.130178451538086,
+              "effective_lr": 0.5,
+              "update_rms": 0.037524037063121796,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": true,
+              "pre_loss": 8.141694068908691,
+              "post_loss": 8.13974380493164,
+              "effective_lr": 0.5,
+              "update_rms": 0.01580044813454151,
+              "refresh_overlap": 0.0495753008417819
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.190067291259766,
+              "post_loss": 8.181964874267578,
+              "effective_lr": 0.5,
+              "update_rms": 0.05416934937238693,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.15151596069336,
+              "post_loss": 8.142017364501953,
+              "effective_lr": 0.5,
+              "update_rms": 0.060480669140815735,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.148649215698242,
+              "post_loss": 8.142760276794434,
+              "effective_lr": 0.5,
+              "update_rms": 0.04286203533411026,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": true,
+              "pre_loss": 8.222960472106934,
+              "post_loss": 8.221700668334961,
+              "effective_lr": 0.5,
+              "update_rms": 0.01242290809750557,
+              "refresh_overlap": 0.047346182000434014
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.181644439697266,
+              "post_loss": 8.178481101989746,
+              "effective_lr": 0.5,
+              "update_rms": 0.03259538114070892,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.162939071655273,
+              "post_loss": 8.159507751464844,
+              "effective_lr": 0.5,
+              "update_rms": 0.03464030474424362,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.146127700805664,
+              "post_loss": 8.141068458557129,
+              "effective_lr": 0.5,
+              "update_rms": 0.041029032319784164,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": true,
+              "pre_loss": 8.16167163848877,
+              "post_loss": 8.16014289855957,
+              "effective_lr": 0.5,
+              "update_rms": 0.014986580237746239,
+              "refresh_overlap": 0.049744745506420995
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.182755470275879,
+              "post_loss": 8.176806449890137,
+              "effective_lr": 0.5,
+              "update_rms": 0.04660426452755928,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.211211204528809,
+              "post_loss": 8.205881118774414,
+              "effective_lr": 0.5,
+              "update_rms": 0.04387236386537552,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.092376708984375,
+              "post_loss": 8.084883689880371,
+              "effective_lr": 0.5,
+              "update_rms": 0.05350634455680847,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.4921474070288241,
+          "writer_norm": 0.35645049810409546,
+          "source_forward_mean_loss_abs_error": 0.0
+        }
+      ],
+      "seconds": 2.529528434970416
+    },
+    {
+      "seed": 1,
+      "baseline_holdout_loss": 8.22225840886434,
+      "arms": [
+        {
+          "method": "hadamard",
+          "holdout_loss": 8.205719073613485,
+          "holdout": [
+            {
+              "loss_sum": 1052.7786865234375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.724365234375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.3641357421875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.7276611328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.156494140625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1055.7410888671875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.23095703125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1042.5546875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.52001953125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.814208984375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.23974609375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.1324462890625,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.232879638671875,
+              "post_loss": 8.231115341186523,
+              "effective_lr": 0.5,
+              "update_rms": 0.016036150977015495,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.223735809326172,
+              "post_loss": 8.221893310546875,
+              "effective_lr": 0.5,
+              "update_rms": 0.015411735512316227,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.139005661010742,
+              "post_loss": 8.13715648651123,
+              "effective_lr": 0.5,
+              "update_rms": 0.017076095566153526,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.12792682647705,
+              "post_loss": 8.126564025878906,
+              "effective_lr": 0.5,
+              "update_rms": 0.013803967274725437,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.123443603515625,
+              "post_loss": 8.121368408203125,
+              "effective_lr": 0.5,
+              "update_rms": 0.01571430079638958,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.185569763183594,
+              "post_loss": 8.182969093322754,
+              "effective_lr": 0.5,
+              "update_rms": 0.02098190411925316,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.16624641418457,
+              "post_loss": 8.163078308105469,
+              "effective_lr": 0.5,
+              "update_rms": 0.02259325422346592,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.157743453979492,
+              "post_loss": 8.15524959564209,
+              "effective_lr": 0.5,
+              "update_rms": 0.017988823354244232,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.224900245666504,
+              "post_loss": 8.223358154296875,
+              "effective_lr": 0.5,
+              "update_rms": 0.014565540477633476,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.182371139526367,
+              "post_loss": 8.180734634399414,
+              "effective_lr": 0.5,
+              "update_rms": 0.013343844562768936,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.157459259033203,
+              "post_loss": 8.15578842163086,
+              "effective_lr": 0.5,
+              "update_rms": 0.014428740367293358,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.177143096923828,
+              "post_loss": 8.175272941589355,
+              "effective_lr": 0.5,
+              "update_rms": 0.016205672174692154,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.171401977539062,
+              "post_loss": 8.169614791870117,
+              "effective_lr": 0.5,
+              "update_rms": 0.01581144705414772,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.206504821777344,
+              "post_loss": 8.20431900024414,
+              "effective_lr": 0.5,
+              "update_rms": 0.01849800907075405,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.221385955810547,
+              "post_loss": 8.219467163085938,
+              "effective_lr": 0.5,
+              "update_rms": 0.015917019918560982,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.108392715454102,
+              "post_loss": 8.105720520019531,
+              "effective_lr": 0.5,
+              "update_rms": 0.019620392471551895,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.35430740495212376,
+          "writer_norm": 0.13426640629768372,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "holdout_loss": 8.206273555755615,
+          "holdout": [
+            {
+              "loss_sum": 1052.781982421875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.8753662109375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.4281005859375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.832763671875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.26318359375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1055.576416015625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.3428955078125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1042.8184814453125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.72705078125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.837890625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.195068359375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.156982421875,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.232879638671875,
+              "post_loss": 8.230201721191406,
+              "effective_lr": 0.5,
+              "update_rms": 0.02798755094408989,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.223118782043457,
+              "post_loss": 8.221031188964844,
+              "effective_lr": 0.5,
+              "update_rms": 0.024036923423409462,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.138408660888672,
+              "post_loss": 8.136561393737793,
+              "effective_lr": 0.5,
+              "update_rms": 0.022844217717647552,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.127485275268555,
+              "post_loss": 8.12610149383545,
+              "effective_lr": 0.5,
+              "update_rms": 0.02121019922196865,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.12270450592041,
+              "post_loss": 8.12057876586914,
+              "effective_lr": 0.5,
+              "update_rms": 0.02419697307050228,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.184507369995117,
+              "post_loss": 8.181628227233887,
+              "effective_lr": 0.5,
+              "update_rms": 0.029676198959350586,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.16435432434082,
+              "post_loss": 8.159934997558594,
+              "effective_lr": 0.5,
+              "update_rms": 0.037807364016771317,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.156872749328613,
+              "post_loss": 8.15450382232666,
+              "effective_lr": 0.5,
+              "update_rms": 0.023270316421985626,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.223509788513184,
+              "post_loss": 8.222037315368652,
+              "effective_lr": 0.5,
+              "update_rms": 0.019192541018128395,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.182708740234375,
+              "post_loss": 8.181339263916016,
+              "effective_lr": 0.5,
+              "update_rms": 0.017390182241797447,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.159000396728516,
+              "post_loss": 8.157487869262695,
+              "effective_lr": 0.5,
+              "update_rms": 0.020737668499350548,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.175592422485352,
+              "post_loss": 8.173086166381836,
+              "effective_lr": 0.5,
+              "update_rms": 0.025620972737669945,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.171686172485352,
+              "post_loss": 8.170352935791016,
+              "effective_lr": 0.5,
+              "update_rms": 0.017861442640423775,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.205199241638184,
+              "post_loss": 8.20283031463623,
+              "effective_lr": 0.5,
+              "update_rms": 0.02647131122648716,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.219869613647461,
+              "post_loss": 8.217511177062988,
+              "effective_lr": 0.5,
+              "update_rms": 0.02631724625825882,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.107952117919922,
+              "post_loss": 8.105566024780273,
+              "effective_lr": 0.5,
+              "update_rms": 0.025384780019521713,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.35556580498814583,
+          "writer_norm": 0.3321939706802368,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "sct",
+          "holdout_loss": 8.187072515487671,
+          "holdout": [
+            {
+              "loss_sum": 1050.581298828125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.017822265625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1043.529541015625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.286865234375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.845458984375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1053.5687255859375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.8232421875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1039.0096435546875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.685302734375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.229736328125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1045.8179931640625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.94775390625,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": true,
+              "pre_loss": 8.232879638671875,
+              "post_loss": 8.230886459350586,
+              "effective_lr": 0.5,
+              "update_rms": 0.017074013128876686,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.223567962646484,
+              "post_loss": 8.218097686767578,
+              "effective_lr": 0.5,
+              "update_rms": 0.04212898388504982,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.136494636535645,
+              "post_loss": 8.131810188293457,
+              "effective_lr": 0.5,
+              "update_rms": 0.0403667576611042,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.124198913574219,
+              "post_loss": 8.120620727539062,
+              "effective_lr": 0.5,
+              "update_rms": 0.037004321813583374,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": true,
+              "pre_loss": 8.116418838500977,
+              "post_loss": 8.114334106445312,
+              "effective_lr": 0.5,
+              "update_rms": 0.01628965325653553,
+              "refresh_overlap": 0.048255029266477
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.178730010986328,
+              "post_loss": 8.172024726867676,
+              "effective_lr": 0.5,
+              "update_rms": 0.04620420187711716,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.158973693847656,
+              "post_loss": 8.152976989746094,
+              "effective_lr": 0.5,
+              "update_rms": 0.044413406401872635,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.14736557006836,
+              "post_loss": 8.141021728515625,
+              "effective_lr": 0.5,
+              "update_rms": 0.04236183315515518,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": true,
+              "pre_loss": 8.216388702392578,
+              "post_loss": 8.215041160583496,
+              "effective_lr": 0.5,
+              "update_rms": 0.0130118727684021,
+              "refresh_overlap": 0.05060329682341886
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.172609329223633,
+              "post_loss": 8.168998718261719,
+              "effective_lr": 0.5,
+              "update_rms": 0.03245632350444794,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.143180847167969,
+              "post_loss": 8.138562202453613,
+              "effective_lr": 0.5,
+              "update_rms": 0.04113496094942093,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.167888641357422,
+              "post_loss": 8.162759780883789,
+              "effective_lr": 0.5,
+              "update_rms": 0.03905268386006355,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": true,
+              "pre_loss": 8.157773971557617,
+              "post_loss": 8.156310081481934,
+              "effective_lr": 0.5,
+              "update_rms": 0.014265486970543861,
+              "refresh_overlap": 0.0484393075499992
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.192373275756836,
+              "post_loss": 8.18749713897705,
+              "effective_lr": 0.5,
+              "update_rms": 0.040074724704027176,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.20676326751709,
+              "post_loss": 8.202278137207031,
+              "effective_lr": 0.5,
+              "update_rms": 0.037657223641872406,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.08591079711914,
+              "post_loss": 8.080194473266602,
+              "effective_lr": 0.5,
+              "update_rms": 0.043441373854875565,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.4961362060857937,
+          "writer_norm": 0.32223308086395264,
+          "source_forward_mean_loss_abs_error": 0.0
+        }
+      ],
+      "seconds": 1.8469512240262702
+    },
+    {
+      "seed": 2,
+      "baseline_holdout_loss": 8.227413018544516,
+      "arms": [
+        {
+          "method": "hadamard",
+          "holdout_loss": 8.212767442067465,
+          "holdout": [
+            {
+              "loss_sum": 1052.496826171875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.431640625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1046.5201416015625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1048.871826171875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1056.33837890625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1056.6256103515625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.196533203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1043.7138671875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.6368408203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.531005859375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1048.933349609375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.5147705078125,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.246116638183594,
+              "post_loss": 8.244210243225098,
+              "effective_lr": 0.5,
+              "update_rms": 0.018131786957383156,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.237261772155762,
+              "post_loss": 8.235330581665039,
+              "effective_lr": 0.5,
+              "update_rms": 0.017292829230427742,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.152660369873047,
+              "post_loss": 8.151122093200684,
+              "effective_lr": 0.5,
+              "update_rms": 0.015337209217250347,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.139360427856445,
+              "post_loss": 8.13796329498291,
+              "effective_lr": 0.5,
+              "update_rms": 0.014356234110891819,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.146465301513672,
+              "post_loss": 8.144737243652344,
+              "effective_lr": 0.5,
+              "update_rms": 0.014620873145759106,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.203962326049805,
+              "post_loss": 8.20174789428711,
+              "effective_lr": 0.5,
+              "update_rms": 0.018602769821882248,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.161083221435547,
+              "post_loss": 8.158242225646973,
+              "effective_lr": 0.5,
+              "update_rms": 0.019963879138231277,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.164999961853027,
+              "post_loss": 8.162944793701172,
+              "effective_lr": 0.5,
+              "update_rms": 0.015991460531949997,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.236089706420898,
+              "post_loss": 8.234890937805176,
+              "effective_lr": 0.5,
+              "update_rms": 0.011316440999507904,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.184122085571289,
+              "post_loss": 8.182632446289062,
+              "effective_lr": 0.5,
+              "update_rms": 0.013269886374473572,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.16354751586914,
+              "post_loss": 8.161710739135742,
+              "effective_lr": 0.5,
+              "update_rms": 0.01555489283055067,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.169376373291016,
+              "post_loss": 8.167491912841797,
+              "effective_lr": 0.5,
+              "update_rms": 0.015815112739801407,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.174065589904785,
+              "post_loss": 8.172657012939453,
+              "effective_lr": 0.5,
+              "update_rms": 0.012867865152657032,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.210515975952148,
+              "post_loss": 8.208195686340332,
+              "effective_lr": 0.5,
+              "update_rms": 0.018546974286437035,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.227093696594238,
+              "post_loss": 8.225183486938477,
+              "effective_lr": 0.5,
+              "update_rms": 0.015441111288964748,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.138157844543457,
+              "post_loss": 8.135322570800781,
+              "effective_lr": 0.5,
+              "update_rms": 0.019938375800848007,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.32977070088963956,
+          "writer_norm": 0.13056258857250214,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "weight_gram",
+          "holdout_loss": 8.213366905848185,
+          "holdout": [
+            {
+              "loss_sum": 1052.56494140625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.5318603515625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1046.858154296875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.0,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1056.293701171875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1056.7137451171875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.290283203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1043.6436767578125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1051.5697021484375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.4913330078125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.3583984375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.415771484375,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": false,
+              "pre_loss": 8.246116638183594,
+              "post_loss": 8.24395751953125,
+              "effective_lr": 0.5,
+              "update_rms": 0.026483731344342232,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.237110137939453,
+              "post_loss": 8.235305786132812,
+              "effective_lr": 0.5,
+              "update_rms": 0.023381611332297325,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.152566909790039,
+              "post_loss": 8.151121139526367,
+              "effective_lr": 0.5,
+              "update_rms": 0.02081259898841381,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.139137268066406,
+              "post_loss": 8.137849807739258,
+              "effective_lr": 0.5,
+              "update_rms": 0.020924102514982224,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": false,
+              "pre_loss": 8.146280288696289,
+              "post_loss": 8.144111633300781,
+              "effective_lr": 0.5,
+              "update_rms": 0.02539689466357231,
+              "refresh_overlap": null
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.20369815826416,
+              "post_loss": 8.201778411865234,
+              "effective_lr": 0.5,
+              "update_rms": 0.024061797186732292,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.16126823425293,
+              "post_loss": 8.158863067626953,
+              "effective_lr": 0.5,
+              "update_rms": 0.026682035997509956,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.164460182189941,
+              "post_loss": 8.162468910217285,
+              "effective_lr": 0.5,
+              "update_rms": 0.0226693507283926,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": false,
+              "pre_loss": 8.236233711242676,
+              "post_loss": 8.235135078430176,
+              "effective_lr": 0.5,
+              "update_rms": 0.016688376665115356,
+              "refresh_overlap": null
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.182945251464844,
+              "post_loss": 8.18130874633789,
+              "effective_lr": 0.5,
+              "update_rms": 0.02094801887869835,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.162036895751953,
+              "post_loss": 8.160074234008789,
+              "effective_lr": 0.5,
+              "update_rms": 0.024119587615132332,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.170427322387695,
+              "post_loss": 8.168964385986328,
+              "effective_lr": 0.5,
+              "update_rms": 0.01758315972983837,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": false,
+              "pre_loss": 8.173093795776367,
+              "post_loss": 8.171801567077637,
+              "effective_lr": 0.5,
+              "update_rms": 0.019430994987487793,
+              "refresh_overlap": null
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.210882186889648,
+              "post_loss": 8.209041595458984,
+              "effective_lr": 0.5,
+              "update_rms": 0.02295946143567562,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.228551864624023,
+              "post_loss": 8.227112770080566,
+              "effective_lr": 0.5,
+              "update_rms": 0.01860000006854534,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.13849925994873,
+              "post_loss": 8.136613845825195,
+              "effective_lr": 0.5,
+              "update_rms": 0.02331845834851265,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.3526803010609001,
+          "writer_norm": 0.31072455644607544,
+          "source_forward_mean_loss_abs_error": 0.0
+        },
+        {
+          "method": "sct",
+          "holdout_loss": 8.196410735448202,
+          "holdout": [
+            {
+              "loss_sum": 1050.3699951171875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.393798828125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1044.7462158203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1046.876708984375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.4560546875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1054.595947265625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1052.598876953125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1040.875,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1049.1441650390625,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1050.259033203125,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.671630859375,
+              "tokens": 128
+            },
+            {
+              "loss_sum": 1047.699462890625,
+              "tokens": 128
+            }
+          ],
+          "logical_learning_token_direction_forwards": 262144,
+          "updates": [
+            {
+              "step": 0,
+              "refresh": true,
+              "pre_loss": 8.246116638183594,
+              "post_loss": 8.244424819946289,
+              "effective_lr": 0.5,
+              "update_rms": 0.01875024102628231,
+              "refresh_overlap": null
+            },
+            {
+              "step": 1,
+              "refresh": false,
+              "pre_loss": 8.237491607666016,
+              "post_loss": 8.23340129852295,
+              "effective_lr": 0.5,
+              "update_rms": 0.03490149974822998,
+              "refresh_overlap": null
+            },
+            {
+              "step": 2,
+              "refresh": false,
+              "pre_loss": 8.151647567749023,
+              "post_loss": 8.148141860961914,
+              "effective_lr": 0.5,
+              "update_rms": 0.03316287323832512,
+              "refresh_overlap": null
+            },
+            {
+              "step": 3,
+              "refresh": false,
+              "pre_loss": 8.137490272521973,
+              "post_loss": 8.134754180908203,
+              "effective_lr": 0.5,
+              "update_rms": 0.03195497766137123,
+              "refresh_overlap": null
+            },
+            {
+              "step": 4,
+              "refresh": true,
+              "pre_loss": 8.142888069152832,
+              "post_loss": 8.140918731689453,
+              "effective_lr": 0.5,
+              "update_rms": 0.016148928552865982,
+              "refresh_overlap": 0.050599728768718114
+            },
+            {
+              "step": 5,
+              "refresh": false,
+              "pre_loss": 8.200582504272461,
+              "post_loss": 8.194881439208984,
+              "effective_lr": 0.5,
+              "update_rms": 0.04234430193901062,
+              "refresh_overlap": null
+            },
+            {
+              "step": 6,
+              "refresh": false,
+              "pre_loss": 8.156133651733398,
+              "post_loss": 8.149406433105469,
+              "effective_lr": 0.5,
+              "update_rms": 0.0480453297495842,
+              "refresh_overlap": null
+            },
+            {
+              "step": 7,
+              "refresh": false,
+              "pre_loss": 8.157735824584961,
+              "post_loss": 8.152604103088379,
+              "effective_lr": 0.5,
+              "update_rms": 0.03883439302444458,
+              "refresh_overlap": null
+            },
+            {
+              "step": 8,
+              "refresh": true,
+              "pre_loss": 8.229752540588379,
+              "post_loss": 8.228708267211914,
+              "effective_lr": 0.5,
+              "update_rms": 0.011138884350657463,
+              "refresh_overlap": 0.045467362280043444
+            },
+            {
+              "step": 9,
+              "refresh": false,
+              "pre_loss": 8.176363945007324,
+              "post_loss": 8.172651290893555,
+              "effective_lr": 0.5,
+              "update_rms": 0.03454769030213356,
+              "refresh_overlap": null
+            },
+            {
+              "step": 10,
+              "refresh": false,
+              "pre_loss": 8.153068542480469,
+              "post_loss": 8.148494720458984,
+              "effective_lr": 0.5,
+              "update_rms": 0.04137944430112839,
+              "refresh_overlap": null
+            },
+            {
+              "step": 11,
+              "refresh": false,
+              "pre_loss": 8.162079811096191,
+              "post_loss": 8.15831184387207,
+              "effective_lr": 0.5,
+              "update_rms": 0.030694007873535156,
+              "refresh_overlap": null
+            },
+            {
+              "step": 12,
+              "refresh": true,
+              "pre_loss": 8.161690711975098,
+              "post_loss": 8.160148620605469,
+              "effective_lr": 0.5,
+              "update_rms": 0.014940940774977207,
+              "refresh_overlap": 0.051971971258004235
+            },
+            {
+              "step": 13,
+              "refresh": false,
+              "pre_loss": 8.197675704956055,
+              "post_loss": 8.191424369812012,
+              "effective_lr": 0.5,
+              "update_rms": 0.04828222468495369,
+              "refresh_overlap": null
+            },
+            {
+              "step": 14,
+              "refresh": false,
+              "pre_loss": 8.213973999023438,
+              "post_loss": 8.208930969238281,
+              "effective_lr": 0.5,
+              "update_rms": 0.04090876877307892,
+              "refresh_overlap": null
+            },
+            {
+              "step": 15,
+              "refresh": false,
+              "pre_loss": 8.119058609008789,
+              "post_loss": 8.112112045288086,
+              "effective_lr": 0.5,
+              "update_rms": 0.04809006676077843,
+              "refresh_overlap": null
+            }
+          ],
+          "diagnostic_training_loss_forwards": 8192,
+          "seconds": 0.44482350209727883,
+          "writer_norm": 0.3087291717529297,
+          "source_forward_mean_loss_abs_error": 0.0
+        }
+      ],
+      "seconds": 1.6899223059881479
+    }
+  ],
+  "boundary": "One-pass readout and final MLP output-writer training; all other weights frozen; source-sized model, nonofficial FineWeb excerpts, FP32. No training validation selection, no autograd, no full-model or Noise competition claim.",
+  "execution": {
+    "capture_id": "a40f4b1ec48b40cfb3299aa6deeac76b",
+    "receipt_sha256": "f7b315bdc7704bc8f4b1cc7f738508d0899a614b3d97502620f757460fd6b940",
+    "raw_result_sha256": "d9522d838d07ce6ea6f01041e315bed511f095c8656591505003846f2c31232d",
+    "script_sha256": "431ec2359c77ba698cd4ea78297623511839bb03143563d666e71031790f720f",
+    "independent_execution_attested": false
+  }
+}
