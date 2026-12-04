@@ -54,7 +54,10 @@ def documents(tokenizer, offset):
     url = ("https://datasets-server.huggingface.co/rows?"
            "dataset=HuggingFaceFW%2Ffineweb&config=sample-10BT&split=train"
            f"&offset={offset}&length=16")
-    raw = get(url)
+    cache = ROOT / f"fineweb_rows_{offset}.json"
+    if not cache.exists():
+        cache.write_bytes(get(url))
+    raw = cache.read_bytes()
     tokens, ids, hashes = [], [], []
     for row in json.loads(raw)["rows"]:
         text = row["row"]["text"]
@@ -184,7 +187,7 @@ def run():
             c += (za.T@zb+zb.T@za)/2
         c /= len(hc)
         adaptive = top(c)
-        weights = {n:p.to(torch.bfloat16) for n,p in model.named_parameters()}
+        weights = {n.removesuffix(".weight"):p.to(torch.bfloat16) for n,p in model.named_parameters()}
         if fp32:
             # Same weight-Gram formula, FP32 fallback for pre-Ampere hardware.
             def gram(i):
@@ -209,6 +212,7 @@ def run():
                    metrics={n:metrics(torch.cat(v),ref) for n,v in est.items()},seconds=time.perf_counter()-start)
         report["seeds"].append(row)
         print("SCT_SEED",json.dumps(row),flush=True)
+        pathlib.Path("SCT_WP00_PARTIAL.json").write_text(json.dumps(report,indent=2)+"\n")
     print("SCT_RESULT",json.dumps(report),flush=True)
     pathlib.Path("SCT_WP00_RESULT.json").write_text(json.dumps(report,indent=2)+"\n")
 
