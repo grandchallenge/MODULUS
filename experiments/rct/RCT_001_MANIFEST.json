@@ -1,0 +1,109 @@
+{
+  "experiment": "RCT-001",
+  "base": "5972aa5d2e0b11bb4be32005d080363610d246d5",
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "data_acquisition": {
+    "capture_id": "bd1acb5c2c1c40d18c18bff58d6e9d97",
+    "receipt_sha256": "7976b70db27e4c60d907f29d2f293700171d92e3db429b96b3dbf6e0f5121887"
+  },
+  "files": [
+    {
+      "file": "evidence/atlas-seed0.json",
+      "sha256": "63417d3ae3e4cf2352975de90962a368716e00858dbf38291e355a7b21a88eff",
+      "bytes": 262248,
+      "executed_commit": "0d611172f2b16757094fceff66b0efb72f46be45",
+      "capture_id": "6dd304af33614c2e8dcf44d0a4b438c8",
+      "receipt_sha256": "8b6e47b822c6f1a5cdcf887a7bdb937a6db668ccea7f012c161e585bf85eeff5"
+    },
+    {
+      "file": "evidence/atlas-seed1.json",
+      "sha256": "7168b7ad2810df2ea4ece830fec03efa71928b07cd1680d2b44526c2bb96f659",
+      "bytes": 262323,
+      "executed_commit": "0d611172f2b16757094fceff66b0efb72f46be45",
+      "capture_id": "4c692783bde54995a9bbf59c3ed77da6",
+      "receipt_sha256": "3a18732bb7a9f2aa228c7fba749701da15a82b0e00bfe6a8cf898e247fc894de"
+    },
+    {
+      "file": "evidence/atlas-seed2.json",
+      "sha256": "ac4e5cff064cc298a416d37a0abe9afbd453b90aa2ef5749ca82a075ad7c89e7",
+      "bytes": 262188,
+      "executed_commit": "0d611172f2b16757094fceff66b0efb72f46be45",
+      "capture_id": "a907348868704ff89b11281aed269f9b",
+      "receipt_sha256": "490909d5f464c6e15fc58df909a466b78b6b31b81ecc9992bd350545a44f14c0"
+    },
+    {
+      "file": "evidence/innovation-seed0.json",
+      "sha256": "3eeebf3fc82c096138f94922f0bc4cd6e6d39a505d9f720898a6c0506b1ed777",
+      "bytes": 28460,
+      "executed_commit": "144d03ddcdf4f95e1a73fe07af96f14157c3b294",
+      "capture_id": "49455a50bfee449d85e02740f2c083f8",
+      "receipt_sha256": "f0eb009542ea9f7f8bd113790b70116cfcd88e3a5463df58a24836a1f2a5f625"
+    },
+    {
+      "file": "evidence/innovation-seed1.json",
+      "sha256": "fc2959f37872397d588549bd4bff3a733d7b6a2afa194a9ce7f2250daef331e1",
+      "bytes": 28475,
+      "executed_commit": "144d03ddcdf4f95e1a73fe07af96f14157c3b294",
+      "capture_id": "9d17a1919ebd438488f612a26f932943",
+      "receipt_sha256": "43c819371bf44c7259110dacb0ac506da807014ebac624fbac67df3594782626"
+    },
+    {
+      "file": "evidence/innovation-seed2.json",
+      "sha256": "452f413a6d39f7618f76eb124c2aca422a742f4309ec7d96c9b8d6c2b67ad5aa",
+      "bytes": 28455,
+      "executed_commit": "144d03ddcdf4f95e1a73fe07af96f14157c3b294",
+      "capture_id": "9d17a1919ebd438488f612a26f932943",
+      "receipt_sha256": "43c819371bf44c7259110dacb0ac506da807014ebac624fbac67df3594782626"
+    },
+    {
+      "file": "evidence/hybrid-seed0.json",
+      "sha256": "372addc84a37477e8c5efb1ec1adca2c05a98d82ea87257f9cdf8808cc14acd8",
+      "bytes": 293479,
+      "executed_commit": "235f7c2933d5fb1963f2c903a7b620a1ed223ab8",
+      "capture_id": "2ad48b1a98024f56bcf3a6213a6baac4",
+      "receipt_sha256": "e8bd9dfc0c2c5c78dbdf65ca521c23b5dd5a73db285f153594efa46c236f70cc"
+    },
+    {
+      "file": "evidence/hybrid-seed1.json",
+      "sha256": "04668bc3e0c05d39d14def62ee3fe6d2b12c9f0fc84b4d8e5fbd3f8bddcba2a5",
+      "bytes": 293499,
+      "executed_commit": "235f7c2933d5fb1963f2c903a7b620a1ed223ab8",
+      "capture_id": "e03287d88039434c8c1245e7258a5eb1",
+      "receipt_sha256": "01682de520906ef50f37da4714184c37e1d343b036b33ebb20e209d7d56f0890"
+    },
+    {
+      "file": "evidence/hybrid-seed2.json",
+      "sha256": "3bb2e62eefa20406f13c3d21b9c484ad9759897f315780afc9e4b5d9e498f7e3",
+      "bytes": 293466,
+      "executed_commit": "235f7c2933d5fb1963f2c903a7b620a1ed223ab8",
+      "capture_id": "e03287d88039434c8c1245e7258a5eb1",
+      "receipt_sha256": "01682de520906ef50f37da4714184c37e1d343b036b33ebb20e209d7d56f0890"
+    },
+    {
+      "file": "evidence/dense-audit-seed0.json",
+      "sha256": "219d1999e36f49866305a34d927636308ba836951137a819ebbe9282ef8d5e2b",
+      "bytes": 38922,
+      "executed_commit": "5c0b87b33859ee76808a4c2e28278aad79d2215e",
+      "capture_id": "65d0b5694ff244999db4980d4cb566fa",
+      "receipt_sha256": "a36f9b0038ba6160e634ab38400c80a31e05d2536914a705b3cfdb01a41ef71f"
+    },
+    {
+      "file": "evidence/dense-audit-seed1.json",
+      "sha256": "e4e182bc7459047e976406c0685bc90912594f6e9e56cacd5b60cd5e6e3691b5",
+      "bytes": 38938,
+      "executed_commit": "5c0b87b33859ee76808a4c2e28278aad79d2215e",
+      "capture_id": "65d0b5694ff244999db4980d4cb566fa",
+      "receipt_sha256": "a36f9b0038ba6160e634ab38400c80a31e05d2536914a705b3cfdb01a41ef71f"
+    },
+    {
+      "file": "evidence/dense-audit-seed2.json",
+      "sha256": "bc217e191ceacfb2c61b00ca4deb92ecf4d81b1c1001d6876b82833f51b60620",
+      "bytes": 38922,
+      "executed_commit": "5c0b87b33859ee76808a4c2e28278aad79d2215e",
+      "capture_id": "65d0b5694ff244999db4980d4cb566fa",
+      "receipt_sha256": "a36f9b0038ba6160e634ab38400c80a31e05d2536914a705b3cfdb01a41ef71f"
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
