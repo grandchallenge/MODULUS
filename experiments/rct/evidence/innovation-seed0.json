@@ -1,0 +1,1057 @@
+{
+  "experiment": "RCT-INNOVATION-001",
+  "seed": 0,
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "atlas_sha256": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+  "script_sha256": "ab88a523967359b874f0a69456bdc144e95f21f752df12d4c786f5be5f69ca29",
+  "model_state_sha256": "453dec27f6f02d9adf7010a06d41df995b0e5c5645bc83368991661d19e6e4cb",
+  "calibration_ids": [
+    1089,
+    997,
+    789,
+    805,
+    530,
+    15,
+    1454,
+    1515,
+    1519,
+    400,
+    144,
+    1479,
+    1551,
+    1167,
+    990,
+    289,
+    142,
+    1032,
+    1368,
+    175,
+    1319,
+    1514,
+    347,
+    281,
+    1522,
+    885,
+    58,
+    1219,
+    1301,
+    1093,
+    1575,
+    46,
+    1386,
+    855,
+    492,
+    617,
+    636,
+    1063,
+    312,
+    1307,
+    218,
+    539,
+    1369,
+    1328,
+    123,
+    86,
+    357,
+    1476,
+    1175,
+    1293,
+    1139,
+    1286,
+    1057,
+    817,
+    119,
+    50,
+    718,
+    648,
+    982,
+    1145,
+    62,
+    923,
+    969,
+    702
+  ],
+  "heldout_ids": [
+    999,
+    1545,
+    353,
+    627,
+    1092,
+    327,
+    804,
+    1150,
+    654,
+    2,
+    534,
+    966,
+    1103,
+    723,
+    1417,
+    1784,
+    833,
+    1456,
+    465,
+    1658,
+    767,
+    1133,
+    765,
+    1732,
+    1424,
+    419,
+    1345,
+    516,
+    1004,
+    426,
+    511,
+    379
+  ],
+  "heldout_tensor_sha256": "89e0d14a50d33b68c06b5e3c1bea06ff5c876f80bf4c50c81eed0f1ae62fd52c",
+  "positions": [
+    76,
+    56,
+    82,
+    17,
+    108,
+    112,
+    60,
+    41,
+    127,
+    7,
+    13,
+    81,
+    3,
+    81,
+    16,
+    46,
+    114,
+    34,
+    111,
+    103,
+    97,
+    118,
+    72,
+    32,
+    32,
+    120,
+    83,
+    34,
+    34,
+    72,
+    97,
+    68
+  ],
+  "anchor_rank": 32,
+  "eps": 0.025,
+  "probes": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "samples_per_site": 32,
+  "forward_sequence_evaluations_per_frame": 12288,
+  "seconds": {
+    "spectral": 3.1423755371943116,
+    "residual": 1.9181300658965483,
+    "random": 1.9219367649639025
+  },
+  "unperturbed_suffix_parity": 0.0,
+  "anchor_parity": 0.0,
+  "layers": [
+    {
+      "layer": 0,
+      "prior": {
+        "recovered": 0.4853831007734637,
+        "cosine": 0.69676220876821
+      },
+      "identity": {
+        "recovered": 0.002066714926510782,
+        "cosine": 0.05224875635702083
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.4853831007734637,
+            "cosine": 0.69676220876821
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.4853831007734637,
+            "cosine": 0.69676220876821
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.4853831007734637,
+            "cosine": 0.69676220876821
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.6034873648259943,
+            "cosine": 0.7768446250696356
+          },
+          "spectral_prior": {
+            "recovered": 0.7766846845257643,
+            "cosine": 0.8813077314356796
+          },
+          "residual_zero": {
+            "recovered": 0.5408353397559776,
+            "cosine": 0.7354151976285204
+          },
+          "residual_prior": {
+            "recovered": 0.784682470803353,
+            "cosine": 0.8858278914748967
+          },
+          "random_zero": {
+            "recovered": 0.02711823063295271,
+            "cosine": 0.16467615138163486
+          },
+          "random_prior": {
+            "recovered": 0.5015626648473357,
+            "cosine": 0.708271870497467
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.7745672031706599,
+            "cosine": 0.8800950635045105
+          },
+          "spectral_prior": {
+            "recovered": 0.82729909251789,
+            "cosine": 0.9095601629040929
+          },
+          "residual_zero": {
+            "recovered": 0.6471196812828898,
+            "cosine": 0.8044376097477876
+          },
+          "residual_prior": {
+            "recovered": 0.8282606288283128,
+            "cosine": 0.9101067770058768
+          },
+          "random_zero": {
+            "recovered": 0.05032164224823188,
+            "cosine": 0.22432491060073545
+          },
+          "random_prior": {
+            "recovered": 0.5102526790218695,
+            "cosine": 0.7143460807256324
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.8750257966156141,
+            "cosine": 0.9354282546420815
+          },
+          "spectral_prior": {
+            "recovered": 0.8868256100475304,
+            "cosine": 0.9417147425545472
+          },
+          "residual_zero": {
+            "recovered": 0.8127779961121799,
+            "cosine": 0.9015421861778551
+          },
+          "residual_prior": {
+            "recovered": 0.888700472852101,
+            "cosine": 0.942716686124151
+          },
+          "random_zero": {
+            "recovered": 0.10499488052212369,
+            "cosine": 0.32402922980165755
+          },
+          "random_prior": {
+            "recovered": 0.5394730444028533,
+            "cosine": 0.7345161043266706
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9345317748204335,
+            "cosine": 0.9667120181362028
+          },
+          "spectral_prior": {
+            "recovered": 0.936626794692292,
+            "cosine": 0.9677949387993932
+          },
+          "residual_zero": {
+            "recovered": 0.9190244888079812,
+            "cosine": 0.9586578839413783
+          },
+          "residual_prior": {
+            "recovered": 0.9388202266033746,
+            "cosine": 0.9689282206765145
+          },
+          "random_zero": {
+            "recovered": 0.17194835209989445,
+            "cosine": 0.41466670053464455
+          },
+          "random_prior": {
+            "recovered": 0.5744886480565599,
+            "cosine": 0.757965322895579
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.006234657764685876,
+        "residual": 0.006842437934687865,
+        "random": 0.002038863280125601
+      }
+    },
+    {
+      "layer": 1,
+      "prior": {
+        "recovered": 0.8240021949166063,
+        "cosine": 0.9084556989809597
+      },
+      "identity": {
+        "recovered": 0.5838066388512719,
+        "cosine": 0.7776514679636048
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.8240021949166063,
+            "cosine": 0.9084556989809597
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.8240021949166063,
+            "cosine": 0.9084556989809597
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.8240021949166063,
+            "cosine": 0.9084556989809597
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.5694388081003088,
+            "cosine": 0.7546116974268647
+          },
+          "spectral_prior": {
+            "recovered": 0.9335429673973233,
+            "cosine": 0.9662659399024028
+          },
+          "residual_zero": {
+            "recovered": 0.45354808509948663,
+            "cosine": 0.6734597893657789
+          },
+          "residual_prior": {
+            "recovered": 0.9487030785566442,
+            "cosine": 0.9740564418130929
+          },
+          "random_zero": {
+            "recovered": 0.019254746234280917,
+            "cosine": 0.13876147020704305
+          },
+          "random_prior": {
+            "recovered": 0.8265618938068365,
+            "cosine": 0.9098242343180049
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.8020085363161471,
+            "cosine": 0.8955492950249274
+          },
+          "spectral_prior": {
+            "recovered": 0.9557228837660322,
+            "cosine": 0.9776121024902077
+          },
+          "residual_zero": {
+            "recovered": 0.6964809033125381,
+            "cosine": 0.8345543145904077
+          },
+          "residual_prior": {
+            "recovered": 0.9740592306444975,
+            "cosine": 0.9869462291378076
+          },
+          "random_zero": {
+            "recovered": 0.04351730411195487,
+            "cosine": 0.20860801778258395
+          },
+          "random_prior": {
+            "recovered": 0.8299083154678578,
+            "cosine": 0.9116271744618696
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.9380071364050806,
+            "cosine": 0.9685076877081392
+          },
+          "spectral_prior": {
+            "recovered": 0.9716621849683966,
+            "cosine": 0.9857292843797618
+          },
+          "residual_zero": {
+            "recovered": 0.8083843742375543,
+            "cosine": 0.8991019837586086
+          },
+          "residual_prior": {
+            "recovered": 0.9905920602833864,
+            "cosine": 0.9952916977297502
+          },
+          "random_zero": {
+            "recovered": 0.0962367338485074,
+            "cosine": 0.3102204625318407
+          },
+          "random_prior": {
+            "recovered": 0.8383643072685545,
+            "cosine": 0.9161510100020361
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9880653019615253,
+            "cosine": 0.9940147402104611
+          },
+          "spectral_prior": {
+            "recovered": 0.9896020824506485,
+            "cosine": 0.9947874647732515
+          },
+          "residual_zero": {
+            "recovered": 0.8623883226392165,
+            "cosine": 0.9286486561793433
+          },
+          "residual_prior": {
+            "recovered": 0.9943296676116359,
+            "cosine": 0.9971637545216495
+          },
+          "random_zero": {
+            "recovered": 0.17893185431450587,
+            "cosine": 0.4230033742956371
+          },
+          "random_prior": {
+            "recovered": 0.853609753687977,
+            "cosine": 0.9243279446426045
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.0026654430405091845,
+        "residual": 0.002900317846344689,
+        "random": 0.005958749406652947
+      }
+    },
+    {
+      "layer": 2,
+      "prior": {
+        "recovered": 0.9421964687523996,
+        "cosine": 0.9709377353534279
+      },
+      "identity": {
+        "recovered": 0.8822628449866079,
+        "cosine": 0.9403925350748031
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.9421964687523996,
+            "cosine": 0.9709377353534279
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.9421964687523996,
+            "cosine": 0.9709377353534279
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.9421964687523996,
+            "cosine": 0.9709377353534279
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.5524495960508717,
+            "cosine": 0.7432695359026691
+          },
+          "spectral_prior": {
+            "recovered": 0.9713935480302839,
+            "cosine": 0.9856109191091789
+          },
+          "residual_zero": {
+            "recovered": 0.346258550385929,
+            "cosine": 0.5884373858979532
+          },
+          "residual_prior": {
+            "recovered": 0.9827690630903916,
+            "cosine": 0.991350316196501
+          },
+          "random_zero": {
+            "recovered": 0.014788392978175247,
+            "cosine": 0.1216076960379327
+          },
+          "random_prior": {
+            "recovered": 0.9432631258577613,
+            "cosine": 0.9714888933541493
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.7592618118128613,
+            "cosine": 0.8713563113666702
+          },
+          "spectral_prior": {
+            "recovered": 0.9765250667815648,
+            "cosine": 0.98819317310715
+          },
+          "residual_zero": {
+            "recovered": 0.5229687466245811,
+            "cosine": 0.7231657988111907
+          },
+          "residual_prior": {
+            "recovered": 0.9897540175708464,
+            "cosine": 0.9948732599951329
+          },
+          "random_zero": {
+            "recovered": 0.04488642916576768,
+            "cosine": 0.2118641854831748
+          },
+          "random_prior": {
+            "recovered": 0.9441458149989872,
+            "cosine": 0.9719304171215958
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.9326678850101094,
+            "cosine": 0.9657473194689901
+          },
+          "spectral_prior": {
+            "recovered": 0.9822465497044289,
+            "cosine": 0.9910844295425446
+          },
+          "residual_zero": {
+            "recovered": 0.6305705092726854,
+            "cosine": 0.7940847044904457
+          },
+          "residual_prior": {
+            "recovered": 0.9945998013540924,
+            "cosine": 0.9973056734255612
+          },
+          "random_zero": {
+            "recovered": 0.07525501408415047,
+            "cosine": 0.2743264767272198
+          },
+          "random_prior": {
+            "recovered": 0.9454635009117713,
+            "cosine": 0.972591852630676
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9917047620366191,
+            "cosine": 0.9958437440240657
+          },
+          "spectral_prior": {
+            "recovered": 0.9920183337160101,
+            "cosine": 0.9960011804815376
+          },
+          "residual_zero": {
+            "recovered": 0.7121728632212136,
+            "cosine": 0.8439033504669688
+          },
+          "residual_prior": {
+            "recovered": 0.9965127055553534,
+            "cosine": 0.9982630252473063
+          },
+          "random_zero": {
+            "recovered": 0.1613649793486317,
+            "cosine": 0.40170260479751363
+          },
+          "random_prior": {
+            "recovered": 0.9498588752955285,
+            "cosine": 0.9748035170120218
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.0036117765886768656,
+        "residual": 0.004270723997000943,
+        "random": 0.008015579049319417
+      }
+    },
+    {
+      "layer": 3,
+      "prior": {
+        "recovered": 0.9771814818896724,
+        "cosine": 0.988586188354863
+      },
+      "identity": {
+        "recovered": 0.9482501054182945,
+        "cosine": 0.9737875716112683
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.9771814818896724,
+            "cosine": 0.988586188354863
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.9771814818896724,
+            "cosine": 0.988586188354863
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.9771814818896724,
+            "cosine": 0.988586188354863
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.5432762047828148,
+            "cosine": 0.7370727384025118
+          },
+          "spectral_prior": {
+            "recovered": 0.9884897842150929,
+            "cosine": 0.9942404447854355
+          },
+          "residual_zero": {
+            "recovered": 0.274823302363954,
+            "cosine": 0.5242359219550731
+          },
+          "residual_prior": {
+            "recovered": 0.9919622215766148,
+            "cosine": 0.995973046674209
+          },
+          "random_zero": {
+            "recovered": 0.028395350669579766,
+            "cosine": 0.16850927216706305
+          },
+          "random_prior": {
+            "recovered": 0.9775748850379159,
+            "cosine": 0.9887730015706694
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.7470382223571042,
+            "cosine": 0.8643137351386787
+          },
+          "spectral_prior": {
+            "recovered": 0.9900504512514432,
+            "cosine": 0.9950176900816966
+          },
+          "residual_zero": {
+            "recovered": 0.357272631301065,
+            "cosine": 0.5977228790730544
+          },
+          "residual_prior": {
+            "recovered": 0.9947784209815524,
+            "cosine": 0.997395438195577
+          },
+          "random_zero": {
+            "recovered": 0.05346949048417504,
+            "cosine": 0.23123470666011114
+          },
+          "random_prior": {
+            "recovered": 0.9782174146262794,
+            "cosine": 0.9891018395093857
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.9367535096621301,
+            "cosine": 0.9678602857696261
+          },
+          "spectral_prior": {
+            "recovered": 0.9920131828640182,
+            "cosine": 0.996000713860274
+          },
+          "residual_zero": {
+            "recovered": 0.42953086506850924,
+            "cosine": 0.6553860529403315
+          },
+          "residual_prior": {
+            "recovered": 0.9956342315481091,
+            "cosine": 0.9978223203530954
+          },
+          "random_zero": {
+            "recovered": 0.08237558106864107,
+            "cosine": 0.28701147239014224
+          },
+          "random_prior": {
+            "recovered": 0.9788315635065676,
+            "cosine": 0.9894153392456356
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9948626064706471,
+            "cosine": 0.9974280091126665
+          },
+          "spectral_prior": {
+            "recovered": 0.9952575558735319,
+            "cosine": 0.9976259753234223
+          },
+          "residual_zero": {
+            "recovered": 0.5887185156036587,
+            "cosine": 0.7672799551813202
+          },
+          "residual_prior": {
+            "recovered": 0.9977589597362292,
+            "cosine": 0.9988891353869839
+          },
+          "random_zero": {
+            "recovered": 0.1638840701022738,
+            "cosine": 0.4048260296816436
+          },
+          "random_prior": {
+            "recovered": 0.9809833337078827,
+            "cosine": 0.9904981503895685
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.0038376146832248825,
+        "residual": 0.004709972992522086,
+        "random": 0.008765188715343812
+      }
+    },
+    {
+      "layer": 4,
+      "prior": {
+        "recovered": 0.9900888723820375,
+        "cosine": 0.9950528995693932
+      },
+      "identity": {
+        "recovered": 0.9767471500883842,
+        "cosine": 0.988417598410807
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.9900888723820375,
+            "cosine": 0.9950528995693932
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.9900888723820375,
+            "cosine": 0.9950528995693932
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.9900888723820375,
+            "cosine": 0.9950528995693932
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.5453489238940676,
+            "cosine": 0.738477438443102
+          },
+          "spectral_prior": {
+            "recovered": 0.9939447788599302,
+            "cosine": 0.9969788571032401
+          },
+          "residual_zero": {
+            "recovered": 0.1321602579928597,
+            "cosine": 0.36353854841573074
+          },
+          "residual_prior": {
+            "recovered": 0.9949428701543237,
+            "cosine": 0.9974704760070535
+          },
+          "random_zero": {
+            "recovered": 0.027047107795970526,
+            "cosine": 0.1644601144755038
+          },
+          "random_prior": {
+            "recovered": 0.9904220173258752,
+            "cosine": 0.9952183853583119
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.7436911432123542,
+            "cosine": 0.8623753010202191
+          },
+          "spectral_prior": {
+            "recovered": 0.9945308664935101,
+            "cosine": 0.9972690801747572
+          },
+          "residual_zero": {
+            "recovered": 0.16106359322798003,
+            "cosine": 0.40132729272410755
+          },
+          "residual_prior": {
+            "recovered": 0.9955614809217721,
+            "cosine": 0.9977798754743041
+          },
+          "random_zero": {
+            "recovered": 0.05371855312658047,
+            "cosine": 0.2317726483537017
+          },
+          "random_prior": {
+            "recovered": 0.9906841441889749,
+            "cosine": 0.995348142532114
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.939590469006964,
+            "cosine": 0.9693247495396909
+          },
+          "spectral_prior": {
+            "recovered": 0.9954349136328875,
+            "cosine": 0.9977171346231903
+          },
+          "residual_zero": {
+            "recovered": 0.25975631533488464,
+            "cosine": 0.5096629440552818
+          },
+          "residual_prior": {
+            "recovered": 0.9968699073152665,
+            "cosine": 0.998438165632088
+          },
+          "random_zero": {
+            "recovered": 0.10616336707141605,
+            "cosine": 0.3258272297160373
+          },
+          "random_prior": {
+            "recovered": 0.9910864667909716,
+            "cosine": 0.9955489966446706
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9965831709443256,
+            "cosine": 0.998290123636963
+          },
+          "spectral_prior": {
+            "recovered": 0.9966624873789637,
+            "cosine": 0.9983298493026591
+          },
+          "residual_zero": {
+            "recovered": 0.4439866939776759,
+            "cosine": 0.66632326492264
+          },
+          "residual_prior": {
+            "recovered": 0.9983300479002666,
+            "cosine": 0.9991807449101494
+          },
+          "random_zero": {
+            "recovered": 0.18606066979823854,
+            "cosine": 0.43134751171578345
+          },
+          "random_prior": {
+            "recovered": 0.9916176810333271,
+            "cosine": 0.9958124061146691
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.0034462627190304912,
+        "residual": 0.005115312939950475,
+        "random": 0.007081539294172389
+      }
+    },
+    {
+      "layer": 5,
+      "prior": {
+        "recovered": 0.9955197036610394,
+        "cosine": 0.9977802949318556
+      },
+      "identity": {
+        "recovered": 0.9923681771142421,
+        "cosine": 0.9962366769324675
+      },
+      "ranks": {
+        "0": {
+          "spectral_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "spectral_prior": {
+            "recovered": 0.9955197036610394,
+            "cosine": 0.9977802949318556
+          },
+          "residual_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "residual_prior": {
+            "recovered": 0.9955197036610394,
+            "cosine": 0.9977802949318556
+          },
+          "random_zero": {
+            "recovered": 0.0,
+            "cosine": 0.0
+          },
+          "random_prior": {
+            "recovered": 0.9955197036610394,
+            "cosine": 0.9977802949318556
+          }
+        },
+        "4": {
+          "spectral_zero": {
+            "recovered": 0.5473799983325086,
+            "cosine": 0.7398513378554499
+          },
+          "spectral_prior": {
+            "recovered": 0.9966319687710572,
+            "cosine": 0.9983286719911046
+          },
+          "residual_zero": {
+            "recovered": 0.005801744272187381,
+            "cosine": 0.07616925734166417
+          },
+          "residual_prior": {
+            "recovered": 0.9962931758942855,
+            "cosine": 0.9981648416730936
+          },
+          "random_zero": {
+            "recovered": 0.012443079263078416,
+            "cosine": 0.11154855841128479
+          },
+          "random_prior": {
+            "recovered": 0.9956153764451726,
+            "cosine": 0.9978269668314927
+          }
+        },
+        "8": {
+          "spectral_zero": {
+            "recovered": 0.7446794735682006,
+            "cosine": 0.862948128851074
+          },
+          "spectral_prior": {
+            "recovered": 0.9968076763302799,
+            "cosine": 0.9984129176913912
+          },
+          "residual_zero": {
+            "recovered": 0.022905978198442978,
+            "cosine": 0.15134726610662116
+          },
+          "residual_prior": {
+            "recovered": 0.9973014466129797,
+            "cosine": 0.9986655639810325
+          },
+          "random_zero": {
+            "recovered": 0.03322191920525852,
+            "cosine": 0.18226881092893737
+          },
+          "random_prior": {
+            "recovered": 0.995673327128255,
+            "cosine": 0.9978547724570783
+          }
+        },
+        "16": {
+          "spectral_zero": {
+            "recovered": 0.9427298740537726,
+            "cosine": 0.9709427765464408
+          },
+          "spectral_prior": {
+            "recovered": 0.9971119191283465,
+            "cosine": 0.9985576293909044
+          },
+          "residual_zero": {
+            "recovered": 0.036949417486835445,
+            "cosine": 0.19222233802580638
+          },
+          "residual_prior": {
+            "recovered": 0.9978110292775653,
+            "cosine": 0.9989187275277617
+          },
+          "random_zero": {
+            "recovered": 0.0727971727806902,
+            "cosine": 0.26980952325071705
+          },
+          "random_prior": {
+            "recovered": 0.9958663389875343,
+            "cosine": 0.9979495600907595
+          }
+        },
+        "32": {
+          "spectral_zero": {
+            "recovered": 0.9975178359054637,
+            "cosine": 0.9987581479673061
+          },
+          "spectral_prior": {
+            "recovered": 0.9975256410044034,
+            "cosine": 0.998762054787597
+          },
+          "residual_zero": {
+            "recovered": 0.15228232049425405,
+            "cosine": 0.39023368518378687
+          },
+          "residual_prior": {
+            "recovered": 0.9986781575205846,
+            "cosine": 0.9993536226217973
+          },
+          "random_zero": {
+            "recovered": 0.15932151497821856,
+            "cosine": 0.39915100832594635
+          },
+          "random_prior": {
+            "recovered": 0.9963702317537774,
+            "cosine": 0.9981962572680263
+          }
+        }
+      },
+      "measurement_relative_error": {
+        "spectral": 0.0028993333559345275,
+        "residual": 0.00734094419148104,
+        "random": 0.006449978073849823
+      }
+    }
+  ],
+  "boundary": "Separate RCT lineage, current exact terminal head VJP and calibration dense oracle used; direct measured suffix losses; no parameter learning or official Noise claim. Timings exclude fitting, anchor, prefix and oracle."
+}
