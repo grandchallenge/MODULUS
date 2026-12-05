@@ -1,0 +1,128 @@
+{
+  "experiment": "RCT-008",
+  "base": "a1e991e4e254d0332ef30440339ab2ace2c3fa28",
+  "files": [
+    {
+      "file": "evidence008/economics-stage384-seed0.json",
+      "sha256": "2de475b3b4e32abd8cffc6e8607fd8647eb0a12d839d8143872ebfe92b8af8ec",
+      "capture_id": "07ef714c78024329b6bfe8323645956a",
+      "receipt_sha256": "500c68472b4fe456cfd065ecacf786e42dcb9ca64815bddcb355354cbf3eed0b",
+      "executed_commit": "0eef3a190255e667d4b659b658100180bbfc25bb",
+      "stage": 384,
+      "kind": "economics",
+      "seed": 0
+    },
+    {
+      "file": "evidence008/economics-stages-stage0-seed0.json",
+      "sha256": "40b9448e5f205033cf8973dc379cfc30594c09535518d858379f27fd34b69688",
+      "capture_id": "9af3098f13064535a6cc1444b74563f8",
+      "receipt_sha256": "bc0bd0f0f56aea6f071ce0480e518d840cb1e322e57b1194e75361e9d2da2c7f",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 0,
+      "kind": "economics-stages",
+      "seed": 0
+    },
+    {
+      "file": "evidence008/economics-stages-stage128-seed0.json",
+      "sha256": "3ed4f0dd1117455aa4861b7c1e5564d297f52e2123539be90777cde8660d1deb",
+      "capture_id": "9af3098f13064535a6cc1444b74563f8",
+      "receipt_sha256": "bc0bd0f0f56aea6f071ce0480e518d840cb1e322e57b1194e75361e9d2da2c7f",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 128,
+      "kind": "economics-stages",
+      "seed": 0
+    },
+    {
+      "file": "evidence008/audit-stop-stage384-seed0.json",
+      "sha256": "21b149ed943f33aee17a5352ac12e8c3f60d276db0aa1ac3a3b338195e429079",
+      "capture_id": "fd76ef63f57e4f51a8637045c4d79f90",
+      "receipt_sha256": "2451c778bff7b7c108f757fe6e4314bbb0460684c272ed01c42c3b7294c9f443",
+      "executed_commit": "63810b168e690aa106ee0f30b14bb87aa694b40a",
+      "stage": 384,
+      "kind": "audit-stop",
+      "seed": 0
+    },
+    {
+      "file": "evidence008/economics-stage384-seed1.json",
+      "sha256": "5fb6b8bdfb3962b7b140e2912378c5c865033391eb5eca04d7c25192f3951a82",
+      "capture_id": "c96f25cc89a44d118e9f5ab1445f85cd",
+      "receipt_sha256": "5548a558a7b21030d80909273f9947528c4d588b13825764f72629d47f3d560b",
+      "executed_commit": "0eef3a190255e667d4b659b658100180bbfc25bb",
+      "stage": 384,
+      "kind": "economics",
+      "seed": 1
+    },
+    {
+      "file": "evidence008/economics-stages-stage0-seed1.json",
+      "sha256": "98ea4ecdbc13bb1330bd1d96ec4823c1d078966ecf051937fbb4477c9aad1937",
+      "capture_id": "113c6258c0e34842b622549cf2f8db15",
+      "receipt_sha256": "d40a2dc38f0a24eb369785f7140ee9bc24697c10c3b182b6a041ed20dd6aec79",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 0,
+      "kind": "economics-stages",
+      "seed": 1
+    },
+    {
+      "file": "evidence008/economics-stages-stage128-seed1.json",
+      "sha256": "743fa377d1fa44d3569fb6cd5217c52ec6a808961d15dc5746d2643b2f533228",
+      "capture_id": "113c6258c0e34842b622549cf2f8db15",
+      "receipt_sha256": "d40a2dc38f0a24eb369785f7140ee9bc24697c10c3b182b6a041ed20dd6aec79",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 128,
+      "kind": "economics-stages",
+      "seed": 1
+    },
+    {
+      "file": "evidence008/audit-stop-stage384-seed1.json",
+      "sha256": "eac6346b085f2ec61d66caacbd4029777cff4f31cb6cf9777c02cc3a4adf0686",
+      "capture_id": "fd76ef63f57e4f51a8637045c4d79f90",
+      "receipt_sha256": "2451c778bff7b7c108f757fe6e4314bbb0460684c272ed01c42c3b7294c9f443",
+      "executed_commit": "63810b168e690aa106ee0f30b14bb87aa694b40a",
+      "stage": 384,
+      "kind": "audit-stop",
+      "seed": 1
+    },
+    {
+      "file": "evidence008/economics-stage384-seed2.json",
+      "sha256": "7e1638df7d9ad3a9114a125ea90ae33c5c7790f5b671f1ff6ffb2fa1d651a634",
+      "capture_id": "c96f25cc89a44d118e9f5ab1445f85cd",
+      "receipt_sha256": "5548a558a7b21030d80909273f9947528c4d588b13825764f72629d47f3d560b",
+      "executed_commit": "0eef3a190255e667d4b659b658100180bbfc25bb",
+      "stage": 384,
+      "kind": "economics",
+      "seed": 2
+    },
+    {
+      "file": "evidence008/economics-stages-stage0-seed2.json",
+      "sha256": "8ba94cb6d35d70343d2bfb7b259c4537a3847e7ed1911e13b3daa37c63e8173e",
+      "capture_id": "af3af5f62c194e749c375e7d791fbce1",
+      "receipt_sha256": "f064d2864cf8ef3bd65f3c9b327ff63b45509e05890fa561dbe75191a3cc3234",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 0,
+      "kind": "economics-stages",
+      "seed": 2
+    },
+    {
+      "file": "evidence008/economics-stages-stage128-seed2.json",
+      "sha256": "de2862cf748585f379cddd74a87cdbae151c3e4ba45f26942a5ff8288ed622c6",
+      "capture_id": "af3af5f62c194e749c375e7d791fbce1",
+      "receipt_sha256": "f064d2864cf8ef3bd65f3c9b327ff63b45509e05890fa561dbe75191a3cc3234",
+      "executed_commit": "6ed52930feb9ddafce033fecf75d08fa07568416",
+      "stage": 128,
+      "kind": "economics-stages",
+      "seed": 2
+    },
+    {
+      "file": "evidence008/audit-stop-stage384-seed2.json",
+      "sha256": "edf45196243dbb8e11535151daa9cbc8f27a0853917a186773ff7bb20aba855d",
+      "capture_id": "fd76ef63f57e4f51a8637045c4d79f90",
+      "receipt_sha256": "2451c778bff7b7c108f757fe6e4314bbb0460684c272ed01c42c3b7294c9f443",
+      "executed_commit": "63810b168e690aa106ee0f30b14bb87aa694b40a",
+      "stage": 384,
+      "kind": "audit-stop",
+      "seed": 2
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
