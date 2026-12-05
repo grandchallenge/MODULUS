@@ -1,0 +1,680 @@
+{
+  "experiment": "RCT-007-DIRECT",
+  "seed": 0,
+  "script_sha256": "42eca3d589733f6ebdec3d289386f0adb04f9588fb577ff8270e9c40e2428770",
+  "effective_sha256": "c54a69c972bfc9b1e9c68d89095531093b50ce1d11e7453cd3e652c6f15848bd",
+  "initial_state_sha256": "453dec27f6f02d9adf7010a06d41df995b0e5c5645bc83368991661d19e6e4cb",
+  "heldout_ids": [
+    1325,
+    264,
+    1573,
+    1228,
+    430,
+    1241,
+    1043,
+    841
+  ],
+  "heldout_tensor_sha256": "6cc56a8eca69b6b031720c9e0b186c0c0bea9499770036d41f4582a04c9ee7d3",
+  "calibration_ids": [
+    653,
+    406,
+    334,
+    713,
+    243,
+    697,
+    1112,
+    1087,
+    1182,
+    1501,
+    365,
+    1271,
+    178,
+    1327,
+    28,
+    985,
+    33,
+    1204,
+    742,
+    187,
+    21,
+    807,
+    1443,
+    326,
+    292,
+    1246,
+    467,
+    1397,
+    660,
+    1203,
+    309,
+    1543,
+    1015,
+    703,
+    1065,
+    1375,
+    1465,
+    1152,
+    760,
+    1469,
+    332,
+    1118,
+    172,
+    254,
+    612,
+    500,
+    1568,
+    1432,
+    735,
+    17,
+    196,
+    726,
+    327,
+    815,
+    1439,
+    1029,
+    916,
+    343,
+    44,
+    1266,
+    1427,
+    974,
+    1589,
+    753
+  ],
+  "calibration_seconds": 0.5125653049908578,
+  "calibration_block_vjps": 40,
+  "calibration_terminal_vjps": 8,
+  "eps": 0.025,
+  "output_rank": 8,
+  "feature_rank": 16,
+  "scalar_probe_pairs_per_arm": 640,
+  "full_sequence_evaluations_per_arm": 10240,
+  "records": [
+    {
+      "layer": 0,
+      "identity": {
+        "recovered": 0.616912426486841,
+        "cosine": 0.8000442664037317
+      },
+      "arms": {
+        "feature": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.21152505331654603,
+                "cosine": 0.45991854335332266
+              },
+              "corrected": {
+                "recovered": 0.7501654267501547,
+                "cosine": 0.8713918744105045
+              },
+              "oracle_corrected": {
+                "recovered": 0.7501835970733323,
+                "cosine": 0.8714105128063736
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.37986807297399294,
+                "cosine": 0.6163345957726406
+              },
+              "corrected": {
+                "recovered": 0.8172838008083413,
+                "cosine": 0.9054248695564414
+              },
+              "oracle_corrected": {
+                "recovered": 0.8173109410646385,
+                "cosine": 0.9054614793316476
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.4840898186513356,
+                "cosine": 0.6957658017677082
+              },
+              "corrected": {
+                "recovered": 0.8914280312261375,
+                "cosine": 0.9449348711164066
+              },
+              "oracle_corrected": {
+                "recovered": 0.8914630005436257,
+                "cosine": 0.9449690963940608
+              }
+            }
+          ],
+          "relative_measurement_error": 0.008498929749157367,
+          "seconds": 0.695154407992959
+        },
+        "random": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.002961997646963588,
+                "cosine": 0.054424239533262246
+              },
+              "corrected": {
+                "recovered": 0.6187168865673514,
+                "cosine": 0.8009595077639267
+              },
+              "oracle_corrected": {
+                "recovered": 0.6187170538930264,
+                "cosine": 0.8009595134488372
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.006448895491991791,
+                "cosine": 0.08030505584489717
+              },
+              "corrected": {
+                "recovered": 0.6206157359114801,
+                "cosine": 0.8018687719870805
+              },
+              "oracle_corrected": {
+                "recovered": 0.620616230556656,
+                "cosine": 0.801866774000138
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.012841884946922733,
+                "cosine": 0.11332207327292718
+              },
+              "corrected": {
+                "recovered": 0.623629595751886,
+                "cosine": 0.8032946732325631
+              },
+              "oracle_corrected": {
+                "recovered": 0.6236304770102179,
+                "cosine": 0.8032918872177852
+              }
+            }
+          ],
+          "relative_measurement_error": 0.008284926257161004,
+          "seconds": 0.43423150503076613
+        }
+      }
+    },
+    {
+      "layer": 1,
+      "identity": {
+        "recovered": 0.8689487275330297,
+        "cosine": 0.9336044739379459
+      },
+      "arms": {
+        "feature": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.2441495584276543,
+                "cosine": 0.4941161642343817
+              },
+              "corrected": {
+                "recovered": 0.9235150164787171,
+                "cosine": 0.9619097855649892
+              },
+              "oracle_corrected": {
+                "recovered": 0.9235478844707183,
+                "cosine": 0.9619541858389746
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.36737631886570266,
+                "cosine": 0.6061169555355531
+              },
+              "corrected": {
+                "recovered": 0.9446217537242019,
+                "cosine": 0.9720870941928683
+              },
+              "oracle_corrected": {
+                "recovered": 0.9446719428922685,
+                "cosine": 0.9721278353987084
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.42522587430569814,
+                "cosine": 0.6520945240855771
+              },
+              "corrected": {
+                "recovered": 0.9649545070610418,
+                "cosine": 0.9824328610510058
+              },
+              "oracle_corrected": {
+                "recovered": 0.9650130469888156,
+                "cosine": 0.9824752048335609
+              }
+            }
+          ],
+          "relative_measurement_error": 0.011732407752194987,
+          "seconds": 0.34692580404225737
+        },
+        "random": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.00151714783277479,
+                "cosine": 0.038950740197132995
+              },
+              "corrected": {
+                "recovered": 0.8692997223291674,
+                "cosine": 0.9337855601456181
+              },
+              "oracle_corrected": {
+                "recovered": 0.8693001651485877,
+                "cosine": 0.9337855163564448
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.0032333191351640034,
+                "cosine": 0.05686230316656151
+              },
+              "corrected": {
+                "recovered": 0.8697407230203938,
+                "cosine": 0.9340012271495629
+              },
+              "oracle_corrected": {
+                "recovered": 0.869741557551472,
+                "cosine": 0.9340018550437705
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.006781878966528931,
+                "cosine": 0.08235216671772441
+              },
+              "corrected": {
+                "recovered": 0.8708528097729465,
+                "cosine": 0.9345790637402723
+              },
+              "oracle_corrected": {
+                "recovered": 0.8708545274121194,
+                "cosine": 0.9345800469473702
+              }
+            }
+          ],
+          "relative_measurement_error": 0.01591234968810275,
+          "seconds": 0.3523123039631173
+        }
+      }
+    },
+    {
+      "layer": 2,
+      "identity": {
+        "recovered": 0.9358763480462171,
+        "cosine": 0.9674179397620669
+      },
+      "arms": {
+        "feature": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.23237734595601411,
+                "cosine": 0.4820553368954582
+              },
+              "corrected": {
+                "recovered": 0.9761687062978316,
+                "cosine": 0.9880708272169415
+              },
+              "oracle_corrected": {
+                "recovered": 0.9762260352218621,
+                "cosine": 0.9881000806394109
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.2811030733915033,
+                "cosine": 0.5301919295374915
+              },
+              "corrected": {
+                "recovered": 0.9791904236825374,
+                "cosine": 0.9895760226540254
+              },
+              "oracle_corrected": {
+                "recovered": 0.9792628278944283,
+                "cosine": 0.9896156201222956
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.3341191850959755,
+                "cosine": 0.5780306732907668
+              },
+              "corrected": {
+                "recovered": 0.9874064265178906,
+                "cosine": 0.9937192737938684
+              },
+              "oracle_corrected": {
+                "recovered": 0.9874835469736561,
+                "cosine": 0.9937607640828645
+              }
+            }
+          ],
+          "relative_measurement_error": 0.015190917113887325,
+          "seconds": 0.2681120029883459
+        },
+        "random": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.0026414362418292203,
+                "cosine": 0.05139547127639567
+              },
+              "corrected": {
+                "recovered": 0.9361899877520857,
+                "cosine": 0.9675783983412106
+              },
+              "oracle_corrected": {
+                "recovered": 0.9361907705259523,
+                "cosine": 0.9675788598777529
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.004509596464388976,
+                "cosine": 0.06715376011352328
+              },
+              "corrected": {
+                "recovered": 0.9365416009379232,
+                "cosine": 0.9677604651860519
+              },
+              "oracle_corrected": {
+                "recovered": 0.9365430471234477,
+                "cosine": 0.9677612677448473
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.006448923897982128,
+                "cosine": 0.0803053174262385
+              },
+              "corrected": {
+                "recovered": 0.9367547007540593,
+                "cosine": 0.9678696797037624
+              },
+              "oracle_corrected": {
+                "recovered": 0.9367568082938221,
+                "cosine": 0.96787081969482
+              }
+            }
+          ],
+          "relative_measurement_error": 0.018074680393837392,
+          "seconds": 0.28202770301140845
+        }
+      }
+    },
+    {
+      "layer": 3,
+      "identity": {
+        "recovered": 0.9643589106336828,
+        "cosine": 0.9820425905299334
+      },
+      "arms": {
+        "feature": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.25986902071341467,
+                "cosine": 0.5097736800159022
+              },
+              "corrected": {
+                "recovered": 0.9876964611231546,
+                "cosine": 0.9938292503095773
+              },
+              "oracle_corrected": {
+                "recovered": 0.9877545692700711,
+                "cosine": 0.9938585846991638
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.2849196844173013,
+                "cosine": 0.5337788465110261
+              },
+              "corrected": {
+                "recovered": 0.9889567622568586,
+                "cosine": 0.9944644411580472
+              },
+              "oracle_corrected": {
+                "recovered": 0.98903344115454,
+                "cosine": 0.9945033931792988
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.35944651914138104,
+                "cosine": 0.5995386437891275
+              },
+              "corrected": {
+                "recovered": 0.9954062780369777,
+                "cosine": 0.9977046095479722
+              },
+              "oracle_corrected": {
+                "recovered": 0.99549064549254,
+                "cosine": 0.9977473471523755
+              }
+            }
+          ],
+          "relative_measurement_error": 0.015318600574416847,
+          "seconds": 0.18411090201698244
+        },
+        "random": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.0018846937403039776,
+                "cosine": 0.04341305602289271
+              },
+              "corrected": {
+                "recovered": 0.9645314310806482,
+                "cosine": 0.9821297710528055
+              },
+              "oracle_corrected": {
+                "recovered": 0.9645318746400271,
+                "cosine": 0.9821299949002539
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.0038559128337529724,
+                "cosine": 0.06209600530998445
+              },
+              "corrected": {
+                "recovered": 0.9646520629432468,
+                "cosine": 0.9821905432529593
+              },
+              "oracle_corrected": {
+                "recovered": 0.964652862026,
+                "cosine": 0.9821909400162104
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.007430345489260581,
+                "cosine": 0.08619946392871732
+              },
+              "corrected": {
+                "recovered": 0.9650087196649175,
+                "cosine": 0.9823703924437713
+              },
+              "oracle_corrected": {
+                "recovered": 0.965010427624458,
+                "cosine": 0.9823712896549711
+              }
+            }
+          ],
+          "relative_measurement_error": 0.015159629562842277,
+          "seconds": 0.1852124020224437
+        }
+      }
+    },
+    {
+      "layer": 4,
+      "identity": {
+        "recovered": 0.9875358247466101,
+        "cosine": 0.9937547532621485
+      },
+      "arms": {
+        "feature": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.2132726919786826,
+                "cosine": 0.46182257531559995
+              },
+              "corrected": {
+                "recovered": 0.9949502287840744,
+                "cosine": 0.997480437358462
+              },
+              "oracle_corrected": {
+                "recovered": 0.9950458507792433,
+                "cosine": 0.9975239620693312
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.24414274549764936,
+                "cosine": 0.49411574363495003
+              },
+              "corrected": {
+                "recovered": 0.9958627567621003,
+                "cosine": 0.9979340234269908
+              },
+              "oracle_corrected": {
+                "recovered": 0.9959731463601948,
+                "cosine": 0.997986030367233
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.33357652198102106,
+                "cosine": 0.5775670219271958
+              },
+              "corrected": {
+                "recovered": 0.9985111954073266,
+                "cosine": 0.9992572783913194
+              },
+              "oracle_corrected": {
+                "recovered": 0.9986301536586253,
+                "cosine": 0.9993149345738567
+              }
+            }
+          ],
+          "relative_measurement_error": 0.018880867139825987,
+          "seconds": 0.1010330009739846
+        },
+        "random": {
+          "curves": [
+            {
+              "feature_rank": 4,
+              "scalar_probes": 32,
+              "zero": {
+                "recovered": 0.000638797058007734,
+                "cosine": 0.0252744390457453
+              },
+              "corrected": {
+                "recovered": 0.9875609162538932,
+                "cosine": 0.9937673573955874
+              },
+              "oracle_corrected": {
+                "recovered": 0.9875613824203777,
+                "cosine": 0.9937675939225901
+              }
+            },
+            {
+              "feature_rank": 8,
+              "scalar_probes": 64,
+              "zero": {
+                "recovered": 0.002171147987306332,
+                "cosine": 0.04659581550726922
+              },
+              "corrected": {
+                "recovered": 0.9875978000424055,
+                "cosine": 0.9937858192696952
+              },
+              "oracle_corrected": {
+                "recovered": 0.9875985743977009,
+                "cosine": 0.9937862329239814
+              }
+            },
+            {
+              "feature_rank": 16,
+              "scalar_probes": 128,
+              "zero": {
+                "recovered": 0.0057162839456776915,
+                "cosine": 0.07560611299587294
+              },
+              "corrected": {
+                "recovered": 0.9877180174147039,
+                "cosine": 0.9938459851366852
+              },
+              "oracle_corrected": {
+                "recovered": 0.9877198478255088,
+                "cosine": 0.9938469085616605
+              }
+            }
+          ],
+          "relative_measurement_error": 0.017891472593049233,
+          "seconds": 0.10201340191997588
+        }
+      }
+    }
+  ],
+  "boundary": "Independent RCT; measured rank-one perturbations on fresh batch, one shared terminal head VJP; oracle only for calibration/evaluation. Feature eigensolve and calibration excluded from suffix timing. Not a training or speed claim."
+}

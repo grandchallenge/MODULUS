@@ -1,0 +1,61 @@
+{
+  "experiment": "RCT-007",
+  "base": "5f4e28c355ebd960d490a796302c745cabc352a4",
+  "files": [
+    {
+      "file": "evidence007/effective-seed0.json",
+      "sha256": "61a598922e8e9ec78ab307c0b8027a3ac65aa1740fd07694b9354b1a5c471da4",
+      "capture_id": "ad0f5391173f4d468906750f4e9c353a",
+      "receipt_sha256": "e1c50fd25e1f3d423e2526d1696e429a5eaa76abfb7f8fcf1f2eae376ce750da",
+      "capture_kind": "recovered_result_readback",
+      "executed_commit": "e5aa6a546203aa2ec6ffe6e299bb0d387cc10ae7"
+    },
+    {
+      "file": "evidence007/effective-seed1.json",
+      "sha256": "a3315678b8491ceda548bdb065fb32067d58b4562f1104aa5668a5421aba5b9b",
+      "capture_id": "b4c3d845a7754767bc6e9ddfca9ff9b3",
+      "receipt_sha256": "066a31b324f226b0d7a80df0f87236f21eab02877b78532d361980e5f4763d1a",
+      "capture_kind": "execution",
+      "executed_commit": "e5aa6a546203aa2ec6ffe6e299bb0d387cc10ae7"
+    },
+    {
+      "file": "evidence007/effective-seed2.json",
+      "sha256": "912ab51f8c64457187852887a8a5998356a24c0d79c47f451387c481f0f11251",
+      "capture_id": "560274495d5148c4bffb27d141b2da60",
+      "receipt_sha256": "b19d69552be399c56bfa27fb927f825b4b430e7d971baac7565efd8855878307",
+      "capture_kind": "execution",
+      "executed_commit": "e5aa6a546203aa2ec6ffe6e299bb0d387cc10ae7"
+    },
+    {
+      "file": "evidence007/effective-probe-seed0.json",
+      "sha256": "9593deb6d43ab103f924f6bae0ef25fdab3da66db762ba04a2380b157bb912b7",
+      "capture_id": "b454405a1cb34521ab536c06ad596b75",
+      "receipt_sha256": "5c4af7066a48944fed9a8381d2e127f60c2396ec70f79d9fdc6c48d6f463c921",
+      "capture_kind": "execution",
+      "executed_commit": "c53b9fcfbab26f2974f49c19fe903d09e82415c7"
+    },
+    {
+      "file": "evidence007/effective-probe-seed1.json",
+      "sha256": "3d97ba06c5c37eec36a5f272b2ad54333d6f6e78e0dd110a7da7d3a622afc503",
+      "capture_id": "2fdb4e96ec3d4233bd82fe365f2fb730",
+      "receipt_sha256": "17d70e14fdf4f8365fd8cb19afea613c8656f7e9f1ae4f86661e3b0035d3a3c5",
+      "capture_kind": "execution",
+      "executed_commit": "c53b9fcfbab26f2974f49c19fe903d09e82415c7"
+    },
+    {
+      "file": "evidence007/effective-probe-seed2.json",
+      "sha256": "604d51f33586316c26dd80439115c96d278f0fd1990c540833cbff1151ca02c5",
+      "capture_id": "2fdb4e96ec3d4233bd82fe365f2fb730",
+      "receipt_sha256": "17d70e14fdf4f8365fd8cb19afea613c8656f7e9f1ae4f86661e3b0035d3a3c5",
+      "capture_kind": "execution",
+      "executed_commit": "c53b9fcfbab26f2974f49c19fe903d09e82415c7"
+    }
+  ],
+  "first_execution_timeout": {
+    "capture_id": "af5bc8c277a84725a07abe77007cb327",
+    "receipt_sha256": "2e9d3a73554063181ed79313789303b2e8e2dd55bdbb6987a5b76985c17b401c",
+    "recovered": "complete result file and checkpoint files read back; exact-head replay required"
+  },
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
