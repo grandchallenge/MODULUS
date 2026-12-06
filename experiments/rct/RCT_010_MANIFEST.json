@@ -1,0 +1,128 @@
+{
+  "experiment": "RCT-010",
+  "base": "a936bd1a6eaf0dba4444b4212764df933cc4864b",
+  "files": [
+    {
+      "file": "evidence010/geometric-d6-seed0.json",
+      "sha256": "f57fa243d30b1c077ac823ac97d0e0faaf9e4ac11c97a32bce9592f5a0cdf563",
+      "capture_id": "e9b02cd917e54704b459039da91c9187",
+      "receipt_sha256": "25cc77aee2569275d23f80aff5b90fc8c6739ffe2efe3e0ee2cc66abdae66f48",
+      "depth": 6,
+      "seed": 0,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d6-seed0.json",
+      "sha256": "18bf8a28159dba7c46c80a0d14bcf39bee6c537d2dd21401f49c3cab59917e40",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 6,
+      "seed": 0,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    },
+    {
+      "file": "evidence010/geometric-d6-seed1.json",
+      "sha256": "83f2e2265878e0ac540f85713b774280208f22f759d58e36e9db45fa54a936b4",
+      "capture_id": "7bae633f75ff47d9957758e1db4c0528",
+      "receipt_sha256": "ad1fffcb1ee629ff3926e833752b356db0e0244f7cb1b266557bd5b800f8e8ed",
+      "depth": 6,
+      "seed": 1,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d6-seed1.json",
+      "sha256": "9e70fce43cb57b1148faf4663b678b36cf5822a9161e52594cb2bfaaf07bf09b",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 6,
+      "seed": 1,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    },
+    {
+      "file": "evidence010/geometric-d6-seed2.json",
+      "sha256": "a5b0d5a8f3a5a1b22eb8fed9274e90f38e23d99aefbe4449dd85cfba10ce0bfd",
+      "capture_id": "3b07773e4a9b44399a36bdfa81afa774",
+      "receipt_sha256": "77fbadbb228f888bbfe090cd37d71b0840d5668c32a888b4a1671523ec5d48ce",
+      "depth": 6,
+      "seed": 2,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d6-seed2.json",
+      "sha256": "d6bc78c590ab23db4d8aa7a2f3b76082a59295f27aca06397f5b812cefc375e8",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 6,
+      "seed": 2,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    },
+    {
+      "file": "evidence010/geometric-d12-seed0.json",
+      "sha256": "ed9cd37252706b2e581cf624858ee603e482f8e960adf445a6c75842f76ca442",
+      "capture_id": "93de097ef46f4b2d9d6bedbde2c3c25f",
+      "receipt_sha256": "6d34b92493b46ed41525ebd7e119c50c903de10d20dc73cee990c916028516a8",
+      "depth": 12,
+      "seed": 0,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d12-seed0.json",
+      "sha256": "3b472e3f0c4235110d89b07cf1e759a59e9223fb399fdc34c5fb5e3b880bdd39",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 12,
+      "seed": 0,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    },
+    {
+      "file": "evidence010/geometric-d12-seed1.json",
+      "sha256": "27bdda1dc2d39ece34424dd9d4cff1b725674a763adb1ca9e843d9eb991b775c",
+      "capture_id": "7bae633f75ff47d9957758e1db4c0528",
+      "receipt_sha256": "ad1fffcb1ee629ff3926e833752b356db0e0244f7cb1b266557bd5b800f8e8ed",
+      "depth": 12,
+      "seed": 1,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d12-seed1.json",
+      "sha256": "ce1c662496efbda96430c98e928f3d4f314ff6df0646f9db7164e0144f6fc224",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 12,
+      "seed": 1,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    },
+    {
+      "file": "evidence010/geometric-d12-seed2.json",
+      "sha256": "a3c1d16d294761b7a79177cf9fa862e0d13369ce400b98e36dbe48d2149962b1",
+      "capture_id": "3b07773e4a9b44399a36bdfa81afa774",
+      "receipt_sha256": "77fbadbb228f888bbfe090cd37d71b0840d5668c32a888b4a1671523ec5d48ce",
+      "depth": 12,
+      "seed": 2,
+      "kind": "geometric",
+      "executed_commit": "ee0285d13abc9900ff2b35dfcba1bf1dce39f952"
+    },
+    {
+      "file": "evidence010/geometric-early-d12-seed2.json",
+      "sha256": "f6a0101d9260b66f72bdaab1400df14c004237f7f3af3e5dfec390a581c2250f",
+      "capture_id": "af5da0eb005841f6b293ccee7522cd4f",
+      "receipt_sha256": "74a8141c337d65667545a0c9dc6743083b0ac4b67138f8ae93a439bf5b190726",
+      "depth": 12,
+      "seed": 2,
+      "kind": "geometric-early",
+      "executed_commit": "30e0a6c6d1c8d99daff7705fb07e21e2c52f41e7"
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
