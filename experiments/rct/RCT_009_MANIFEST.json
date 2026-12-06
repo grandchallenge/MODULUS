@@ -1,0 +1,98 @@
+{
+  "experiment": "RCT-009",
+  "base": "618adc14700f227eb6fd0f0d1350d2281b19835e",
+  "files": [
+    {
+      "file": "evidence009/canonical-seed0.json",
+      "sha256": "e6e3f568b7070648cde30e1e45dac83f81e3f5c36bd5b0539863bda5ba626dee",
+      "capture_id": "e5ce9388c0cb414090f923cb99ad3ea1",
+      "receipt_sha256": "43752a2182904c703a04556d512c2fc62df232d71cbfa2186438e663def07cea",
+      "regime": "canonical",
+      "seed": 0,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/gauge-seed0.json",
+      "sha256": "e6020f695d6d27ea1ddc49eb2855fe57d490f919281cfd3cd4dc4e1b9a4d117e",
+      "capture_id": "91427b80cf4444579e208e6f5036ef23",
+      "receipt_sha256": "dcd1d046246e081ecc62d9f129e3ef39d1a08f32fb9a6873695c4d84cf9907b5",
+      "regime": "gauge",
+      "seed": 0,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/switch-seed0.json",
+      "sha256": "4f632e15b843cea90827b1e4d99aeb1188725304bc4d7fc9962fd344ae25c729",
+      "capture_id": "88dde40721e7447ab07592163347ddd0",
+      "receipt_sha256": "6acca3a1021779f4bc20c24f1ef491d770586a07e35ab7df3ba19548ae9a20bd",
+      "regime": "switch",
+      "seed": 0,
+      "kind": "necessary-tape",
+      "executed_commit": "755f56eb9f8a696619302949017f57270b7b2955"
+    },
+    {
+      "file": "evidence009/canonical-seed1.json",
+      "sha256": "efbe07c50bddc626b8198bfc1e2033027c96646d9378258065253067db3aa00f",
+      "capture_id": "f83273037ad9488ebd512bf8fb2aaac1",
+      "receipt_sha256": "4456e56ecd369bc3807a4e5e7685048c29f3302e8cf9e74064a1ccc863b4d530",
+      "regime": "canonical",
+      "seed": 1,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/gauge-seed1.json",
+      "sha256": "d703c072b8307fed8348317698b8825a5971ee685742084abe7497b62b9596b9",
+      "capture_id": "f83273037ad9488ebd512bf8fb2aaac1",
+      "receipt_sha256": "4456e56ecd369bc3807a4e5e7685048c29f3302e8cf9e74064a1ccc863b4d530",
+      "regime": "gauge",
+      "seed": 1,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/switch-seed1.json",
+      "sha256": "317309dd6530a02eebc8286da337ded0127c641fcfa4126819090de79bb40b85",
+      "capture_id": "321d198800874ce8a2bb0c162f8222ce",
+      "receipt_sha256": "989bc1374aa317029c951d01bfc7057089bab948e4c78653f3bcfffe72d5a613",
+      "regime": "switch",
+      "seed": 1,
+      "kind": "necessary-tape",
+      "executed_commit": "755f56eb9f8a696619302949017f57270b7b2955"
+    },
+    {
+      "file": "evidence009/canonical-seed2.json",
+      "sha256": "6cd8a9935cb5ed9b4b2e035a282466f48abad79198007c53238b4c3b47f731d9",
+      "capture_id": "cb697e696e924e198ae2634a4a47f6eb",
+      "receipt_sha256": "5827c2bb4401caf452ecb74d3c91b3672f95cd17a82c801fd77d0539d1d050a8",
+      "regime": "canonical",
+      "seed": 2,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/gauge-seed2.json",
+      "sha256": "c5a01ee8804a7c2fc227580a4a72050a0cbace01236d1698152fa0182252b6f9",
+      "capture_id": "cb697e696e924e198ae2634a4a47f6eb",
+      "receipt_sha256": "5827c2bb4401caf452ecb74d3c91b3672f95cd17a82c801fd77d0539d1d050a8",
+      "regime": "gauge",
+      "seed": 2,
+      "kind": "necessary",
+      "executed_commit": "e671f49878dd642a60f4620c8d09c6385b959b50"
+    },
+    {
+      "file": "evidence009/switch-seed2.json",
+      "sha256": "4900bcd521b7e6aca1544d603d962853d655856406f5e3c233e68fc992d87657",
+      "capture_id": "321d198800874ce8a2bb0c162f8222ce",
+      "receipt_sha256": "989bc1374aa317029c951d01bfc7057089bab948e4c78653f3bcfffe72d5a613",
+      "regime": "switch",
+      "seed": 2,
+      "kind": "necessary-tape",
+      "executed_commit": "755f56eb9f8a696619302949017f57270b7b2955"
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
