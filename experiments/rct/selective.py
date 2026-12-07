@@ -120,31 +120,3 @@ def main():
         boundary="Full attention Q/K/V derivatives and local fused weight gradient remain; only Q/K contribution to projection input gradient omitted. Pre-QKV normalization parameter gradients also change. Custom backward is not exact gradient globally. No calibration, no Noise transfer.")
     (args.output/(stem+".json")).write_text(json.dumps(out,indent=2)+"\n")
 if __name__=="__main__":main()
-
-def main():
-    p=argparse.ArgumentParser();p.add_argument("--seed",type=int,required=True);p.add_argument("--depth",type=int,choices=(6,12),required=True)
-    p.add_argument("--root",type=pathlib.Path,default=ef.ROOT);p.add_argument("--output",type=pathlib.Path,default=ef.ROOT/"selective")
-    args=p.parse_args();args.output.mkdir(exist_ok=True,parents=True);ef.setup(args.seed)
-    train,test,ids,meta=cohort(args.root,args.seed)
-    a.T=T;a.DEPTH=args.depth;stem=f"d{args.depth}-seed{args.seed}"
-    ref=json.loads((args.root/"geometric"/(stem+".json")).read_text())
-    model=a.Model().to(a.D).eval()
-    model.load_state_dict(torch.load(args.root/"geometric"/(stem+"-anchor.pt"),map_location=a.D,weights_only=True))
-    assert a.digest_state(model)==ref["anchor_state_sha256"]
-    initial={n:w.detach().clone() for n,w in model.state_dict().items()}
-    rec=parity(model,train[:B].to(a.D));baseline=ge.eval_loss(model,test,T)
-    for m in METHODS:run(model,train[:B],test[:B],m,initial)
-    order=list(METHODS);random.Random(82003+args.seed).shuffle(order);arms=[]
-    for m in order:
-        r=run(model,train,test,m,initial);r["changed_tensors"]=sum(not torch.equal(w,initial[n]) for n,w in model.state_dict().items())
-        assert r["changed_tensors"]==len(initial) and all(torch.isfinite(w).all() for w in model.state_dict().values())
-        torch.save(model.state_dict(),args.output/(stem+"-"+m+".pt"));arms.append(r)
-        print(stem,m,r["loss"],r["seconds"],flush=True)
-    out=dict(experiment="RCT-012",depth=args.depth,seed=args.seed,base="a7b60dcfac43eee42a66eeb2ac3c567ac2e50567",
-        anchor_state_sha256=ref["anchor_state_sha256"],script_sha256=a.sha(pathlib.Path(__file__).read_bytes()),
-        dependencies={n:a.sha(pathlib.Path(__file__).with_name(n).read_bytes()) for n in ("atlas.py","effective.py","necessary.py","geometric.py","causal.py","causal_paths.py","hybrid.py")},
-        source_revision=a.REV,parquet_sha256=a.HASHES,data=meta,ids=ids,train_tensor_sha256=a.sha(train.numpy().tobytes()),holdout_tensor_sha256=a.sha(test.numpy().tobytes()),
-        parity=rec,baseline=baseline,arms=arms,arm_order=order,steps=STEPS,context=T,batch=B,gpu=torch.cuda.get_device_name(),torch=str(torch.__version__),
-        boundary="Full attention Q/K/V derivatives and local fused weight gradient remain; only Q/K contribution to projection input gradient omitted. Pre-QKV normalization parameter gradients also change. Custom backward is not exact gradient globally. No calibration, no Noise transfer.")
-    (args.output/(stem+".json")).write_text(json.dumps(out,indent=2)+"\n")
-if __name__=="__main__":main()
