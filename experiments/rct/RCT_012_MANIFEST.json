@@ -1,0 +1,70 @@
+{
+  "experiment": "RCT-012",
+  "base": "a7b60dcfac43eee42a66eeb2ac3c567ac2e50567",
+  "files": [
+    {
+      "file": "evidence012/d6-seed0.json",
+      "sha256": "4ff1fe96a6d730db182662b52a19399c2563406423254a6842805de78fc5177f",
+      "capture_id": "cbcfaa3d74434d339e8db470f82875ea",
+      "receipt_sha256": "e257da9ebca29dc4cc95e03223ce29e0ca90adea6c1a61283dc07b5b4c168042",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 6,
+      "seed": 0
+    },
+    {
+      "file": "evidence012/d6-seed1.json",
+      "sha256": "44bcc14242f1e46d84225df3ecedd8ce12b5ca4a4297cf5b3e3e3ee44270fdb6",
+      "capture_id": "f5f2737c12504f188b6c063911a87b3d",
+      "receipt_sha256": "277d7e355c16296efff638d0c30886b8a656f97d14e5ae9c1e41dbefb3a2fd5c",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 6,
+      "seed": 1
+    },
+    {
+      "file": "evidence012/d6-seed2.json",
+      "sha256": "dd4e5a76b518f6279d18dfceae7597e4aa0362330241ea5ff5dedcde0a62d642",
+      "capture_id": "f5f2737c12504f188b6c063911a87b3d",
+      "receipt_sha256": "277d7e355c16296efff638d0c30886b8a656f97d14e5ae9c1e41dbefb3a2fd5c",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 6,
+      "seed": 2
+    },
+    {
+      "file": "evidence012/d12-seed0.json",
+      "sha256": "0fea7792b7d00ad465aa8b8ffc89e161b21e455ac1e8e04d12395b0f8b9ed881",
+      "capture_id": "cbcfaa3d74434d339e8db470f82875ea",
+      "receipt_sha256": "e257da9ebca29dc4cc95e03223ce29e0ca90adea6c1a61283dc07b5b4c168042",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 12,
+      "seed": 0
+    },
+    {
+      "file": "evidence012/d12-seed1.json",
+      "sha256": "207b5fd8c81bc21cdb374faea5aeffca72780682f3c60b5bbb61d355e66fdb22",
+      "capture_id": "f5f2737c12504f188b6c063911a87b3d",
+      "receipt_sha256": "277d7e355c16296efff638d0c30886b8a656f97d14e5ae9c1e41dbefb3a2fd5c",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 12,
+      "seed": 1
+    },
+    {
+      "file": "evidence012/d12-seed2.json",
+      "sha256": "9ddc66c4f7d3c3354589e4194ee5f0213d955245ef36c90c8b572c0923ea0d02",
+      "capture_id": "f5f2737c12504f188b6c063911a87b3d",
+      "receipt_sha256": "277d7e355c16296efff638d0c30886b8a656f97d14e5ae9c1e41dbefb3a2fd5c",
+      "executed_commit": "6eebbd773ecb07e9a7d80e5ad164fe02f5724af1",
+      "depth": 12,
+      "seed": 2
+    },
+    {
+      "file": "evidence012/selective-control.json",
+      "sha256": "668321dad5ee9530281920d1eba7b762f7cf81258e06195ad9eb5f639c6d9e9d",
+      "capture_id": "ff8f69d4e3094dc5a37e6a99dcb71908",
+      "receipt_sha256": "a8036cf439045c666c6f37059f214d786b2e6bccd174d70d6b38e79e910caf47",
+      "executed_commit": "57f9dc1a481062246e7cf55a5f59626500e9ce19"
+    }
+  ],
+  "discarded_duplicate_entrypoint_run": "ff3c8cc8d1cc42ffa9a20fec47a6a773",
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
