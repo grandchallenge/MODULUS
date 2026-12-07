@@ -19,7 +19,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "pytest==9.2.0",
-  "ruff==0.17.5",
+  "ruff==0.17.6",
 ]
 examples = [
   "flax==0.10.7",
@@ -33,7 +33,7 @@ data = [
 ]
 all = [
   "pytest==9.2.0",
-  "ruff==0.17.5",
+  "ruff==0.17.6",
   "flax==0.10.7",
   "matplotlib==3.10.9",
   "datasets>=2.20.0",
