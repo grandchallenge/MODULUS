@@ -1,0 +1,128 @@
+{
+  "experiment": "RCT-011",
+  "base": "2fbcf9f89f2db4e98da559e08acbcdfb46a0da01",
+  "files": [
+    {
+      "file": "evidence011/causal-d6-seed0.json",
+      "sha256": "dc2d57df5d0ef0dad85369f42199a58d5222b1039c63aba49c2730d3cb49db52",
+      "capture_id": "36c50dd0a4fc44198f8d821d51b564d5",
+      "receipt_sha256": "eeb96d0b1cf51b0c5551e88d0c66af91fcbe520b7d11b227a87921ca584fd577",
+      "depth": 6,
+      "seed": 0,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d6-seed0.json",
+      "sha256": "02901fcbc9c94d9d732fbf1d1bbf5e3e962385d15e0a4c9b518eac7e8ed028c4",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 6,
+      "seed": 0,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    },
+    {
+      "file": "evidence011/causal-d6-seed1.json",
+      "sha256": "fdcfc164c780eec472211262bdb4631fe40e19fc2c736825fae0186af25e9d9c",
+      "capture_id": "5b8e030c2a4c49ea950be29e44dff04e",
+      "receipt_sha256": "d0f0e328de215002070047d712995ff4c53cff264ed5476bdcfc314e5ba6aff9",
+      "depth": 6,
+      "seed": 1,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d6-seed1.json",
+      "sha256": "1493bcd60fe37a39feec9a08b39bc1329cd009fdc89217730354fc64767484a7",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 6,
+      "seed": 1,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    },
+    {
+      "file": "evidence011/causal-d6-seed2.json",
+      "sha256": "c38d3d11c98d0e79140afdb2bae6aa5bfae8e4d5b4f148a82858cc43e13baae8",
+      "capture_id": "9e81731af61b4286bb904338dd2e6f6b",
+      "receipt_sha256": "fed7dee8099937e7685ab0e91d90d7b8e5dcf382852ce227feec68b4d52e5264",
+      "depth": 6,
+      "seed": 2,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d6-seed2.json",
+      "sha256": "b0c7556a6d44f361e1e7ed470518e8b4a78edc23978af49d88a1c9580c6a190a",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 6,
+      "seed": 2,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    },
+    {
+      "file": "evidence011/causal-d12-seed0.json",
+      "sha256": "248393740dcb26ee752ec2741ac1d7857d4e1d7280fc8692d201680c1e4ecf97",
+      "capture_id": "bb9575785b614d24b614d764d40550bf",
+      "receipt_sha256": "1d474825cc5beaa7e24c5eb70a5d40c6074755b6caa2f0553067971b51f2d3a3e",
+      "depth": 12,
+      "seed": 0,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d12-seed0.json",
+      "sha256": "7dc640ec10bd62a9cd05cc36ebc8faa4421d021839f4a73e61e9bd2e230e65c5",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 12,
+      "seed": 0,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    },
+    {
+      "file": "evidence011/causal-d12-seed1.json",
+      "sha256": "efa77c6e7f17bd1e5680b968bf9d2b2733a6ab7771dae5a7af80467c5bab6d45",
+      "capture_id": "5b8e030c2a4c49ea950be29e44dff04e",
+      "receipt_sha256": "d0f0e328de215002070047d712995ff4c53cff264ed5476bdcfc314e5ba6aff9",
+      "depth": 12,
+      "seed": 1,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d12-seed1.json",
+      "sha256": "7bf165b0447369972ee6c80147d679df9537f2f8c109767936e3538797d30077",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 12,
+      "seed": 1,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    },
+    {
+      "file": "evidence011/causal-d12-seed2.json",
+      "sha256": "e4497cc4878531a5bbf25a45215c16a0a3f587a901013b30002b6bea57a0d2ea",
+      "capture_id": "9e81731af61b4286bb904338dd2e6f6b",
+      "receipt_sha256": "fed7dee8099937e7685ab0e91d90d7b8e5dcf382852ce227feec68b4d52e5264",
+      "depth": 12,
+      "seed": 2,
+      "kind": "causal",
+      "executed_commit": "93fba3f8664b106f2aa07bca0b7c96518fc186cc"
+    },
+    {
+      "file": "evidence011/causal-paths-d12-seed2.json",
+      "sha256": "45eb3485b50006bb2bf835099d205f469b9265a991c58fc4f6024b2b3dd4f39d",
+      "capture_id": "8dfd759db90746e1a16adfbe2d0d7b55",
+      "receipt_sha256": "f8ea0581999d8a7cce544ff5b51ebd6799855583514ec02182696fe99acf3125",
+      "depth": 12,
+      "seed": 2,
+      "kind": "causal-paths",
+      "executed_commit": "4038b7397e7d2b4ebe5471e7dabb3eae117272da"
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
