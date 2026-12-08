@@ -1,0 +1,71 @@
+{
+  "experiment": "RCT-015-pilot",
+  "seed": 0,
+  "script_sha256": "1a838d62eb6d4660b64a7fff9c48899abaa30a419ad2c7fc4f468d814ae8b6c1",
+  "anchor": "b050aa70dc2b4a80f07e2506de54fb6405bd89d0291bb8efb3d9a22d6c6c7a62",
+  "baseline": 5.822051405906677,
+  "width": 768,
+  "depth": 4,
+  "parameters": 28930560,
+  "train_sha256": "b2feed439eeefbf5a748162ba32d847f66a54337a327b1c2ac185daf7026fc8d",
+  "validation_sha256": "8be0649cc51b9a147e869d5573211ed07d06b108cec03f051e99e4798aa5b83a",
+  "data": {
+    "train": {
+      "eligible_rows": 15013,
+      "row_ids_sha256": "044464c9337b70c754f68a519fe2bb2c19adc0ca25f71331a7729f40cbe2b4be",
+      "row_text_sha256_digest": "eab97df4a4c55a5051a5d6905f58f28ba6ae33a2adaa7de69c1aa2245d96686e"
+    },
+    "validation": {
+      "eligible_rows": 1602,
+      "row_ids_sha256": "6306da215f5d933faa8671767924539c492b15a3bfa5f66979756e068af329a7",
+      "row_text_sha256_digest": "4d5dd0c220879b0a3e28d0dbc662361d6d9275a221d10c0123dbe51fb8dbf5a5"
+    },
+    "test": {
+      "eligible_rows": 1809,
+      "row_ids_sha256": "3661af2fd9a5512e93498c1f2ca70140c178a7a83b2d3ea4d1203c343c08319f",
+      "row_text_sha256_digest": "816e0d512ce3cd8a1ec40fddba7e1c8895926c2c2ee4165e48a8f9075074a175"
+    }
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "precision": "FP16 autocast, FP32 parameters, dynamic loss scaling",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.11.0+cu130",
+  "batch": 4,
+  "context": 256,
+  "steps": 128,
+  "peak_bytes": 748307456,
+  "method": "ordinary",
+  "seconds": 1.8680135020113084,
+  "windows": [
+    {
+      "step": 32,
+      "seconds": 0.48491150100016966,
+      "validation": 3.1049100756645203,
+      "scale": 1024.0
+    },
+    {
+      "step": 64,
+      "seconds": 0.9298387010057922,
+      "validation": 2.7665586918592453,
+      "scale": 1024.0
+    },
+    {
+      "step": 96,
+      "seconds": 1.420056202012347,
+      "validation": 2.652716636657715,
+      "scale": 1024.0
+    },
+    {
+      "step": 128,
+      "seconds": 1.8680135020113084,
+      "validation": 2.598727211356163,
+      "scale": 1024.0
+    }
+  ],
+  "state_sha256": "5927de782bb14aeae92ba3c68ee43b00495943c74caa407efcabdf3ab1aebbb4"
+}
