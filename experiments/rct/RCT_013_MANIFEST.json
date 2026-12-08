@@ -1,0 +1,129 @@
+{
+  "experiment": "RCT-013",
+  "base": "e609361886e8904e921bc30122fb0366f113067b",
+  "files": [
+    {
+      "file": "evidence013/relationships-seed0.json",
+      "sha256": "8f6435a16617760f82aebc815d0f3459cffa3af8650b687af90e8077787f4a45",
+      "capture_id": "cff233b115844c779d848d530d7b2cb7",
+      "receipt_sha256": "1a52ea47eea05708dfc596864c6cf3782aadf404e51442e58a261a611ddd8ecc",
+      "executed_commit": "1452b42e13095a33e5905c75f09a72d28a0f8d73",
+      "kind": "relationships",
+      "stem": "seed0"
+    },
+    {
+      "file": "evidence013/relationships-seed1.json",
+      "sha256": "d0375ca57ccd05f0d99ef57e0de11b0eef0b258fdc06ead95e7955aeaf4adaa6",
+      "capture_id": "4d6531f2148e4f60a22480eabc5bfc95",
+      "receipt_sha256": "f109bbfaa5d80fcd4b3d0de4dd16678f729ea36b9ecfc735265049176eac42cb",
+      "executed_commit": "1452b42e13095a33e5905c75f09a72d28a0f8d73",
+      "kind": "relationships",
+      "stem": "seed1"
+    },
+    {
+      "file": "evidence013/relationships-seed2.json",
+      "sha256": "12bb024ea8351502a604b1d4d044e500e03154c161bbb00552369764d615f088",
+      "capture_id": "4d6531f2148e4f60a22480eabc5bfc95",
+      "receipt_sha256": "f109bbfaa5d80fcd4b3d0de4dd16678f729ea36b9ecfc735265049176eac42cb",
+      "executed_commit": "1452b42e13095a33e5905c75f09a72d28a0f8d73",
+      "kind": "relationships",
+      "stem": "seed2"
+    },
+    {
+      "file": "evidence013/relationship-retrieval-t128-seed0.json",
+      "sha256": "ad0e78c9207ff8ee93315c08149be99d06221308423974bdb108b37f3473ae19",
+      "capture_id": "1d0ec719f71f40e2be558d40e01d54f3",
+      "receipt_sha256": "d91f2d40e5c358477fc989b3d5b8bbf8eff4c904e244d4c9d06f16ff3d55b753",
+      "executed_commit": "c10d9e246d292e88e39c1a7e62f12a15c6d75685",
+      "kind": "relationship-retrieval",
+      "stem": "t128-seed0"
+    },
+    {
+      "file": "evidence013/relationship-retrieval-t512-seed0.json",
+      "sha256": "aebe1e08b48817aabf1bfed3408914c8ba45fe04177e8bda16abb4f6e8f48dbc",
+      "capture_id": "1d0ec719f71f40e2be558d40e01d54f3",
+      "receipt_sha256": "d91f2d40e5c358477fc989b3d5b8bbf8eff4c904e244d4c9d06f16ff3d55b753",
+      "executed_commit": "c10d9e246d292e88e39c1a7e62f12a15c6d75685",
+      "kind": "relationship-retrieval",
+      "stem": "t512-seed0"
+    },
+    {
+      "file": "evidence013/relationship-rotation-t128-seed10.json",
+      "sha256": "0f335c53f81167182db306595317da7c1b61e72c18e702d3cf018365c4c4cb43",
+      "capture_id": "51349f5b46eb401292778abe3719f06c",
+      "receipt_sha256": "3125b8b7419ea18b145feae501bc452e70e1870ecff6c4ecb9b772e34b1adf61",
+      "executed_commit": "b668aeeb88ccb6799bc9455022a5b3fc0f61a2e5",
+      "kind": "relationship-rotation",
+      "stem": "t128-seed10"
+    },
+    {
+      "file": "evidence013/relationship-rotation-t512-seed10.json",
+      "sha256": "009ed9037557f36a015c5feae2c4b8dd7857e830303be1347454f7c932c18285",
+      "capture_id": "51349f5b46eb401292778abe3719f06c",
+      "receipt_sha256": "3125b8b7419ea18b145feae501bc452e70e1870ecff6c4ecb9b772e34b1adf61",
+      "executed_commit": "b668aeeb88ccb6799bc9455022a5b3fc0f61a2e5",
+      "kind": "relationship-rotation",
+      "stem": "t512-seed10"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t128-seed100.json",
+      "sha256": "01d55b8262240c5cd0077810a40f8137cc6ff277ec13834a2b3abcb9d69122a1",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t128-seed100"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t512-seed100.json",
+      "sha256": "b544f433f21dd65078506ebcca86707b3af39abc26f7d0957a50b76723328945",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t512-seed100"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t128-seed101.json",
+      "sha256": "450d3b7dc467d83b3f7d5343b1d86baf6cc08ccf80e5505545e4ef7d6a9d724a",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t128-seed101"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t512-seed101.json",
+      "sha256": "ddb6fb056596c9b7569eae84cf75b57abfe530a7ad1f9f9f20dbbec3ae2b2533",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t512-seed101"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t128-seed102.json",
+      "sha256": "bdd22605cb07cb57062d05793622a4ba9bf68a694ad1eaae5519e1e681137341",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t128-seed102"
+    },
+    {
+      "file": "evidence013/relationship-rotation-final-t512-seed102.json",
+      "sha256": "fd462c219b0c5178488644553a9fedc132691274e094542f867bbe0a1cd24ac5",
+      "capture_id": "ff47309327bd4afeabaec1d867f2fd2c",
+      "receipt_sha256": "137e0c0f5441f2c2a6169ec21a72c29498178882fa1d720a990e840ca0188e62",
+      "executed_commit": "c290d146409f87a5e62d4cdda105d655805be4e7",
+      "kind": "relationship-rotation-final",
+      "stem": "t512-seed102"
+    }
+  ],
+  "timed_out_corpus_scan": "34422587378c4edc92cfca291e0cd55b",
+  "recovered_scan": "2377044d32fd4c85aed288b1110431f6",
+  "validation_diagnostic": "79157170f1fd4124891b1beedc0797bf",
+  "validation_recovery": "0fd59c4e0578420d86fc4a3684b6c468",
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}

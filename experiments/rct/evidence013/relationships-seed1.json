@@ -1,0 +1,2065 @@
+{
+  "experiment": "RCT-013A",
+  "seed": 1,
+  "base": "e609361886e8904e921bc30122fb0366f113067b",
+  "script_sha256": "8f80e4e0655aab41fc0ad31fe679f31da1a976c288de4329e46e1862edfe767d",
+  "dependencies": {
+    "atlas.py": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+    "effective.py": "c54a69c972bfc9b1e9c68d89095531093b50ce1d11e7453cd3e652c6f15848bd",
+    "geometric.py": "53fc178d7299288819670bb29c27f6ea3dd1781d3488b4416cfca7e2fa57a290",
+    "hybrid.py": "da826b85846fc323c81f1383c08487ef60235f7f6d9b9bb046f38eb43ac06d11",
+    "necessary.py": "194ce59d92e83888d83b0a53987479e7e48071bb177fcb9b31b857dd88681266"
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "data": {
+    "train": {
+      "eligible_rows": 15013,
+      "row_ids_sha256": "044464c9337b70c754f68a519fe2bb2c19adc0ca25f71331a7729f40cbe2b4be",
+      "row_text_sha256_digest": "eab97df4a4c55a5051a5d6905f58f28ba6ae33a2adaa7de69c1aa2245d96686e"
+    },
+    "validation": {
+      "eligible_rows": 1602,
+      "row_ids_sha256": "6306da215f5d933faa8671767924539c492b15a3bfa5f66979756e068af329a7",
+      "row_text_sha256_digest": "4d5dd0c220879b0a3e28d0dbc662361d6d9275a221d10c0123dbe51fb8dbf5a5"
+    },
+    "test": {
+      "eligible_rows": 1809,
+      "row_ids_sha256": "3661af2fd9a5512e93498c1f2ca70140c178a7a83b2d3ea4d1203c343c08319f",
+      "row_text_sha256_digest": "816e0d512ce3cd8a1ec40fddba7e1c8895926c2c2ee4165e48a8f9075074a175"
+    }
+  },
+  "ids": {
+    "train": [
+      5823,
+      9373,
+      12854,
+      12329,
+      5746,
+      13899,
+      2951,
+      9965,
+      8573,
+      12115,
+      9224,
+      2142,
+      10120,
+      7777,
+      6910,
+      2678,
+      1260,
+      9244,
+      960,
+      7883,
+      2982,
+      12777,
+      6916,
+      2147,
+      4148,
+      5559,
+      3159,
+      12290,
+      14619,
+      11583,
+      14530,
+      12138,
+      7415,
+      10328,
+      2616,
+      5141,
+      8904,
+      1968,
+      3611,
+      1577,
+      8419,
+      2184,
+      3580,
+      6,
+      371,
+      14409,
+      7240,
+      982,
+      9062,
+      5420,
+      10797,
+      5077,
+      1784,
+      7880,
+      13198,
+      4262,
+      3316,
+      639,
+      11499,
+      13487,
+      3013,
+      12510,
+      95,
+      6093
+    ],
+    "test": [
+      336,
+      1779,
+      1463,
+      176,
+      662,
+      1796,
+      110,
+      1589,
+      22,
+      902,
+      657,
+      143,
+      912,
+      1303,
+      1019,
+      1795,
+      510,
+      771,
+      709,
+      349,
+      948,
+      1124,
+      363,
+      45,
+      233,
+      1566,
+      15,
+      181,
+      918,
+      1643,
+      1069,
+      155
+    ]
+  },
+  "tensors": {
+    "train": "48f37c5c86e51a3a09a7a1ea6ae589037ac45de31af811dc886b1ea7b4c396f2",
+    "test": "c9d85ef33140a2f2019f19a9ca1bd119c02f9a990c421ff309bee16e6f1877a1"
+  },
+  "prior_anchor": "78362acc23dd5b0779a454eb360fd4ae40ffb15e40f1e8fa87ccc1cc1c7ea680",
+  "extended_anchor": "fbba4b11c638d9ab8f462363cae7591ed099390d4324e6e9d9b3a45ecc848e41",
+  "baseline": 2.609000265598297,
+  "threshold": 0.25,
+  "context": 512,
+  "batch": 2,
+  "steps": 32,
+  "arms": [
+    {
+      "method": "periodic",
+      "loss": 2.5838777124881744,
+      "seconds": 0.8623708120139781,
+      "records": [
+        {
+          "loss": 2.533278703689575,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5141353607177734,
+          "update_norm": 0.05000000447034836,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5455479621887207,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.462340831756592,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5384445190429688,
+          "update_norm": 0.05000000447034836,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.729048013687134,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.580439805984497,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4682235717773438,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.505446434020996,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5450243949890137,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6358468532562256,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5459699630737305,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5200655460357666,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.518369674682617,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5301411151885986,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5570428371429443,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.503269672393799,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5239620208740234,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.546558380126953,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6562445163726807,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4678637981414795,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5755615234375,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5838751792907715,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.7159080505371094,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.580404281616211,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.548844814300537,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6668176651000977,
+          "update_norm": 0.05000000447034836,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5174906253814697,
+          "update_norm": 0.05000000447034836,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5916309356689453,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6825690269470215,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.50921893119812,
+          "update_norm": 0.04999999329447746,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5643482208251953,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "full_count": 48,
+      "state_sha256": "22c4388a84b7c7a156bf8fb433a29265ff1fd3f14ae2221e6b5665b557fd9f1a",
+      "changed_tensors": 65
+    },
+    {
+      "method": "full",
+      "loss": 2.583882823586464,
+      "seconds": 0.9581769130018074,
+      "records": [
+        {
+          "loss": 2.533278703689575,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5141353607177734,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5455451011657715,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4623024463653564,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.538440227508545,
+          "update_norm": 0.05000000447034836,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.7290074825286865,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.580475330352783,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4682400226593018,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5054173469543457,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5449962615966797,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6358203887939453,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5459139347076416,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.520172119140625,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5183982849121094,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.530097246170044,
+          "update_norm": 0.05000000447034836,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5569963455200195,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.503284215927124,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5239458084106445,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.54649019241333,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.656196117401123,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4678845405578613,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.575547695159912,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.583850622177124,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.715839147567749,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.580361843109131,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.548784017562866,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6667230129241943,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5174689292907715,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.591669797897339,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.682509422302246,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5091238021850586,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5641989707946777,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "full_count": 192,
+      "state_sha256": "1ab8ed22870b10a59531746bc3ecc5e6f0766f081e9541995584f36ca6fa658b",
+      "changed_tensors": 65
+    },
+    {
+      "method": "value",
+      "loss": 2.583875894546509,
+      "seconds": 0.8935620120028034,
+      "records": [
+        {
+          "loss": 2.533278703689575,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5141360759735107,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5455093383789062,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4623196125030518,
+          "update_norm": 0.05000000447034836,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.538444995880127,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.7290728092193604,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5804226398468018,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.4682345390319824,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.505466938018799,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5449955463409424,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6358938217163086,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5459423065185547,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.52005672454834,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5184273719787598,
+          "update_norm": 0.04999999329447746,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5301458835601807,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5570526123046875,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5032591819763184,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.523986339569092,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.54656720161438,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6562514305114746,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.467888116836548,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.575577735900879,
+          "update_norm": 0.04999999329447746,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5838515758514404,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.7159366607666016,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5804176330566406,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.548819065093994,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6667966842651367,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5175013542175293,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5916213989257812,
+          "update_norm": 0.05000000447034836,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.6826162338256836,
+          "update_norm": 0.05000000074505806,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5091958045959473,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "loss": 2.5643186569213867,
+          "update_norm": 0.04999999701976776,
+          "full_count": 0,
+          "ratios": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "full_count": 0,
+      "state_sha256": "44d1a2a72b3fc91faf854c9d61f764a552164752ea08843287e941d3ae076dd6",
+      "changed_tensors": 65
+    },
+    {
+      "method": "gate",
+      "loss": 2.5838814973831177,
+      "seconds": 0.8827473120181821,
+      "records": [
+        {
+          "loss": 2.533278703689575,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.45822572708129883,
+            0.5224338173866272,
+            0.2992352247238159,
+            0.2104974091053009,
+            0.46732935309410095,
+            0.3182482123374939
+          ]
+        },
+        {
+          "loss": 2.5141358375549316,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.41559040546417236,
+            0.5241090059280396,
+            0.27687758207321167,
+            0.2035411298274994,
+            0.5140494704246521,
+            0.29738911986351013
+          ]
+        },
+        {
+          "loss": 2.5455446243286133,
+          "update_norm": 0.05000000447034836,
+          "full_count": 5,
+          "ratios": [
+            0.5506905317306519,
+            0.6824444532394409,
+            0.3709394037723541,
+            0.22894130647182465,
+            0.4753686785697937,
+            0.3099842965602875
+          ]
+        },
+        {
+          "loss": 2.4623031616210938,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.6374708414077759,
+            0.6650534272193909,
+            0.39851564168930054,
+            0.2202645242214203,
+            0.4949303865432739,
+            0.3003314137458801
+          ]
+        },
+        {
+          "loss": 2.5384416580200195,
+          "update_norm": 0.05000000447034836,
+          "full_count": 5,
+          "ratios": [
+            0.6072351932525635,
+            0.6761007308959961,
+            0.3891477882862091,
+            0.23953741788864136,
+            0.566564679145813,
+            0.3642297089099884
+          ]
+        },
+        {
+          "loss": 2.72900652885437,
+          "update_norm": 0.05000000447034836,
+          "full_count": 2,
+          "ratios": [
+            0.37795883417129517,
+            0.3408501148223877,
+            0.23207296431064606,
+            0.12681646645069122,
+            0.19260551035404205,
+            0.15119221806526184
+          ]
+        },
+        {
+          "loss": 2.580476760864258,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.4208446741104126,
+            0.4515472650527954,
+            0.2914731800556183,
+            0.18524764478206635,
+            0.41967982053756714,
+            0.29958590865135193
+          ]
+        },
+        {
+          "loss": 2.468240737915039,
+          "update_norm": 0.04999999701976776,
+          "full_count": 5,
+          "ratios": [
+            0.4750581681728363,
+            0.5075926184654236,
+            0.3005402684211731,
+            0.15291018784046173,
+            0.36291196942329407,
+            0.25646743178367615
+          ]
+        },
+        {
+          "loss": 2.5054097175598145,
+          "update_norm": 0.05000000447034836,
+          "full_count": 5,
+          "ratios": [
+            0.793714702129364,
+            0.8648229241371155,
+            0.4836871325969696,
+            0.24089279770851135,
+            0.505494236946106,
+            0.2867809534072876
+          ]
+        },
+        {
+          "loss": 2.5449869632720947,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.6848710775375366,
+            0.7551308870315552,
+            0.43081218004226685,
+            0.2443065196275711,
+            0.4981133043766022,
+            0.36454421281814575
+          ]
+        },
+        {
+          "loss": 2.6358165740966797,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.9142460823059082,
+            0.9419993758201599,
+            0.5618316531181335,
+            0.278070330619812,
+            0.5759487748146057,
+            0.3021562099456787
+          ]
+        },
+        {
+          "loss": 2.545926332473755,
+          "update_norm": 0.05000000447034836,
+          "full_count": 5,
+          "ratios": [
+            0.48514461517333984,
+            0.5357449650764465,
+            0.3172086775302887,
+            0.18324658274650574,
+            0.4507942199707031,
+            0.28954681754112244
+          ]
+        },
+        {
+          "loss": 2.5201597213745117,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.4297466278076172,
+            0.4761742055416107,
+            0.28841686248779297,
+            0.17861376702785492,
+            0.49979183077812195,
+            0.34523600339889526
+          ]
+        },
+        {
+          "loss": 2.5183887481689453,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.6790445446968079,
+            0.760833740234375,
+            0.45607730746269226,
+            0.253339022397995,
+            0.5680485367774963,
+            0.3033744692802429
+          ]
+        },
+        {
+          "loss": 2.530104160308838,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.5233522653579712,
+            0.6199353933334351,
+            0.3542327582836151,
+            0.22254493832588196,
+            0.5724143981933594,
+            0.3815225660800934
+          ]
+        },
+        {
+          "loss": 2.5569918155670166,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.6408541798591614,
+            0.6611098647117615,
+            0.39378827810287476,
+            0.22082974016666412,
+            0.4655468165874481,
+            0.26309263706207275
+          ]
+        },
+        {
+          "loss": 2.5032858848571777,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.8665135502815247,
+            0.945719301700592,
+            0.5558849573135376,
+            0.3033424913883209,
+            0.6676845550537109,
+            0.3710814118385315
+          ]
+        },
+        {
+          "loss": 2.52394437789917,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.8276857733726501,
+            0.8129426836967468,
+            0.5007315874099731,
+            0.26332032680511475,
+            0.6324061751365662,
+            0.3553062677383423
+          ]
+        },
+        {
+          "loss": 2.5464935302734375,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.4087056815624237,
+            0.4995039403438568,
+            0.25778698921203613,
+            0.18165525794029236,
+            0.3875724971294403,
+            0.26012492179870605
+          ]
+        },
+        {
+          "loss": 2.656193256378174,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.5940544009208679,
+            0.6815236210823059,
+            0.38833728432655334,
+            0.24264301359653473,
+            0.5580411553382874,
+            0.34228038787841797
+          ]
+        },
+        {
+          "loss": 2.467890501022339,
+          "update_norm": 0.04999999701976776,
+          "full_count": 5,
+          "ratios": [
+            0.6459319591522217,
+            0.71885746717453,
+            0.3952793776988983,
+            0.2275884598493576,
+            0.4867686927318573,
+            0.2943778932094574
+          ]
+        },
+        {
+          "loss": 2.5755467414855957,
+          "update_norm": 0.05000000074505806,
+          "full_count": 5,
+          "ratios": [
+            0.6091157793998718,
+            0.6933014988899231,
+            0.38514846563339233,
+            0.21606464684009552,
+            0.5148001313209534,
+            0.3742055892944336
+          ]
+        },
+        {
+          "loss": 2.5838394165039062,
+          "update_norm": 0.05000000074505806,
+          "full_count": 2,
+          "ratios": [
+            0.3314594626426697,
+            0.3091599643230438,
+            0.18869635462760925,
+            0.12227925658226013,
+            0.16620847582817078,
+            0.13551051914691925
+          ]
+        },
+        {
+          "loss": 2.715830087661743,
+          "update_norm": 0.05000000074505806,
+          "full_count": 4,
+          "ratios": [
+            0.3483598232269287,
+            0.36137130856513977,
+            0.22141312062740326,
+            0.14409711956977844,
+            0.3844926953315735,
+            0.27925753593444824
+          ]
+        },
+        {
+          "loss": 2.580366849899292,
+          "update_norm": 0.05000000447034836,
+          "full_count": 5,
+          "ratios": [
+            0.41780802607536316,
+            0.458633154630661,
+            0.2774101197719574,
+            0.1831650733947754,
+            0.3647901713848114,
+            0.2771463394165039
+          ]
+        },
+        {
+          "loss": 2.548780918121338,
+          "update_norm": 0.05000000074505806,
+          "full_count": 3,
+          "ratios": [
+            0.40556490421295166,
+            0.35205838084220886,
+            0.22040316462516785,
+            0.10893949866294861,
+            0.2821218967437744,
+            0.2199145406484604
+          ]
+        },
+        {
+          "loss": 2.6667282581329346,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.8744161128997803,
+            0.8225077390670776,
+            0.5185452103614807,
+            0.2509816586971283,
+            0.5155318379402161,
+            0.30824005603790283
+          ]
+        },
+        {
+          "loss": 2.517469882965088,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.8852390646934509,
+            0.8978798389434814,
+            0.5962146520614624,
+            0.2795296907424927,
+            0.5438740849494934,
+            0.3123888075351715
+          ]
+        },
+        {
+          "loss": 2.591665267944336,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.6322765946388245,
+            0.7264369130134583,
+            0.44278526306152344,
+            0.2788289189338684,
+            0.5730214715003967,
+            0.36573314666748047
+          ]
+        },
+        {
+          "loss": 2.6825032234191895,
+          "update_norm": 0.05000000074505806,
+          "full_count": 4,
+          "ratios": [
+            0.5065255761146545,
+            0.49134522676467896,
+            0.3101314306259155,
+            0.19584587216377258,
+            0.4038987457752228,
+            0.23978589475154877
+          ]
+        },
+        {
+          "loss": 2.5091161727905273,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": [
+            0.6464448571205139,
+            0.7060757279396057,
+            0.44178855419158936,
+            0.2507862150669098,
+            0.5231748819351196,
+            0.35577911138534546
+          ]
+        },
+        {
+          "loss": 2.5642127990722656,
+          "update_norm": 0.05000000074505806,
+          "full_count": 4,
+          "ratios": [
+            0.5597078800201416,
+            0.5729087591171265,
+            0.32661059498786926,
+            0.17612911760807037,
+            0.4080350697040558,
+            0.24169687926769257
+          ]
+        }
+      ],
+      "full_count": 157,
+      "state_sha256": "d2443d73a50fbea074b00d9c8d3a0d17c136ee809c5047a572311081c86bebaa",
+      "changed_tensors": 65
+    },
+    {
+      "method": "ordinary",
+      "loss": 2.583882823586464,
+      "seconds": 0.8594463109911885,
+      "records": [
+        {
+          "loss": 2.533278703689575,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5141353607177734,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5455451011657715,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.4623024463653564,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.538440227508545,
+          "update_norm": 0.05000000447034836,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.7290074825286865,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.580475330352783,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.4682400226593018,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5054173469543457,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5449962615966797,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.6358203887939453,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5459139347076416,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.520172119140625,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5183982849121094,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.530097246170044,
+          "update_norm": 0.05000000447034836,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5569963455200195,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.503284215927124,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5239458084106445,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.54649019241333,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.656196117401123,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.4678845405578613,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.575547695159912,
+          "update_norm": 0.04999999701976776,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.583850622177124,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.715839147567749,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.580361843109131,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.548784017562866,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.6667230129241943,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5174689292907715,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.591669797897339,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.682509422302246,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5091238021850586,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        },
+        {
+          "loss": 2.5641989707946777,
+          "update_norm": 0.05000000074505806,
+          "full_count": 6,
+          "ratios": []
+        }
+      ],
+      "full_count": 192,
+      "state_sha256": "1ab8ed22870b10a59531746bc3ecc5e6f0766f081e9541995584f36ca6fa658b",
+      "changed_tensors": 65
+    }
+  ],
+  "order": [
+    "periodic",
+    "full",
+    "value",
+    "gate",
+    "ordinary"
+  ],
+  "boundary": "Repeat learned position table to extend 256->512; not a native long-context pretrained model. Cotangent energy proxy requires full attention backward and scalar synchronization. Same global update norm, no calibration, no Noise transfer."
+}

@@ -1,0 +1,6866 @@
+{
+  "experiment": "RCT-013B",
+  "seed": 0,
+  "context": 512,
+  "steps": 192,
+  "switch": 64,
+  "threshold": 0.25,
+  "script_sha256": "3816752e7e29a068a0218a16a6f5893f9cdaa0ac28124c062470391144358339",
+  "relationships_sha256": "8f80e4e0655aab41fc0ad31fe679f31da1a976c288de4329e46e1862edfe767d",
+  "shift_sha256": "7ce67ded202703ebfb404a672154ac0694bd0a312540943462ea80bdca83f740",
+  "order": [
+    "value",
+    "full",
+    "periodic",
+    "gate",
+    "ordinary"
+  ],
+  "arms": [
+    {
+      "method": "value",
+      "seconds": 0.9855464959982783,
+      "start": {
+        "loss": 1.7878902909274075e-06,
+        "bit_accuracy": 1.0
+      },
+      "untrained_shift": {
+        "loss": 1.1272592693567276,
+        "bit_accuracy": 0.5224609375
+      },
+      "final": {
+        "loss": 1.011133648455143,
+        "bit_accuracy": 0.4814453125
+      },
+      "original_regime_final": {
+        "loss": 1.051528885960579,
+        "bit_accuracy": 0.5087890625
+      },
+      "records": [
+        {
+          "step": 0,
+          "loss": 1.3261270623843302e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 1,
+          "loss": 0.002541971392929554,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 2,
+          "loss": 0.0001516041811555624,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 3,
+          "loss": 0.0002351050789002329,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 4,
+          "loss": 0.0009513165568932891,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 5,
+          "loss": 0.00045529374619945884,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 6,
+          "loss": 0.0017357340548187494,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 7,
+          "loss": 0.0008921262342482805,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 8,
+          "loss": 0.0005541379796341062,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 9,
+          "loss": 0.00026514416094869375,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 10,
+          "loss": 0.00020384538220241666,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 11,
+          "loss": 0.0003824674931820482,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 12,
+          "loss": 0.0004362194740679115,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 13,
+          "loss": 0.0004795544082298875,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 14,
+          "loss": 0.00044263002928346395,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 15,
+          "loss": 0.00029512617038562894,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 16,
+          "loss": 0.00018439843552187085,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 17,
+          "loss": 0.0002692001289688051,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 18,
+          "loss": 0.00015352043556049466,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 19,
+          "loss": 0.00015969225205481052,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 20,
+          "loss": 0.000270802469458431,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 21,
+          "loss": 0.00020948177552782,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 22,
+          "loss": 0.00020075918291695416,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 23,
+          "loss": 0.0002193209802499041,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 24,
+          "loss": 0.00017792332801036537,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 25,
+          "loss": 0.00012604381481651217,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 26,
+          "loss": 0.00012885862088296562,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 27,
+          "loss": 0.00011447985889390111,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 28,
+          "loss": 8.46702023409307e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 29,
+          "loss": 7.225654553622007e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 30,
+          "loss": 6.982858758419752e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 31,
+          "loss": 7.359191658906639e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 32,
+          "loss": 6.726040737703443e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 33,
+          "loss": 6.333165219984949e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 34,
+          "loss": 6.568989192601293e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 35,
+          "loss": 5.135675746714696e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 36,
+          "loss": 3.79533194063697e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 37,
+          "loss": 3.84257837140467e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 38,
+          "loss": 3.3702177461236715e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 39,
+          "loss": 6.557739834534004e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 40,
+          "loss": 4.46426602138672e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 41,
+          "loss": 3.567315434338525e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 42,
+          "loss": 3.8881946238689125e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 43,
+          "loss": 4.0721773984842e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 44,
+          "loss": 2.3262713511940092e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 45,
+          "loss": 1.539378718007356e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 46,
+          "loss": 2.6867033739108592e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 47,
+          "loss": 2.8342441510176286e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 48,
+          "loss": 2.8616581403184682e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 49,
+          "loss": 2.2810083464719355e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 50,
+          "loss": 1.2495071132434532e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 51,
+          "loss": 1.7285870853811502e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 52,
+          "loss": 1.6300491552101448e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 53,
+          "loss": 1.213518225995358e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 54,
+          "loss": 1.7402991943527013e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 55,
+          "loss": 1.019891078613e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 56,
+          "loss": 1.149649870058056e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 57,
+          "loss": 1.4597133485949598e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 58,
+          "loss": 1.2677261111093685e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 59,
+          "loss": 1.9439659808995202e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 60,
+          "loss": 7.702796210651286e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 61,
+          "loss": 1.0262918294756673e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 62,
+          "loss": 9.075796697288752e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 63,
+          "loss": 1.3416507499641739e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 64,
+          "loss": 1.1313114166259766,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 65,
+          "loss": 1.0309361219406128,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 66,
+          "loss": 1.1142821311950684,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 67,
+          "loss": 1.2050056457519531,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 68,
+          "loss": 1.2249200344085693,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 69,
+          "loss": 1.1256535053253174,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 70,
+          "loss": 1.1063332557678223,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 71,
+          "loss": 1.156369924545288,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 72,
+          "loss": 1.0781850814819336,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 73,
+          "loss": 1.0251471996307373,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 74,
+          "loss": 1.1790993213653564,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 75,
+          "loss": 1.1345813274383545,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 76,
+          "loss": 1.1278533935546875,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 77,
+          "loss": 1.1275076866149902,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 78,
+          "loss": 1.0736165046691895,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 79,
+          "loss": 1.0225276947021484,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 80,
+          "loss": 1.0702300071716309,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 81,
+          "loss": 0.9656499028205872,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 82,
+          "loss": 1.0334491729736328,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 83,
+          "loss": 1.0513725280761719,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 84,
+          "loss": 1.0833563804626465,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 85,
+          "loss": 0.9896470308303833,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 86,
+          "loss": 1.038993239402771,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 87,
+          "loss": 1.0798617601394653,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 88,
+          "loss": 1.059315800666809,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 89,
+          "loss": 1.0612754821777344,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 90,
+          "loss": 1.0206466913223267,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 91,
+          "loss": 1.023527979850769,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 92,
+          "loss": 1.0072383880615234,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 93,
+          "loss": 0.9941933751106262,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 94,
+          "loss": 1.0006709098815918,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 95,
+          "loss": 1.0957703590393066,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 96,
+          "loss": 1.0926874876022339,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 97,
+          "loss": 1.0431833267211914,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 98,
+          "loss": 0.9981484413146973,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 99,
+          "loss": 1.0019237995147705,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 100,
+          "loss": 0.9985719919204712,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 101,
+          "loss": 1.0572925806045532,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 102,
+          "loss": 1.076706886291504,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 103,
+          "loss": 1.075270652770996,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 104,
+          "loss": 0.9772054553031921,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 105,
+          "loss": 0.9731218814849854,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 106,
+          "loss": 1.0012316703796387,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 107,
+          "loss": 1.0810966491699219,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 108,
+          "loss": 1.022839069366455,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 109,
+          "loss": 0.9774157404899597,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 110,
+          "loss": 1.0667600631713867,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 111,
+          "loss": 1.0281486511230469,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 112,
+          "loss": 1.0365278720855713,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 113,
+          "loss": 1.0034456253051758,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 114,
+          "loss": 1.0126549005508423,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 115,
+          "loss": 1.042825698852539,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 116,
+          "loss": 1.0197850465774536,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 117,
+          "loss": 0.9628696441650391,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 118,
+          "loss": 1.0306967496871948,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 119,
+          "loss": 1.0360946655273438,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 120,
+          "loss": 0.9939180612564087,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 121,
+          "loss": 1.041396141052246,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 122,
+          "loss": 1.0041518211364746,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 123,
+          "loss": 1.016808032989502,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 124,
+          "loss": 0.9747000932693481,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 125,
+          "loss": 1.012359619140625,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 126,
+          "loss": 1.0144617557525635,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 127,
+          "loss": 1.020674467086792,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 128,
+          "loss": 1.0345332622528076,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 129,
+          "loss": 0.9926525354385376,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 130,
+          "loss": 1.0039358139038086,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 131,
+          "loss": 1.0207228660583496,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 132,
+          "loss": 1.0135493278503418,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 133,
+          "loss": 1.0274564027786255,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 134,
+          "loss": 0.9940654039382935,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 135,
+          "loss": 1.0052530765533447,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 136,
+          "loss": 1.0067963600158691,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 137,
+          "loss": 1.059044599533081,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 138,
+          "loss": 0.9954578280448914,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 139,
+          "loss": 1.0043388605117798,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 140,
+          "loss": 1.0348409414291382,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 141,
+          "loss": 1.0129965543746948,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 142,
+          "loss": 0.9923256635665894,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 143,
+          "loss": 1.048469066619873,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 144,
+          "loss": 1.0113818645477295,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 145,
+          "loss": 1.0174877643585205,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 146,
+          "loss": 0.9973697662353516,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 147,
+          "loss": 1.0311481952667236,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 148,
+          "loss": 1.0263450145721436,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 149,
+          "loss": 0.9670944213867188,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 150,
+          "loss": 1.0172101259231567,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 151,
+          "loss": 1.007420539855957,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 152,
+          "loss": 1.000450611114502,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 153,
+          "loss": 0.9884471893310547,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 154,
+          "loss": 1.0216517448425293,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 155,
+          "loss": 0.993146538734436,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 156,
+          "loss": 0.9960827827453613,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 157,
+          "loss": 1.0115344524383545,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 158,
+          "loss": 1.0273783206939697,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 159,
+          "loss": 1.0366244316101074,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 160,
+          "loss": 1.0075078010559082,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 161,
+          "loss": 0.9806150197982788,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 162,
+          "loss": 1.0091155767440796,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 163,
+          "loss": 1.0192160606384277,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 164,
+          "loss": 0.9930441975593567,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 165,
+          "loss": 1.0183820724487305,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 166,
+          "loss": 0.9988225102424622,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 167,
+          "loss": 1.0127159357070923,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 168,
+          "loss": 1.0301259756088257,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 169,
+          "loss": 1.0191755294799805,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 170,
+          "loss": 0.9945323467254639,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 171,
+          "loss": 0.98903489112854,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 172,
+          "loss": 0.9995744228363037,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 173,
+          "loss": 1.0068538188934326,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 174,
+          "loss": 0.9972577095031738,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 175,
+          "loss": 1.0116493701934814,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 176,
+          "loss": 0.9734945297241211,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 177,
+          "loss": 1.0248355865478516,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 178,
+          "loss": 1.0207147598266602,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 179,
+          "loss": 0.9923655986785889,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 180,
+          "loss": 1.0121519565582275,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 181,
+          "loss": 1.0009729862213135,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 182,
+          "loss": 0.9702550172805786,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 183,
+          "loss": 1.012080430984497,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 184,
+          "loss": 1.0000718832015991,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 185,
+          "loss": 0.9883830547332764,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 186,
+          "loss": 0.9858132600784302,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 187,
+          "loss": 0.9973382949829102,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 188,
+          "loss": 0.9978539943695068,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 189,
+          "loss": 0.9974731802940369,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 190,
+          "loss": 1.0159380435943604,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 191,
+          "loss": 1.0018763542175293,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        }
+      ],
+      "state_sha256": "5545e59dd08e2522db5fc741f9c8ff2b7ef1c7d7e10c29c124cba9bb477bf843",
+      "full_before": 0,
+      "full_after": 0
+    },
+    {
+      "method": "full",
+      "seconds": 1.0033675959857646,
+      "start": {
+        "loss": 1.7878902909274075e-06,
+        "bit_accuracy": 1.0
+      },
+      "untrained_shift": {
+        "loss": 1.1272592693567276,
+        "bit_accuracy": 0.5224609375
+      },
+      "final": {
+        "loss": 1.0011728331446648,
+        "bit_accuracy": 0.5166015625
+      },
+      "original_regime_final": {
+        "loss": 0.9840891882777214,
+        "bit_accuracy": 0.55078125
+      },
+      "records": [
+        {
+          "step": 0,
+          "loss": 1.3261270623843302e-06,
+          "encoder_grad_norm": 2.03276958927745e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 1,
+          "loss": 0.0025448710657656193,
+          "encoder_grad_norm": 0.0001167673253803514,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 2,
+          "loss": 0.00014961473061703146,
+          "encoder_grad_norm": 3.189823110005818e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 3,
+          "loss": 0.00023557720123790205,
+          "encoder_grad_norm": 3.781172199524008e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 4,
+          "loss": 0.0009518092265352607,
+          "encoder_grad_norm": 9.124570351559669e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 5,
+          "loss": 0.0004529591533355415,
+          "encoder_grad_norm": 3.820255005848594e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 6,
+          "loss": 0.0017361727077513933,
+          "encoder_grad_norm": 9.103093907469884e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 7,
+          "loss": 0.0008882717229425907,
+          "encoder_grad_norm": 4.222472489345819e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 8,
+          "loss": 0.0005560629069805145,
+          "encoder_grad_norm": 6.327045412035659e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 9,
+          "loss": 0.00026570208137854934,
+          "encoder_grad_norm": 1.6620871974737383e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 10,
+          "loss": 0.00020688812946900725,
+          "encoder_grad_norm": 3.682594979181886e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 11,
+          "loss": 0.0003874535032082349,
+          "encoder_grad_norm": 9.465529001317918e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 12,
+          "loss": 0.00043343048309907317,
+          "encoder_grad_norm": 9.021871665026993e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 13,
+          "loss": 0.000478625122923404,
+          "encoder_grad_norm": 3.7655288906535134e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 14,
+          "loss": 0.0004411175032146275,
+          "encoder_grad_norm": 7.617342635057867e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 15,
+          "loss": 0.0002980506105814129,
+          "encoder_grad_norm": 3.955552529077977e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 16,
+          "loss": 0.00018474520766176283,
+          "encoder_grad_norm": 2.032738302659709e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 17,
+          "loss": 0.00027014268562197685,
+          "encoder_grad_norm": 7.660918345209211e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 18,
+          "loss": 0.00020919572853017598,
+          "encoder_grad_norm": 0.001520167221315205,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 19,
+          "loss": 0.00016152334865182638,
+          "encoder_grad_norm": 4.930825889459811e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 20,
+          "loss": 0.0002700338955037296,
+          "encoder_grad_norm": 7.30372776160948e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 21,
+          "loss": 0.00021909971837885678,
+          "encoder_grad_norm": 0.0001537409843876958,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 22,
+          "loss": 0.00020300449978094548,
+          "encoder_grad_norm": 1.627456549613271e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 23,
+          "loss": 0.00022521940991282463,
+          "encoder_grad_norm": 0.000306030415231362,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 24,
+          "loss": 0.00017565657617524266,
+          "encoder_grad_norm": 6.693173781968653e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 25,
+          "loss": 0.00012104820780223235,
+          "encoder_grad_norm": 2.370135007367935e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 26,
+          "loss": 0.0001340528397122398,
+          "encoder_grad_norm": 6.995239527896047e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 27,
+          "loss": 0.00011492089834064245,
+          "encoder_grad_norm": 1.3586006389232352e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 28,
+          "loss": 8.887727744877338e-05,
+          "encoder_grad_norm": 5.4719639592804015e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 29,
+          "loss": 7.116860069800168e-05,
+          "encoder_grad_norm": 1.7200783986481838e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 30,
+          "loss": 7.083764648996294e-05,
+          "encoder_grad_norm": 4.259581692167558e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 31,
+          "loss": 7.211612683022395e-05,
+          "encoder_grad_norm": 2.644042433530558e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 32,
+          "loss": 7.349258521571755e-05,
+          "encoder_grad_norm": 0.00010060265776701272,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 33,
+          "loss": 6.586241943296045e-05,
+          "encoder_grad_norm": 1.3799924090562854e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 34,
+          "loss": 7.110503065632656e-05,
+          "encoder_grad_norm": 5.550149944610894e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 35,
+          "loss": 7.014920993242413e-05,
+          "encoder_grad_norm": 0.00045326625695452094,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 36,
+          "loss": 4.280653229216114e-05,
+          "encoder_grad_norm": 3.831009235000238e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 37,
+          "loss": 3.8973237678874284e-05,
+          "encoder_grad_norm": 3.759303581318818e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 38,
+          "loss": 4.1658597183413804e-05,
+          "encoder_grad_norm": 0.00020673756080213934,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 39,
+          "loss": 7.82807037467137e-05,
+          "encoder_grad_norm": 0.0004143811238463968,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 40,
+          "loss": 5.8682217058958486e-05,
+          "encoder_grad_norm": 0.00013285686145536602,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 41,
+          "loss": 5.299739132169634e-05,
+          "encoder_grad_norm": 0.00029091633041389287,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 42,
+          "loss": 4.434611037140712e-05,
+          "encoder_grad_norm": 8.283071110781748e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 43,
+          "loss": 4.381503822514787e-05,
+          "encoder_grad_norm": 1.657476786931511e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 44,
+          "loss": 2.89007875835523e-05,
+          "encoder_grad_norm": 8.007472388271708e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 45,
+          "loss": 2.056969969999045e-05,
+          "encoder_grad_norm": 1.254922153748339e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 46,
+          "loss": 2.952941576950252e-05,
+          "encoder_grad_norm": 1.1193268619535957e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 47,
+          "loss": 3.3370852179359645e-05,
+          "encoder_grad_norm": 4.0520462789572775e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 48,
+          "loss": 3.4821860026568174e-05,
+          "encoder_grad_norm": 1.1976342648267746e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 49,
+          "loss": 3.0224764486774802e-05,
+          "encoder_grad_norm": 7.075079338392243e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 50,
+          "loss": 1.9290990167064592e-05,
+          "encoder_grad_norm": 9.971157851396129e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 51,
+          "loss": 2.2492604330182076e-05,
+          "encoder_grad_norm": 2.2714524675393477e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 52,
+          "loss": 2.0136219973210245e-05,
+          "encoder_grad_norm": 5.630617124552373e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 53,
+          "loss": 1.5114010238903575e-05,
+          "encoder_grad_norm": 1.4415907571674325e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 54,
+          "loss": 2.2035623260308057e-05,
+          "encoder_grad_norm": 3.481117892079055e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 55,
+          "loss": 1.44901759995264e-05,
+          "encoder_grad_norm": 1.0160392776015215e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 56,
+          "loss": 2.2089428966864944e-05,
+          "encoder_grad_norm": 7.324562830035575e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 57,
+          "loss": 2.1365915017668158e-05,
+          "encoder_grad_norm": 8.798980161373038e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 58,
+          "loss": 1.70387102116365e-05,
+          "encoder_grad_norm": 5.7449356972938403e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 59,
+          "loss": 2.580608634161763e-05,
+          "encoder_grad_norm": 1.2976011021237355e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 60,
+          "loss": 1.4817194823990576e-05,
+          "encoder_grad_norm": 7.503022061428055e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 61,
+          "loss": 1.2319439520069864e-05,
+          "encoder_grad_norm": 1.2588720892381389e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 62,
+          "loss": 1.5317558791139163e-05,
+          "encoder_grad_norm": 9.395477536600083e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 63,
+          "loss": 1.8295071640750393e-05,
+          "encoder_grad_norm": 5.3520525398198515e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 64,
+          "loss": 1.3297730684280396,
+          "encoder_grad_norm": 1.1467589139938354,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 65,
+          "loss": 1.097827434539795,
+          "encoder_grad_norm": 0.8480958342552185,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 66,
+          "loss": 1.2839429378509521,
+          "encoder_grad_norm": 1.1010429859161377,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 67,
+          "loss": 1.3101027011871338,
+          "encoder_grad_norm": 1.3276423215866089,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 68,
+          "loss": 1.2580981254577637,
+          "encoder_grad_norm": 1.0264180898666382,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 69,
+          "loss": 1.2297050952911377,
+          "encoder_grad_norm": 0.9029428958892822,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 70,
+          "loss": 1.218841791152954,
+          "encoder_grad_norm": 0.8522831797599792,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 71,
+          "loss": 1.1861512660980225,
+          "encoder_grad_norm": 0.7461544275283813,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 72,
+          "loss": 1.2212471961975098,
+          "encoder_grad_norm": 1.0534605979919434,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 73,
+          "loss": 1.1641793251037598,
+          "encoder_grad_norm": 0.8314194083213806,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 74,
+          "loss": 1.1620763540267944,
+          "encoder_grad_norm": 0.7235100865364075,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 75,
+          "loss": 1.2283216714859009,
+          "encoder_grad_norm": 0.7719748020172119,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 76,
+          "loss": 1.1731195449829102,
+          "encoder_grad_norm": 0.5621315240859985,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 77,
+          "loss": 1.2495954036712646,
+          "encoder_grad_norm": 0.8246027827262878,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 78,
+          "loss": 1.2190022468566895,
+          "encoder_grad_norm": 0.7960394620895386,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 79,
+          "loss": 1.1168090105056763,
+          "encoder_grad_norm": 0.6189183592796326,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 80,
+          "loss": 1.145296573638916,
+          "encoder_grad_norm": 0.6418595910072327,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 81,
+          "loss": 1.068871259689331,
+          "encoder_grad_norm": 0.7146297693252563,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 82,
+          "loss": 0.9662201404571533,
+          "encoder_grad_norm": 0.5381225943565369,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 83,
+          "loss": 1.0224264860153198,
+          "encoder_grad_norm": 0.5693215727806091,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 84,
+          "loss": 1.0185539722442627,
+          "encoder_grad_norm": 0.4804343581199646,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 85,
+          "loss": 1.0184576511383057,
+          "encoder_grad_norm": 0.5586711168289185,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 86,
+          "loss": 1.080902338027954,
+          "encoder_grad_norm": 0.586958110332489,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 87,
+          "loss": 1.1332800388336182,
+          "encoder_grad_norm": 0.7443682551383972,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 88,
+          "loss": 1.082900047302246,
+          "encoder_grad_norm": 0.44649937748908997,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 89,
+          "loss": 1.1546958684921265,
+          "encoder_grad_norm": 0.6407248973846436,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 90,
+          "loss": 1.0138938426971436,
+          "encoder_grad_norm": 0.42180758714675903,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 91,
+          "loss": 1.0264976024627686,
+          "encoder_grad_norm": 0.37905311584472656,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 92,
+          "loss": 1.0891737937927246,
+          "encoder_grad_norm": 0.5324468016624451,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 93,
+          "loss": 1.0667717456817627,
+          "encoder_grad_norm": 0.47931739687919617,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 94,
+          "loss": 1.1049511432647705,
+          "encoder_grad_norm": 0.47550755739212036,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 95,
+          "loss": 1.008025884628296,
+          "encoder_grad_norm": 0.37137216329574585,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 96,
+          "loss": 1.1079586744308472,
+          "encoder_grad_norm": 0.3963303864002228,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 97,
+          "loss": 1.0840891599655151,
+          "encoder_grad_norm": 0.5311781764030457,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 98,
+          "loss": 1.0528557300567627,
+          "encoder_grad_norm": 0.3945247530937195,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 99,
+          "loss": 1.0383281707763672,
+          "encoder_grad_norm": 0.363542765378952,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 100,
+          "loss": 1.062753677368164,
+          "encoder_grad_norm": 0.45758533477783203,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 101,
+          "loss": 1.0826292037963867,
+          "encoder_grad_norm": 0.45817238092422485,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 102,
+          "loss": 1.135465145111084,
+          "encoder_grad_norm": 0.36153140664100647,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 103,
+          "loss": 1.000716209411621,
+          "encoder_grad_norm": 0.2839237451553345,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 104,
+          "loss": 1.0559865236282349,
+          "encoder_grad_norm": 0.33754482865333557,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 105,
+          "loss": 1.016566276550293,
+          "encoder_grad_norm": 0.27279379963874817,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 106,
+          "loss": 1.015058994293213,
+          "encoder_grad_norm": 0.25184956192970276,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 107,
+          "loss": 1.1367921829223633,
+          "encoder_grad_norm": 0.26266738772392273,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 108,
+          "loss": 1.0097154378890991,
+          "encoder_grad_norm": 0.2582141160964966,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 109,
+          "loss": 1.0342495441436768,
+          "encoder_grad_norm": 0.26939356327056885,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 110,
+          "loss": 1.052881121635437,
+          "encoder_grad_norm": 0.3605385422706604,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 111,
+          "loss": 0.9919965863227844,
+          "encoder_grad_norm": 0.19443297386169434,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 112,
+          "loss": 1.0482518672943115,
+          "encoder_grad_norm": 0.25958582758903503,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 113,
+          "loss": 1.0184307098388672,
+          "encoder_grad_norm": 0.2482829988002777,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 114,
+          "loss": 1.0058984756469727,
+          "encoder_grad_norm": 0.21102741360664368,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 115,
+          "loss": 1.060429573059082,
+          "encoder_grad_norm": 0.27931609749794006,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 116,
+          "loss": 1.043165922164917,
+          "encoder_grad_norm": 0.29191508889198303,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 117,
+          "loss": 1.0039626359939575,
+          "encoder_grad_norm": 0.25107190012931824,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 118,
+          "loss": 0.9893988370895386,
+          "encoder_grad_norm": 0.2637821137905121,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 119,
+          "loss": 1.0259943008422852,
+          "encoder_grad_norm": 0.18331211805343628,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 120,
+          "loss": 0.9863502383232117,
+          "encoder_grad_norm": 0.1829213947057724,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 121,
+          "loss": 1.032698154449463,
+          "encoder_grad_norm": 0.21278755366802216,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 122,
+          "loss": 1.013877034187317,
+          "encoder_grad_norm": 0.2014656364917755,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 123,
+          "loss": 1.0426506996154785,
+          "encoder_grad_norm": 0.1552760899066925,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 124,
+          "loss": 0.9943531155586243,
+          "encoder_grad_norm": 0.1930391937494278,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 125,
+          "loss": 1.0327575206756592,
+          "encoder_grad_norm": 0.22448432445526123,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 126,
+          "loss": 1.0386090278625488,
+          "encoder_grad_norm": 0.19474440813064575,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 127,
+          "loss": 0.994755744934082,
+          "encoder_grad_norm": 0.1503344029188156,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 128,
+          "loss": 0.9623492360115051,
+          "encoder_grad_norm": 0.17196881771087646,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 129,
+          "loss": 1.021586537361145,
+          "encoder_grad_norm": 0.17508143186569214,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 130,
+          "loss": 1.0107632875442505,
+          "encoder_grad_norm": 0.18005946278572083,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 131,
+          "loss": 1.017787218093872,
+          "encoder_grad_norm": 0.1512037068605423,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 132,
+          "loss": 1.0208423137664795,
+          "encoder_grad_norm": 0.13238070905208588,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 133,
+          "loss": 1.0328176021575928,
+          "encoder_grad_norm": 0.17174610495567322,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 134,
+          "loss": 1.026759386062622,
+          "encoder_grad_norm": 0.20248180627822876,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 135,
+          "loss": 1.0312901735305786,
+          "encoder_grad_norm": 0.1898866444826126,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 136,
+          "loss": 1.019113540649414,
+          "encoder_grad_norm": 0.13316957652568817,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 137,
+          "loss": 1.0545706748962402,
+          "encoder_grad_norm": 0.16800294816493988,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 138,
+          "loss": 1.0036964416503906,
+          "encoder_grad_norm": 0.1601223200559616,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 139,
+          "loss": 1.0284178256988525,
+          "encoder_grad_norm": 0.156882181763649,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 140,
+          "loss": 0.991305947303772,
+          "encoder_grad_norm": 0.15718907117843628,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 141,
+          "loss": 1.011976718902588,
+          "encoder_grad_norm": 0.148316890001297,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 142,
+          "loss": 0.9937955141067505,
+          "encoder_grad_norm": 0.1375618726015091,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 143,
+          "loss": 1.019031047821045,
+          "encoder_grad_norm": 0.14818096160888672,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 144,
+          "loss": 1.0024875402450562,
+          "encoder_grad_norm": 0.16023428738117218,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 145,
+          "loss": 0.9999061226844788,
+          "encoder_grad_norm": 0.14927184581756592,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 146,
+          "loss": 0.9961381554603577,
+          "encoder_grad_norm": 0.12210748344659805,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 147,
+          "loss": 1.0125815868377686,
+          "encoder_grad_norm": 0.18803472816944122,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 148,
+          "loss": 1.0209269523620605,
+          "encoder_grad_norm": 0.1583186537027359,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 149,
+          "loss": 0.976658046245575,
+          "encoder_grad_norm": 0.15965820848941803,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 150,
+          "loss": 1.0142004489898682,
+          "encoder_grad_norm": 0.12756168842315674,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 151,
+          "loss": 0.9977521300315857,
+          "encoder_grad_norm": 0.16782592236995697,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 152,
+          "loss": 1.0171146392822266,
+          "encoder_grad_norm": 0.12986025214195251,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 153,
+          "loss": 0.9995478391647339,
+          "encoder_grad_norm": 0.14240433275699615,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 154,
+          "loss": 1.0142419338226318,
+          "encoder_grad_norm": 0.14550745487213135,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 155,
+          "loss": 1.0438392162322998,
+          "encoder_grad_norm": 0.19846907258033752,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 156,
+          "loss": 1.0130492448806763,
+          "encoder_grad_norm": 0.17251883447170258,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 157,
+          "loss": 1.0117781162261963,
+          "encoder_grad_norm": 0.16205757856369019,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 158,
+          "loss": 1.0358998775482178,
+          "encoder_grad_norm": 0.16379179060459137,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 159,
+          "loss": 1.0024713277816772,
+          "encoder_grad_norm": 0.12801748514175415,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 160,
+          "loss": 0.9736878871917725,
+          "encoder_grad_norm": 0.14487023651599884,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 161,
+          "loss": 1.0095809698104858,
+          "encoder_grad_norm": 0.23814719915390015,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 162,
+          "loss": 1.0139389038085938,
+          "encoder_grad_norm": 0.15825794637203217,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 163,
+          "loss": 1.031650424003601,
+          "encoder_grad_norm": 0.18131786584854126,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 164,
+          "loss": 1.0181303024291992,
+          "encoder_grad_norm": 0.1108546331524849,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 165,
+          "loss": 1.0024117231369019,
+          "encoder_grad_norm": 0.12956997752189636,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 166,
+          "loss": 0.9757475256919861,
+          "encoder_grad_norm": 0.17705366015434265,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 167,
+          "loss": 1.0134317874908447,
+          "encoder_grad_norm": 0.14033399522304535,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 168,
+          "loss": 1.0154528617858887,
+          "encoder_grad_norm": 0.20023703575134277,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 169,
+          "loss": 1.004726767539978,
+          "encoder_grad_norm": 0.1314496546983719,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 170,
+          "loss": 1.0078765153884888,
+          "encoder_grad_norm": 0.1485297530889511,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 171,
+          "loss": 1.0191437005996704,
+          "encoder_grad_norm": 0.08159349113702774,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 172,
+          "loss": 1.0245795249938965,
+          "encoder_grad_norm": 0.18059681355953217,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 173,
+          "loss": 1.0192480087280273,
+          "encoder_grad_norm": 0.12948769330978394,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 174,
+          "loss": 0.9928301572799683,
+          "encoder_grad_norm": 0.13597014546394348,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 175,
+          "loss": 0.9983131885528564,
+          "encoder_grad_norm": 0.1274857372045517,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 176,
+          "loss": 1.0179452896118164,
+          "encoder_grad_norm": 0.12892451882362366,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 177,
+          "loss": 1.003523349761963,
+          "encoder_grad_norm": 0.13644306361675262,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 178,
+          "loss": 0.9841932058334351,
+          "encoder_grad_norm": 0.11625975370407104,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 179,
+          "loss": 1.0178334712982178,
+          "encoder_grad_norm": 0.18293826282024384,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 180,
+          "loss": 0.9902560710906982,
+          "encoder_grad_norm": 0.1590256243944168,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 181,
+          "loss": 0.9832832217216492,
+          "encoder_grad_norm": 0.1955193132162094,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 182,
+          "loss": 1.0162732601165771,
+          "encoder_grad_norm": 0.140799880027771,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 183,
+          "loss": 1.0229041576385498,
+          "encoder_grad_norm": 0.16709308326244354,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 184,
+          "loss": 0.9979373216629028,
+          "encoder_grad_norm": 0.15007664263248444,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 185,
+          "loss": 0.9880229234695435,
+          "encoder_grad_norm": 0.18764299154281616,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 186,
+          "loss": 0.9919717311859131,
+          "encoder_grad_norm": 0.13925005495548248,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 187,
+          "loss": 0.9844365119934082,
+          "encoder_grad_norm": 0.1991264522075653,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 188,
+          "loss": 1.0114226341247559,
+          "encoder_grad_norm": 0.17424120008945465,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 189,
+          "loss": 1.0187915563583374,
+          "encoder_grad_norm": 0.147968128323555,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 190,
+          "loss": 1.0374468564987183,
+          "encoder_grad_norm": 0.20194460451602936,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 191,
+          "loss": 1.0250904560089111,
+          "encoder_grad_norm": 0.147854745388031,
+          "full": true,
+          "ratio": null
+        }
+      ],
+      "state_sha256": "d8fc5ab3ba77d819abc4629ddce764df23228bced77ed994c75473b75abedda2",
+      "full_before": 64,
+      "full_after": 128
+    },
+    {
+      "method": "periodic",
+      "seconds": 0.7740057980117854,
+      "start": {
+        "loss": 1.7878902909274075e-06,
+        "bit_accuracy": 1.0
+      },
+      "untrained_shift": {
+        "loss": 1.1272592693567276,
+        "bit_accuracy": 0.5224609375
+      },
+      "final": {
+        "loss": 1.0092804655432701,
+        "bit_accuracy": 0.5126953125
+      },
+      "original_regime_final": {
+        "loss": 0.9664903208613396,
+        "bit_accuracy": 0.5703125
+      },
+      "records": [
+        {
+          "step": 0,
+          "loss": 1.3261270623843302e-06,
+          "encoder_grad_norm": 2.03276958927745e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 1,
+          "loss": 0.0025448710657656193,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 2,
+          "loss": 0.00015102949691936374,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 3,
+          "loss": 0.00023488301667384803,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 4,
+          "loss": 0.0009490390075370669,
+          "encoder_grad_norm": 6.579246837645769e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 5,
+          "loss": 0.0004536622727755457,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 6,
+          "loss": 0.0017359121702611446,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 7,
+          "loss": 0.0008908191812224686,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 8,
+          "loss": 0.0005542023573070765,
+          "encoder_grad_norm": 3.2092757464852184e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 9,
+          "loss": 0.0002665439387783408,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 10,
+          "loss": 0.00020401789515744895,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 11,
+          "loss": 0.0003796928212977946,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 12,
+          "loss": 0.0004333005635999143,
+          "encoder_grad_norm": 4.287917909095995e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 13,
+          "loss": 0.00047842925414443016,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 14,
+          "loss": 0.0004423947539180517,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 15,
+          "loss": 0.00029748459928669035,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 16,
+          "loss": 0.00018118265143129975,
+          "encoder_grad_norm": 9.698320354800671e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 17,
+          "loss": 0.00026371123385615647,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 18,
+          "loss": 0.00015337442164309323,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 19,
+          "loss": 0.00015867565525695682,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 20,
+          "loss": 0.00026474485639482737,
+          "encoder_grad_norm": 4.2496772948652506e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 21,
+          "loss": 0.00020784894877579063,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 22,
+          "loss": 0.00019798506400547922,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 23,
+          "loss": 0.00022275751689448953,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 24,
+          "loss": 0.0001769544032867998,
+          "encoder_grad_norm": 5.6438741012243554e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 25,
+          "loss": 0.00012276394409127533,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 26,
+          "loss": 0.00013131010928191245,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 27,
+          "loss": 0.00011267497029621154,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 28,
+          "loss": 8.432932372670621e-05,
+          "encoder_grad_norm": 4.1202329157385975e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 29,
+          "loss": 6.983409548411146e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 30,
+          "loss": 7.178520900197327e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 31,
+          "loss": 7.784736226312816e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 32,
+          "loss": 6.882735760882497e-05,
+          "encoder_grad_norm": 8.904079004423693e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 33,
+          "loss": 6.351403862936422e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 34,
+          "loss": 6.393990770447999e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 35,
+          "loss": 5.250446338322945e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 36,
+          "loss": 4.328216164140031e-05,
+          "encoder_grad_norm": 0.0002489910984877497,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 37,
+          "loss": 3.784523869398981e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 38,
+          "loss": 3.308366285637021e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 39,
+          "loss": 6.509540253318846e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 40,
+          "loss": 4.2110259528271854e-05,
+          "encoder_grad_norm": 2.543819573475048e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 41,
+          "loss": 3.816335811279714e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 42,
+          "loss": 3.829841080005281e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 43,
+          "loss": 3.755096986424178e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 44,
+          "loss": 3.082423791056499e-05,
+          "encoder_grad_norm": 0.00019791715021710843,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 45,
+          "loss": 1.5159983377088793e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 46,
+          "loss": 5.1040351536357775e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 47,
+          "loss": 5.087932004244067e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 48,
+          "loss": 2.8916227165609598e-05,
+          "encoder_grad_norm": 1.120651540986728e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 49,
+          "loss": 3.0246786991483532e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 50,
+          "loss": 1.886324207589496e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 51,
+          "loss": 1.9885830624843948e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 52,
+          "loss": 2.0267432773835026e-05,
+          "encoder_grad_norm": 2.851960925909225e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 53,
+          "loss": 4.1415456507820636e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 54,
+          "loss": 2.2113519662525505e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 55,
+          "loss": 1.1680943316605408e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 56,
+          "loss": 2.0122513888054527e-05,
+          "encoder_grad_norm": 1.0030114935943857e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 57,
+          "loss": 2.1252435544738546e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 58,
+          "loss": 2.4103721443680115e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 59,
+          "loss": 1.9857630832120776e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 60,
+          "loss": 1.3665943697560579e-05,
+          "encoder_grad_norm": 3.239527131881914e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 61,
+          "loss": 1.82570111064706e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 62,
+          "loss": 2.0237652279320173e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 63,
+          "loss": 1.6930946003412828e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 64,
+          "loss": 1.2684857845306396,
+          "encoder_grad_norm": 1.0742177963256836,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 65,
+          "loss": 1.3643691539764404,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 66,
+          "loss": 1.2225444316864014,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 67,
+          "loss": 1.3136364221572876,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 68,
+          "loss": 1.3906593322753906,
+          "encoder_grad_norm": 1.0779975652694702,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 69,
+          "loss": 1.283164143562317,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 70,
+          "loss": 1.1239967346191406,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 71,
+          "loss": 1.1500201225280762,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 72,
+          "loss": 1.1827788352966309,
+          "encoder_grad_norm": 1.0969802141189575,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 73,
+          "loss": 1.0616556406021118,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 74,
+          "loss": 1.2287472486495972,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 75,
+          "loss": 1.1570508480072021,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 76,
+          "loss": 1.2662380933761597,
+          "encoder_grad_norm": 0.8323679566383362,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 77,
+          "loss": 1.2883293628692627,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 78,
+          "loss": 1.1745021343231201,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 79,
+          "loss": 1.1292686462402344,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 80,
+          "loss": 1.0924029350280762,
+          "encoder_grad_norm": 0.6535339951515198,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 81,
+          "loss": 1.1912552118301392,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 82,
+          "loss": 1.0512590408325195,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 83,
+          "loss": 1.1042121648788452,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 84,
+          "loss": 1.166036605834961,
+          "encoder_grad_norm": 0.6250436902046204,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 85,
+          "loss": 1.0329707860946655,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 86,
+          "loss": 1.0494108200073242,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 87,
+          "loss": 1.1753795146942139,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 88,
+          "loss": 1.1163654327392578,
+          "encoder_grad_norm": 0.3771961033344269,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 89,
+          "loss": 1.1607017517089844,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 90,
+          "loss": 1.0378755331039429,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 91,
+          "loss": 0.990669846534729,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 92,
+          "loss": 1.0662907361984253,
+          "encoder_grad_norm": 0.4515969455242157,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 93,
+          "loss": 1.0373427867889404,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 94,
+          "loss": 1.1083669662475586,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 95,
+          "loss": 1.0788805484771729,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 96,
+          "loss": 1.0913188457489014,
+          "encoder_grad_norm": 0.4484190046787262,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 97,
+          "loss": 1.0672301054000854,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 98,
+          "loss": 1.1341824531555176,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 99,
+          "loss": 1.0379812717437744,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 100,
+          "loss": 0.999944806098938,
+          "encoder_grad_norm": 0.30888625979423523,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 101,
+          "loss": 1.0234568119049072,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 102,
+          "loss": 0.990168571472168,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 103,
+          "loss": 1.101341724395752,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 104,
+          "loss": 1.0079479217529297,
+          "encoder_grad_norm": 0.3178669214248657,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 105,
+          "loss": 1.0168031454086304,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 106,
+          "loss": 1.0169802904129028,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 107,
+          "loss": 1.0481221675872803,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 108,
+          "loss": 0.9826969504356384,
+          "encoder_grad_norm": 0.20720909535884857,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 109,
+          "loss": 1.0273511409759521,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 110,
+          "loss": 1.0433965921401978,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 111,
+          "loss": 1.0144665241241455,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 112,
+          "loss": 1.027165412902832,
+          "encoder_grad_norm": 0.20721293985843658,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 113,
+          "loss": 0.9957596063613892,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 114,
+          "loss": 1.0186049938201904,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 115,
+          "loss": 1.0536792278289795,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 116,
+          "loss": 0.996280312538147,
+          "encoder_grad_norm": 0.24977906048297882,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 117,
+          "loss": 1.011369228363037,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 118,
+          "loss": 0.9954670667648315,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 119,
+          "loss": 1.0259041786193848,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 120,
+          "loss": 0.9883497953414917,
+          "encoder_grad_norm": 0.20948487520217896,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 121,
+          "loss": 1.0144498348236084,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 122,
+          "loss": 1.0232329368591309,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 123,
+          "loss": 0.9941520094871521,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 124,
+          "loss": 1.0199203491210938,
+          "encoder_grad_norm": 0.1639661341905594,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 125,
+          "loss": 1.0280632972717285,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 126,
+          "loss": 1.0256679058074951,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 127,
+          "loss": 1.0044257640838623,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 128,
+          "loss": 1.0293081998825073,
+          "encoder_grad_norm": 0.21843765676021576,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 129,
+          "loss": 1.0153568983078003,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 130,
+          "loss": 1.0433876514434814,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 131,
+          "loss": 1.0203735828399658,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 132,
+          "loss": 1.0137531757354736,
+          "encoder_grad_norm": 0.17724068462848663,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 133,
+          "loss": 0.9953505396842957,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 134,
+          "loss": 1.0164508819580078,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 135,
+          "loss": 1.0050852298736572,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 136,
+          "loss": 1.001868486404419,
+          "encoder_grad_norm": 0.1354060024023056,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 137,
+          "loss": 1.0358514785766602,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 138,
+          "loss": 0.9940398335456848,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 139,
+          "loss": 0.9761186242103577,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 140,
+          "loss": 1.0239088535308838,
+          "encoder_grad_norm": 0.23088130354881287,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 141,
+          "loss": 0.988785982131958,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 142,
+          "loss": 1.021875262260437,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 143,
+          "loss": 0.9985225200653076,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 144,
+          "loss": 0.9953244924545288,
+          "encoder_grad_norm": 0.15557903051376343,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 145,
+          "loss": 1.0440552234649658,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 146,
+          "loss": 1.0018994808197021,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 147,
+          "loss": 0.997029721736908,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 148,
+          "loss": 1.0611231327056885,
+          "encoder_grad_norm": 0.1935350000858307,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 149,
+          "loss": 1.0076377391815186,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 150,
+          "loss": 0.9933120012283325,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 151,
+          "loss": 0.9882655143737793,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 152,
+          "loss": 1.0287243127822876,
+          "encoder_grad_norm": 0.17602534592151642,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 153,
+          "loss": 1.0099999904632568,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 154,
+          "loss": 1.0128657817840576,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 155,
+          "loss": 0.9964345693588257,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 156,
+          "loss": 0.9765490293502808,
+          "encoder_grad_norm": 0.20317842066287994,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 157,
+          "loss": 0.9943006634712219,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 158,
+          "loss": 1.0094671249389648,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 159,
+          "loss": 1.0025217533111572,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 160,
+          "loss": 1.008937954902649,
+          "encoder_grad_norm": 0.2169787883758545,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 161,
+          "loss": 0.953981339931488,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 162,
+          "loss": 1.023498773574829,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 163,
+          "loss": 0.993375301361084,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 164,
+          "loss": 0.9854859113693237,
+          "encoder_grad_norm": 0.21544601023197174,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 165,
+          "loss": 1.0309467315673828,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 166,
+          "loss": 1.0251672267913818,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 167,
+          "loss": 1.0259994268417358,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 168,
+          "loss": 1.0177017450332642,
+          "encoder_grad_norm": 0.2313207983970642,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 169,
+          "loss": 1.0177230834960938,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 170,
+          "loss": 1.0347309112548828,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 171,
+          "loss": 1.0288116931915283,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 172,
+          "loss": 1.0311719179153442,
+          "encoder_grad_norm": 0.15987162292003632,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 173,
+          "loss": 1.020287275314331,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 174,
+          "loss": 1.0104485750198364,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 175,
+          "loss": 0.9856939315795898,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 176,
+          "loss": 1.0112613439559937,
+          "encoder_grad_norm": 0.16372482478618622,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 177,
+          "loss": 1.0134994983673096,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 178,
+          "loss": 1.0023809671401978,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 179,
+          "loss": 1.0405042171478271,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 180,
+          "loss": 1.0066049098968506,
+          "encoder_grad_norm": 0.182014599442482,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 181,
+          "loss": 1.0261800289154053,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 182,
+          "loss": 1.0501545667648315,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 183,
+          "loss": 1.0142407417297363,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 184,
+          "loss": 0.983220636844635,
+          "encoder_grad_norm": 0.2224580943584442,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 185,
+          "loss": 1.02126145362854,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 186,
+          "loss": 1.0224428176879883,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 187,
+          "loss": 1.0320916175842285,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 188,
+          "loss": 0.9989758729934692,
+          "encoder_grad_norm": 0.17768201231956482,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 189,
+          "loss": 1.0059596300125122,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 190,
+          "loss": 0.9851930141448975,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        },
+        {
+          "step": 191,
+          "loss": 1.006447672843933,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": null
+        }
+      ],
+      "state_sha256": "872be50e67e26d72a4093b5d2ce9e1a266e4c4379043b708e59b1687acb76ce3",
+      "full_before": 16,
+      "full_after": 32
+    },
+    {
+      "method": "gate",
+      "seconds": 1.1516179959871806,
+      "start": {
+        "loss": 1.7878902909274075e-06,
+        "bit_accuracy": 1.0
+      },
+      "untrained_shift": {
+        "loss": 1.1272592693567276,
+        "bit_accuracy": 0.5224609375
+      },
+      "final": {
+        "loss": 1.0186013653874397,
+        "bit_accuracy": 0.4931640625
+      },
+      "original_regime_final": {
+        "loss": 0.9960318729281425,
+        "bit_accuracy": 0.5498046875
+      },
+      "records": [
+        {
+          "step": 0,
+          "loss": 1.3261270623843302e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.01661771535873413
+        },
+        {
+          "step": 1,
+          "loss": 0.002541971392929554,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001911620143800974
+        },
+        {
+          "step": 2,
+          "loss": 0.0001516041811555624,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001573200454004109
+        },
+        {
+          "step": 3,
+          "loss": 0.0002351050789002329,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0015132216503843665
+        },
+        {
+          "step": 4,
+          "loss": 0.0009513165568932891,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0023983167484402657
+        },
+        {
+          "step": 5,
+          "loss": 0.00045529374619945884,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0015031365910544991
+        },
+        {
+          "step": 6,
+          "loss": 0.0017357340548187494,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001618855749256909
+        },
+        {
+          "step": 7,
+          "loss": 0.0008921262342482805,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0010366543428972363
+        },
+        {
+          "step": 8,
+          "loss": 0.0005541379796341062,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001231938716955483
+        },
+        {
+          "step": 9,
+          "loss": 0.00026514416094869375,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0010584157425910234
+        },
+        {
+          "step": 10,
+          "loss": 0.00020384538220241666,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0017466661520302296
+        },
+        {
+          "step": 11,
+          "loss": 0.0003824674931820482,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.002310653682798147
+        },
+        {
+          "step": 12,
+          "loss": 0.0004362194740679115,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001476695411838591
+        },
+        {
+          "step": 13,
+          "loss": 0.0004795544082298875,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0012808721512556076
+        },
+        {
+          "step": 14,
+          "loss": 0.00044263002928346395,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0016381574096158147
+        },
+        {
+          "step": 15,
+          "loss": 0.00029512617038562894,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0012652070727199316
+        },
+        {
+          "step": 16,
+          "loss": 0.00018439843552187085,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0008437609067186713
+        },
+        {
+          "step": 17,
+          "loss": 0.0002692001289688051,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0015615513548254967
+        },
+        {
+          "step": 18,
+          "loss": 0.00015352043556049466,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0012529033701866865
+        },
+        {
+          "step": 19,
+          "loss": 0.00015969225205481052,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0011089537292718887
+        },
+        {
+          "step": 20,
+          "loss": 0.000270802469458431,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0013100692303851247
+        },
+        {
+          "step": 21,
+          "loss": 0.00020948177552782,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0018071661470457911
+        },
+        {
+          "step": 22,
+          "loss": 0.00020075918291695416,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0007099391659721732
+        },
+        {
+          "step": 23,
+          "loss": 0.0002193209802499041,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.006133558228611946
+        },
+        {
+          "step": 24,
+          "loss": 0.00017792332801036537,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001963194226846099
+        },
+        {
+          "step": 25,
+          "loss": 0.00012604381481651217,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0010955999605357647
+        },
+        {
+          "step": 26,
+          "loss": 0.00012885862088296562,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0014728941023349762
+        },
+        {
+          "step": 27,
+          "loss": 0.00011447985889390111,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0009092867840081453
+        },
+        {
+          "step": 28,
+          "loss": 8.46702023409307e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001153862103819847
+        },
+        {
+          "step": 29,
+          "loss": 7.225654553622007e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0015706444391980767
+        },
+        {
+          "step": 30,
+          "loss": 6.982858758419752e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0021987054497003555
+        },
+        {
+          "step": 31,
+          "loss": 7.359191658906639e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001372667495161295
+        },
+        {
+          "step": 32,
+          "loss": 6.726040737703443e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0011748061515390873
+        },
+        {
+          "step": 33,
+          "loss": 6.333165219984949e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0010773404501378536
+        },
+        {
+          "step": 34,
+          "loss": 6.568989192601293e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001037023845128715
+        },
+        {
+          "step": 35,
+          "loss": 5.135675746714696e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0016660322435200214
+        },
+        {
+          "step": 36,
+          "loss": 3.79533194063697e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0014735161093994975
+        },
+        {
+          "step": 37,
+          "loss": 3.84257837140467e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001485653454437852
+        },
+        {
+          "step": 38,
+          "loss": 3.3702177461236715e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0009419386042281985
+        },
+        {
+          "step": 39,
+          "loss": 6.557739834534004e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001013070810586214
+        },
+        {
+          "step": 40,
+          "loss": 4.46426602138672e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.002092662500217557
+        },
+        {
+          "step": 41,
+          "loss": 3.567315434338525e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001020912197418511
+        },
+        {
+          "step": 42,
+          "loss": 3.8881946238689125e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0009894224349409342
+        },
+        {
+          "step": 43,
+          "loss": 4.0721773984842e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.006445745471864939
+        },
+        {
+          "step": 44,
+          "loss": 2.3262713511940092e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0035413242876529694
+        },
+        {
+          "step": 45,
+          "loss": 1.539378718007356e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.002970331348478794
+        },
+        {
+          "step": 46,
+          "loss": 2.6867033739108592e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.00101629423443228
+        },
+        {
+          "step": 47,
+          "loss": 2.8342441510176286e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001252589514479041
+        },
+        {
+          "step": 48,
+          "loss": 2.8616581403184682e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0018549556843936443
+        },
+        {
+          "step": 49,
+          "loss": 2.2810083464719355e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.002406282117590308
+        },
+        {
+          "step": 50,
+          "loss": 1.2495071132434532e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001206429791636765
+        },
+        {
+          "step": 51,
+          "loss": 1.7285870853811502e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.006021133158355951
+        },
+        {
+          "step": 52,
+          "loss": 1.6300491552101448e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001479746657423675
+        },
+        {
+          "step": 53,
+          "loss": 1.213518225995358e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0011135655222460628
+        },
+        {
+          "step": 54,
+          "loss": 1.7402991943527013e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0012708953581750393
+        },
+        {
+          "step": 55,
+          "loss": 1.019891078613e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.006097601726651192
+        },
+        {
+          "step": 56,
+          "loss": 1.149649870058056e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001714395941235125
+        },
+        {
+          "step": 57,
+          "loss": 1.4597133485949598e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.001540154218673706
+        },
+        {
+          "step": 58,
+          "loss": 1.2677261111093685e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0022239163517951965
+        },
+        {
+          "step": 59,
+          "loss": 1.9439659808995202e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.002213148633018136
+        },
+        {
+          "step": 60,
+          "loss": 7.702796210651286e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0021270865108817816
+        },
+        {
+          "step": 61,
+          "loss": 1.0262918294756673e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0014947651652619243
+        },
+        {
+          "step": 62,
+          "loss": 9.075796697288752e-06,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.004325124900788069
+        },
+        {
+          "step": 63,
+          "loss": 1.3416507499641739e-05,
+          "encoder_grad_norm": 0.0,
+          "full": false,
+          "ratio": 0.0013967840932309628
+        },
+        {
+          "step": 64,
+          "loss": 1.1313114166259766,
+          "encoder_grad_norm": 0.6978424191474915,
+          "full": true,
+          "ratio": 1.3391690254211426
+        },
+        {
+          "step": 65,
+          "loss": 1.0484633445739746,
+          "encoder_grad_norm": 0.8345597982406616,
+          "full": true,
+          "ratio": 1.5265700817108154
+        },
+        {
+          "step": 66,
+          "loss": 1.102021336555481,
+          "encoder_grad_norm": 0.8566421866416931,
+          "full": true,
+          "ratio": 1.5692347288131714
+        },
+        {
+          "step": 67,
+          "loss": 1.1922129392623901,
+          "encoder_grad_norm": 0.9775792360305786,
+          "full": true,
+          "ratio": 1.6543534994125366
+        },
+        {
+          "step": 68,
+          "loss": 1.1725059747695923,
+          "encoder_grad_norm": 0.8436712622642517,
+          "full": true,
+          "ratio": 1.5208160877227783
+        },
+        {
+          "step": 69,
+          "loss": 1.080108880996704,
+          "encoder_grad_norm": 0.6523483991622925,
+          "full": true,
+          "ratio": 1.260262131690979
+        },
+        {
+          "step": 70,
+          "loss": 1.1015777587890625,
+          "encoder_grad_norm": 0.6069461703300476,
+          "full": true,
+          "ratio": 1.1616740226745605
+        },
+        {
+          "step": 71,
+          "loss": 1.1071114540100098,
+          "encoder_grad_norm": 0.7425113320350647,
+          "full": true,
+          "ratio": 1.7397576570510864
+        },
+        {
+          "step": 72,
+          "loss": 1.1219955682754517,
+          "encoder_grad_norm": 0.8673996329307556,
+          "full": true,
+          "ratio": 1.6609110832214355
+        },
+        {
+          "step": 73,
+          "loss": 1.005845308303833,
+          "encoder_grad_norm": 0.5656647682189941,
+          "full": true,
+          "ratio": 1.3167948722839355
+        },
+        {
+          "step": 74,
+          "loss": 1.0867767333984375,
+          "encoder_grad_norm": 0.6561893224716187,
+          "full": true,
+          "ratio": 1.218586802482605
+        },
+        {
+          "step": 75,
+          "loss": 1.1104778051376343,
+          "encoder_grad_norm": 0.7180612683296204,
+          "full": true,
+          "ratio": 1.4481347799301147
+        },
+        {
+          "step": 76,
+          "loss": 1.1295220851898193,
+          "encoder_grad_norm": 0.7447699308395386,
+          "full": true,
+          "ratio": 1.730993628501892
+        },
+        {
+          "step": 77,
+          "loss": 1.1538729667663574,
+          "encoder_grad_norm": 0.8764833211898804,
+          "full": true,
+          "ratio": 2.3389065265655518
+        },
+        {
+          "step": 78,
+          "loss": 1.0722200870513916,
+          "encoder_grad_norm": 0.7755299210548401,
+          "full": true,
+          "ratio": 1.8166354894638062
+        },
+        {
+          "step": 79,
+          "loss": 1.089975357055664,
+          "encoder_grad_norm": 0.5613410472869873,
+          "full": true,
+          "ratio": 1.2588814496994019
+        },
+        {
+          "step": 80,
+          "loss": 1.0486023426055908,
+          "encoder_grad_norm": 0.6585763692855835,
+          "full": true,
+          "ratio": 1.500036358833313
+        },
+        {
+          "step": 81,
+          "loss": 0.9980176687240601,
+          "encoder_grad_norm": 0.4140695631504059,
+          "full": true,
+          "ratio": 1.0844049453735352
+        },
+        {
+          "step": 82,
+          "loss": 0.9837534427642822,
+          "encoder_grad_norm": 0.46778392791748047,
+          "full": true,
+          "ratio": 1.5385206937789917
+        },
+        {
+          "step": 83,
+          "loss": 1.120436668395996,
+          "encoder_grad_norm": 0.6991420388221741,
+          "full": true,
+          "ratio": 1.6974589824676514
+        },
+        {
+          "step": 84,
+          "loss": 1.0159965753555298,
+          "encoder_grad_norm": 0.43575456738471985,
+          "full": true,
+          "ratio": 1.1890196800231934
+        },
+        {
+          "step": 85,
+          "loss": 1.0336029529571533,
+          "encoder_grad_norm": 0.5315746068954468,
+          "full": true,
+          "ratio": 1.51543128490448
+        },
+        {
+          "step": 86,
+          "loss": 1.0952074527740479,
+          "encoder_grad_norm": 0.4927199184894562,
+          "full": true,
+          "ratio": 1.1913533210754395
+        },
+        {
+          "step": 87,
+          "loss": 1.0347025394439697,
+          "encoder_grad_norm": 0.5901563763618469,
+          "full": true,
+          "ratio": 1.7709578275680542
+        },
+        {
+          "step": 88,
+          "loss": 1.0507124662399292,
+          "encoder_grad_norm": 0.5252516269683838,
+          "full": true,
+          "ratio": 1.3961215019226074
+        },
+        {
+          "step": 89,
+          "loss": 1.0848445892333984,
+          "encoder_grad_norm": 0.4488200545310974,
+          "full": true,
+          "ratio": 0.984710156917572
+        },
+        {
+          "step": 90,
+          "loss": 1.0560331344604492,
+          "encoder_grad_norm": 0.5215926170349121,
+          "full": true,
+          "ratio": 1.2202606201171875
+        },
+        {
+          "step": 91,
+          "loss": 1.0351128578186035,
+          "encoder_grad_norm": 0.4301704168319702,
+          "full": true,
+          "ratio": 1.308905005455017
+        },
+        {
+          "step": 92,
+          "loss": 1.013700008392334,
+          "encoder_grad_norm": 0.44212502241134644,
+          "full": true,
+          "ratio": 1.1271183490753174
+        },
+        {
+          "step": 93,
+          "loss": 1.1059309244155884,
+          "encoder_grad_norm": 0.4294944703578949,
+          "full": true,
+          "ratio": 1.0210744142532349
+        },
+        {
+          "step": 94,
+          "loss": 1.038067102432251,
+          "encoder_grad_norm": 0.5251935124397278,
+          "full": true,
+          "ratio": 1.578018307685852
+        },
+        {
+          "step": 95,
+          "loss": 1.0230097770690918,
+          "encoder_grad_norm": 0.3083895742893219,
+          "full": true,
+          "ratio": 1.2810802459716797
+        },
+        {
+          "step": 96,
+          "loss": 1.1487932205200195,
+          "encoder_grad_norm": 0.518488883972168,
+          "full": true,
+          "ratio": 1.5276154279708862
+        },
+        {
+          "step": 97,
+          "loss": 1.1537259817123413,
+          "encoder_grad_norm": 0.5432658195495605,
+          "full": true,
+          "ratio": 1.528521180152893
+        },
+        {
+          "step": 98,
+          "loss": 1.0848066806793213,
+          "encoder_grad_norm": 0.43231406807899475,
+          "full": true,
+          "ratio": 1.3416045904159546
+        },
+        {
+          "step": 99,
+          "loss": 1.024946928024292,
+          "encoder_grad_norm": 0.3816826045513153,
+          "full": true,
+          "ratio": 1.608843445777893
+        },
+        {
+          "step": 100,
+          "loss": 0.9702106714248657,
+          "encoder_grad_norm": 0.3469941318035126,
+          "full": true,
+          "ratio": 1.512056589126587
+        },
+        {
+          "step": 101,
+          "loss": 1.0290147066116333,
+          "encoder_grad_norm": 0.4632556438446045,
+          "full": true,
+          "ratio": 1.683590054512024
+        },
+        {
+          "step": 102,
+          "loss": 1.1215870380401611,
+          "encoder_grad_norm": 0.4452480375766754,
+          "full": true,
+          "ratio": 1.280074119567871
+        },
+        {
+          "step": 103,
+          "loss": 1.049481749534607,
+          "encoder_grad_norm": 0.3763731122016907,
+          "full": true,
+          "ratio": 1.771983027458191
+        },
+        {
+          "step": 104,
+          "loss": 1.0040130615234375,
+          "encoder_grad_norm": 0.3200102150440216,
+          "full": true,
+          "ratio": 1.702898621559143
+        },
+        {
+          "step": 105,
+          "loss": 0.996498703956604,
+          "encoder_grad_norm": 0.26202985644340515,
+          "full": true,
+          "ratio": 0.9650039672851562
+        },
+        {
+          "step": 106,
+          "loss": 0.9772266149520874,
+          "encoder_grad_norm": 0.2872108519077301,
+          "full": true,
+          "ratio": 1.4199345111846924
+        },
+        {
+          "step": 107,
+          "loss": 1.0650620460510254,
+          "encoder_grad_norm": 0.3630061447620392,
+          "full": true,
+          "ratio": 1.5742183923721313
+        },
+        {
+          "step": 108,
+          "loss": 1.011500358581543,
+          "encoder_grad_norm": 0.265871524810791,
+          "full": true,
+          "ratio": 1.4388457536697388
+        },
+        {
+          "step": 109,
+          "loss": 1.039953589439392,
+          "encoder_grad_norm": 0.30908989906311035,
+          "full": true,
+          "ratio": 1.464796543121338
+        },
+        {
+          "step": 110,
+          "loss": 1.0726898908615112,
+          "encoder_grad_norm": 0.2635859251022339,
+          "full": true,
+          "ratio": 1.1499403715133667
+        },
+        {
+          "step": 111,
+          "loss": 1.024245023727417,
+          "encoder_grad_norm": 0.2868204116821289,
+          "full": true,
+          "ratio": 1.731574535369873
+        },
+        {
+          "step": 112,
+          "loss": 1.028007984161377,
+          "encoder_grad_norm": 0.2997339367866516,
+          "full": true,
+          "ratio": 1.3170933723449707
+        },
+        {
+          "step": 113,
+          "loss": 1.0293529033660889,
+          "encoder_grad_norm": 0.4142609238624573,
+          "full": true,
+          "ratio": 1.8826993703842163
+        },
+        {
+          "step": 114,
+          "loss": 0.9538553357124329,
+          "encoder_grad_norm": 0.24281905591487885,
+          "full": true,
+          "ratio": 1.9031206369400024
+        },
+        {
+          "step": 115,
+          "loss": 1.0202659368515015,
+          "encoder_grad_norm": 0.2740294933319092,
+          "full": true,
+          "ratio": 1.2347618341445923
+        },
+        {
+          "step": 116,
+          "loss": 1.0309871435165405,
+          "encoder_grad_norm": 0.2685708701610565,
+          "full": true,
+          "ratio": 1.669296145439148
+        },
+        {
+          "step": 117,
+          "loss": 1.0063515901565552,
+          "encoder_grad_norm": 0.29762327671051025,
+          "full": true,
+          "ratio": 1.3756788969039917
+        },
+        {
+          "step": 118,
+          "loss": 1.0585858821868896,
+          "encoder_grad_norm": 0.25640764832496643,
+          "full": true,
+          "ratio": 1.3294353485107422
+        },
+        {
+          "step": 119,
+          "loss": 1.0832347869873047,
+          "encoder_grad_norm": 0.21848855912685394,
+          "full": true,
+          "ratio": 0.9018865823745728
+        },
+        {
+          "step": 120,
+          "loss": 1.0084381103515625,
+          "encoder_grad_norm": 0.21020713448524475,
+          "full": true,
+          "ratio": 1.1225777864456177
+        },
+        {
+          "step": 121,
+          "loss": 1.0754666328430176,
+          "encoder_grad_norm": 0.3231358826160431,
+          "full": true,
+          "ratio": 1.7307629585266113
+        },
+        {
+          "step": 122,
+          "loss": 0.9909968376159668,
+          "encoder_grad_norm": 0.22932754456996918,
+          "full": true,
+          "ratio": 1.4315358400344849
+        },
+        {
+          "step": 123,
+          "loss": 1.0110596418380737,
+          "encoder_grad_norm": 0.19261519610881805,
+          "full": true,
+          "ratio": 1.0975186824798584
+        },
+        {
+          "step": 124,
+          "loss": 1.0188425779342651,
+          "encoder_grad_norm": 0.21020632982254028,
+          "full": true,
+          "ratio": 1.2924541234970093
+        },
+        {
+          "step": 125,
+          "loss": 1.0245368480682373,
+          "encoder_grad_norm": 0.14087332785129547,
+          "full": true,
+          "ratio": 1.0153229236602783
+        },
+        {
+          "step": 126,
+          "loss": 1.035066843032837,
+          "encoder_grad_norm": 0.1992785483598709,
+          "full": true,
+          "ratio": 1.0514739751815796
+        },
+        {
+          "step": 127,
+          "loss": 0.975294291973114,
+          "encoder_grad_norm": 0.12799766659736633,
+          "full": true,
+          "ratio": 1.119760513305664
+        },
+        {
+          "step": 128,
+          "loss": 1.0016461610794067,
+          "encoder_grad_norm": 0.18101295828819275,
+          "full": true,
+          "ratio": 1.6550639867782593
+        },
+        {
+          "step": 129,
+          "loss": 1.0111548900604248,
+          "encoder_grad_norm": 0.1671587973833084,
+          "full": true,
+          "ratio": 1.1516306400299072
+        },
+        {
+          "step": 130,
+          "loss": 1.0099108219146729,
+          "encoder_grad_norm": 0.18236738443374634,
+          "full": true,
+          "ratio": 1.4572125673294067
+        },
+        {
+          "step": 131,
+          "loss": 1.0282477140426636,
+          "encoder_grad_norm": 0.1574644148349762,
+          "full": true,
+          "ratio": 1.3642059564590454
+        },
+        {
+          "step": 132,
+          "loss": 1.0422332286834717,
+          "encoder_grad_norm": 0.17540627717971802,
+          "full": true,
+          "ratio": 1.4635882377624512
+        },
+        {
+          "step": 133,
+          "loss": 1.0143041610717773,
+          "encoder_grad_norm": 0.17633230984210968,
+          "full": true,
+          "ratio": 1.414717435836792
+        },
+        {
+          "step": 134,
+          "loss": 1.0224270820617676,
+          "encoder_grad_norm": 0.2154213786125183,
+          "full": true,
+          "ratio": 1.409749984741211
+        },
+        {
+          "step": 135,
+          "loss": 0.9973981380462646,
+          "encoder_grad_norm": 0.16358035802841187,
+          "full": true,
+          "ratio": 1.729785680770874
+        },
+        {
+          "step": 136,
+          "loss": 1.0036089420318604,
+          "encoder_grad_norm": 0.14555643498897552,
+          "full": true,
+          "ratio": 1.1817736625671387
+        },
+        {
+          "step": 137,
+          "loss": 1.0127265453338623,
+          "encoder_grad_norm": 0.1329774111509323,
+          "full": true,
+          "ratio": 1.229929804801941
+        },
+        {
+          "step": 138,
+          "loss": 1.0063176155090332,
+          "encoder_grad_norm": 0.16493861377239227,
+          "full": true,
+          "ratio": 1.786871314048767
+        },
+        {
+          "step": 139,
+          "loss": 1.0278680324554443,
+          "encoder_grad_norm": 0.1306997686624527,
+          "full": true,
+          "ratio": 1.0769211053848267
+        },
+        {
+          "step": 140,
+          "loss": 0.9996492266654968,
+          "encoder_grad_norm": 0.15007241070270538,
+          "full": true,
+          "ratio": 1.6530344486236572
+        },
+        {
+          "step": 141,
+          "loss": 1.0071158409118652,
+          "encoder_grad_norm": 0.15137946605682373,
+          "full": true,
+          "ratio": 0.9952660202980042
+        },
+        {
+          "step": 142,
+          "loss": 0.9916630983352661,
+          "encoder_grad_norm": 0.1599275767803192,
+          "full": true,
+          "ratio": 1.3013033866882324
+        },
+        {
+          "step": 143,
+          "loss": 1.0160683393478394,
+          "encoder_grad_norm": 0.1376325786113739,
+          "full": true,
+          "ratio": 1.4495561122894287
+        },
+        {
+          "step": 144,
+          "loss": 1.0312998294830322,
+          "encoder_grad_norm": 0.16770832240581512,
+          "full": true,
+          "ratio": 1.5491873025894165
+        },
+        {
+          "step": 145,
+          "loss": 0.995970606803894,
+          "encoder_grad_norm": 0.21792387962341309,
+          "full": true,
+          "ratio": 2.146991491317749
+        },
+        {
+          "step": 146,
+          "loss": 0.9999799728393555,
+          "encoder_grad_norm": 0.1320231705904007,
+          "full": true,
+          "ratio": 1.3495408296585083
+        },
+        {
+          "step": 147,
+          "loss": 1.0022163391113281,
+          "encoder_grad_norm": 0.14347146451473236,
+          "full": true,
+          "ratio": 1.2617311477661133
+        },
+        {
+          "step": 148,
+          "loss": 1.004984736442566,
+          "encoder_grad_norm": 0.14226508140563965,
+          "full": true,
+          "ratio": 1.5193836688995361
+        },
+        {
+          "step": 149,
+          "loss": 1.0363173484802246,
+          "encoder_grad_norm": 0.16172342002391815,
+          "full": true,
+          "ratio": 1.394579529762268
+        },
+        {
+          "step": 150,
+          "loss": 1.0177141427993774,
+          "encoder_grad_norm": 0.13278789818286896,
+          "full": true,
+          "ratio": 1.3548732995986938
+        },
+        {
+          "step": 151,
+          "loss": 1.0115442276000977,
+          "encoder_grad_norm": 0.16182193160057068,
+          "full": true,
+          "ratio": 1.5461994409561157
+        },
+        {
+          "step": 152,
+          "loss": 0.9727174043655396,
+          "encoder_grad_norm": 0.15726904571056366,
+          "full": true,
+          "ratio": 1.6000295877456665
+        },
+        {
+          "step": 153,
+          "loss": 1.0055049657821655,
+          "encoder_grad_norm": 0.17628519237041473,
+          "full": true,
+          "ratio": 1.5408470630645752
+        },
+        {
+          "step": 154,
+          "loss": 0.9723857045173645,
+          "encoder_grad_norm": 0.16877999901771545,
+          "full": true,
+          "ratio": 1.5906686782836914
+        },
+        {
+          "step": 155,
+          "loss": 1.0138120651245117,
+          "encoder_grad_norm": 0.22323332726955414,
+          "full": true,
+          "ratio": 1.666532039642334
+        },
+        {
+          "step": 156,
+          "loss": 1.0359656810760498,
+          "encoder_grad_norm": 0.19986778497695923,
+          "full": true,
+          "ratio": 1.5870344638824463
+        },
+        {
+          "step": 157,
+          "loss": 1.0196990966796875,
+          "encoder_grad_norm": 0.12992827594280243,
+          "full": true,
+          "ratio": 0.9717257022857666
+        },
+        {
+          "step": 158,
+          "loss": 0.996807336807251,
+          "encoder_grad_norm": 0.13329994678497314,
+          "full": true,
+          "ratio": 1.3149219751358032
+        },
+        {
+          "step": 159,
+          "loss": 0.9958177804946899,
+          "encoder_grad_norm": 0.1430383324623108,
+          "full": true,
+          "ratio": 1.2201685905456543
+        },
+        {
+          "step": 160,
+          "loss": 0.9965669512748718,
+          "encoder_grad_norm": 0.19301120936870575,
+          "full": true,
+          "ratio": 1.7594709396362305
+        },
+        {
+          "step": 161,
+          "loss": 1.0158400535583496,
+          "encoder_grad_norm": 0.14303576946258545,
+          "full": true,
+          "ratio": 1.4141252040863037
+        },
+        {
+          "step": 162,
+          "loss": 1.0139436721801758,
+          "encoder_grad_norm": 0.1823357343673706,
+          "full": true,
+          "ratio": 1.558854103088379
+        },
+        {
+          "step": 163,
+          "loss": 1.0237910747528076,
+          "encoder_grad_norm": 0.223206028342247,
+          "full": true,
+          "ratio": 1.6275966167449951
+        },
+        {
+          "step": 164,
+          "loss": 1.0159006118774414,
+          "encoder_grad_norm": 0.13937094807624817,
+          "full": true,
+          "ratio": 1.4835011959075928
+        },
+        {
+          "step": 165,
+          "loss": 1.0125657320022583,
+          "encoder_grad_norm": 0.17572201788425446,
+          "full": true,
+          "ratio": 1.1974751949310303
+        },
+        {
+          "step": 166,
+          "loss": 0.9942141175270081,
+          "encoder_grad_norm": 0.17148242890834808,
+          "full": true,
+          "ratio": 1.291837453842163
+        },
+        {
+          "step": 167,
+          "loss": 1.0276895761489868,
+          "encoder_grad_norm": 0.1477830857038498,
+          "full": true,
+          "ratio": 1.1797070503234863
+        },
+        {
+          "step": 168,
+          "loss": 1.0348509550094604,
+          "encoder_grad_norm": 0.16571316123008728,
+          "full": true,
+          "ratio": 1.269606113433838
+        },
+        {
+          "step": 169,
+          "loss": 0.9728562831878662,
+          "encoder_grad_norm": 0.15510089695453644,
+          "full": true,
+          "ratio": 1.3974720239639282
+        },
+        {
+          "step": 170,
+          "loss": 1.0326731204986572,
+          "encoder_grad_norm": 0.2373269945383072,
+          "full": true,
+          "ratio": 1.904845952987671
+        },
+        {
+          "step": 171,
+          "loss": 0.9998555183410645,
+          "encoder_grad_norm": 0.1716156303882599,
+          "full": true,
+          "ratio": 1.2247929573059082
+        },
+        {
+          "step": 172,
+          "loss": 1.0277835130691528,
+          "encoder_grad_norm": 0.1740354746580124,
+          "full": true,
+          "ratio": 1.3759651184082031
+        },
+        {
+          "step": 173,
+          "loss": 1.0000340938568115,
+          "encoder_grad_norm": 0.15345650911331177,
+          "full": true,
+          "ratio": 1.442991018295288
+        },
+        {
+          "step": 174,
+          "loss": 1.0173457860946655,
+          "encoder_grad_norm": 0.16733229160308838,
+          "full": true,
+          "ratio": 1.4389928579330444
+        },
+        {
+          "step": 175,
+          "loss": 1.0262587070465088,
+          "encoder_grad_norm": 0.1627787947654724,
+          "full": true,
+          "ratio": 1.6514625549316406
+        },
+        {
+          "step": 176,
+          "loss": 1.023956060409546,
+          "encoder_grad_norm": 0.15574219822883606,
+          "full": true,
+          "ratio": 1.1600240468978882
+        },
+        {
+          "step": 177,
+          "loss": 1.038251519203186,
+          "encoder_grad_norm": 0.2185734659433365,
+          "full": true,
+          "ratio": 1.7547953128814697
+        },
+        {
+          "step": 178,
+          "loss": 0.9732127785682678,
+          "encoder_grad_norm": 0.13280001282691956,
+          "full": true,
+          "ratio": 1.255270004272461
+        },
+        {
+          "step": 179,
+          "loss": 1.0367294549942017,
+          "encoder_grad_norm": 0.17688649892807007,
+          "full": true,
+          "ratio": 1.5454078912734985
+        },
+        {
+          "step": 180,
+          "loss": 0.999354898929596,
+          "encoder_grad_norm": 0.15607750415802002,
+          "full": true,
+          "ratio": 1.6875505447387695
+        },
+        {
+          "step": 181,
+          "loss": 0.9782336950302124,
+          "encoder_grad_norm": 0.15759581327438354,
+          "full": true,
+          "ratio": 1.2459295988082886
+        },
+        {
+          "step": 182,
+          "loss": 1.0084432363510132,
+          "encoder_grad_norm": 0.1464068740606308,
+          "full": true,
+          "ratio": 1.189171314239502
+        },
+        {
+          "step": 183,
+          "loss": 0.9945161938667297,
+          "encoder_grad_norm": 0.1668904572725296,
+          "full": true,
+          "ratio": 1.6214971542358398
+        },
+        {
+          "step": 184,
+          "loss": 1.0046331882476807,
+          "encoder_grad_norm": 0.18803365528583527,
+          "full": true,
+          "ratio": 1.6624130010604858
+        },
+        {
+          "step": 185,
+          "loss": 1.0054768323898315,
+          "encoder_grad_norm": 0.15617983043193817,
+          "full": true,
+          "ratio": 1.7259892225265503
+        },
+        {
+          "step": 186,
+          "loss": 1.0187771320343018,
+          "encoder_grad_norm": 0.12264355272054672,
+          "full": true,
+          "ratio": 0.9387032389640808
+        },
+        {
+          "step": 187,
+          "loss": 0.9903862476348877,
+          "encoder_grad_norm": 0.13857686519622803,
+          "full": true,
+          "ratio": 1.398433804512024
+        },
+        {
+          "step": 188,
+          "loss": 0.9787712097167969,
+          "encoder_grad_norm": 0.18784157931804657,
+          "full": true,
+          "ratio": 1.9009385108947754
+        },
+        {
+          "step": 189,
+          "loss": 0.9885271787643433,
+          "encoder_grad_norm": 0.14527194201946259,
+          "full": true,
+          "ratio": 1.2859231233596802
+        },
+        {
+          "step": 190,
+          "loss": 1.0030996799468994,
+          "encoder_grad_norm": 0.16499494016170502,
+          "full": true,
+          "ratio": 1.3799302577972412
+        },
+        {
+          "step": 191,
+          "loss": 0.9937443733215332,
+          "encoder_grad_norm": 0.16399931907653809,
+          "full": true,
+          "ratio": 1.3602534532546997
+        }
+      ],
+      "state_sha256": "125bf395fc0e1d163ddb36517d35074c5ebc6b2a9c8c3d1d832b74c646af285c",
+      "full_before": 0,
+      "full_after": 128
+    },
+    {
+      "method": "ordinary",
+      "seconds": 1.0237606969894841,
+      "start": {
+        "loss": 1.7878902909274075e-06,
+        "bit_accuracy": 1.0
+      },
+      "untrained_shift": {
+        "loss": 1.1272592693567276,
+        "bit_accuracy": 0.5224609375
+      },
+      "final": {
+        "loss": 1.0011728331446648,
+        "bit_accuracy": 0.5166015625
+      },
+      "original_regime_final": {
+        "loss": 0.9840891882777214,
+        "bit_accuracy": 0.55078125
+      },
+      "records": [
+        {
+          "step": 0,
+          "loss": 1.3261270623843302e-06,
+          "encoder_grad_norm": 2.03276958927745e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 1,
+          "loss": 0.0025448710657656193,
+          "encoder_grad_norm": 0.0001167673253803514,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 2,
+          "loss": 0.00014961473061703146,
+          "encoder_grad_norm": 3.189823110005818e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 3,
+          "loss": 0.00023557720123790205,
+          "encoder_grad_norm": 3.781172199524008e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 4,
+          "loss": 0.0009518092265352607,
+          "encoder_grad_norm": 9.124570351559669e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 5,
+          "loss": 0.0004529591533355415,
+          "encoder_grad_norm": 3.820255005848594e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 6,
+          "loss": 0.0017361727077513933,
+          "encoder_grad_norm": 9.103093907469884e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 7,
+          "loss": 0.0008882717229425907,
+          "encoder_grad_norm": 4.222472489345819e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 8,
+          "loss": 0.0005560629069805145,
+          "encoder_grad_norm": 6.327045412035659e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 9,
+          "loss": 0.00026570208137854934,
+          "encoder_grad_norm": 1.6620871974737383e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 10,
+          "loss": 0.00020688812946900725,
+          "encoder_grad_norm": 3.682594979181886e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 11,
+          "loss": 0.0003874535032082349,
+          "encoder_grad_norm": 9.465529001317918e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 12,
+          "loss": 0.00043343048309907317,
+          "encoder_grad_norm": 9.021871665026993e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 13,
+          "loss": 0.000478625122923404,
+          "encoder_grad_norm": 3.7655288906535134e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 14,
+          "loss": 0.0004411175032146275,
+          "encoder_grad_norm": 7.617342635057867e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 15,
+          "loss": 0.0002980506105814129,
+          "encoder_grad_norm": 3.955552529077977e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 16,
+          "loss": 0.00018474520766176283,
+          "encoder_grad_norm": 2.032738302659709e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 17,
+          "loss": 0.00027014268562197685,
+          "encoder_grad_norm": 7.660918345209211e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 18,
+          "loss": 0.00020919572853017598,
+          "encoder_grad_norm": 0.001520167221315205,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 19,
+          "loss": 0.00016152334865182638,
+          "encoder_grad_norm": 4.930825889459811e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 20,
+          "loss": 0.0002700338955037296,
+          "encoder_grad_norm": 7.30372776160948e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 21,
+          "loss": 0.00021909971837885678,
+          "encoder_grad_norm": 0.0001537409843876958,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 22,
+          "loss": 0.00020300449978094548,
+          "encoder_grad_norm": 1.627456549613271e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 23,
+          "loss": 0.00022521940991282463,
+          "encoder_grad_norm": 0.000306030415231362,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 24,
+          "loss": 0.00017565657617524266,
+          "encoder_grad_norm": 6.693173781968653e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 25,
+          "loss": 0.00012104820780223235,
+          "encoder_grad_norm": 2.370135007367935e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 26,
+          "loss": 0.0001340528397122398,
+          "encoder_grad_norm": 6.995239527896047e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 27,
+          "loss": 0.00011492089834064245,
+          "encoder_grad_norm": 1.3586006389232352e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 28,
+          "loss": 8.887727744877338e-05,
+          "encoder_grad_norm": 5.4719639592804015e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 29,
+          "loss": 7.116860069800168e-05,
+          "encoder_grad_norm": 1.7200783986481838e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 30,
+          "loss": 7.083764648996294e-05,
+          "encoder_grad_norm": 4.259581692167558e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 31,
+          "loss": 7.211612683022395e-05,
+          "encoder_grad_norm": 2.644042433530558e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 32,
+          "loss": 7.349258521571755e-05,
+          "encoder_grad_norm": 0.00010060265776701272,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 33,
+          "loss": 6.586241943296045e-05,
+          "encoder_grad_norm": 1.3799924090562854e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 34,
+          "loss": 7.110503065632656e-05,
+          "encoder_grad_norm": 5.550149944610894e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 35,
+          "loss": 7.014920993242413e-05,
+          "encoder_grad_norm": 0.00045326625695452094,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 36,
+          "loss": 4.280653229216114e-05,
+          "encoder_grad_norm": 3.831009235000238e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 37,
+          "loss": 3.8973237678874284e-05,
+          "encoder_grad_norm": 3.759303581318818e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 38,
+          "loss": 4.1658597183413804e-05,
+          "encoder_grad_norm": 0.00020673756080213934,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 39,
+          "loss": 7.82807037467137e-05,
+          "encoder_grad_norm": 0.0004143811238463968,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 40,
+          "loss": 5.8682217058958486e-05,
+          "encoder_grad_norm": 0.00013285686145536602,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 41,
+          "loss": 5.299739132169634e-05,
+          "encoder_grad_norm": 0.00029091633041389287,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 42,
+          "loss": 4.434611037140712e-05,
+          "encoder_grad_norm": 8.283071110781748e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 43,
+          "loss": 4.381503822514787e-05,
+          "encoder_grad_norm": 1.657476786931511e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 44,
+          "loss": 2.89007875835523e-05,
+          "encoder_grad_norm": 8.007472388271708e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 45,
+          "loss": 2.056969969999045e-05,
+          "encoder_grad_norm": 1.254922153748339e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 46,
+          "loss": 2.952941576950252e-05,
+          "encoder_grad_norm": 1.1193268619535957e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 47,
+          "loss": 3.3370852179359645e-05,
+          "encoder_grad_norm": 4.0520462789572775e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 48,
+          "loss": 3.4821860026568174e-05,
+          "encoder_grad_norm": 1.1976342648267746e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 49,
+          "loss": 3.0224764486774802e-05,
+          "encoder_grad_norm": 7.075079338392243e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 50,
+          "loss": 1.9290990167064592e-05,
+          "encoder_grad_norm": 9.971157851396129e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 51,
+          "loss": 2.2492604330182076e-05,
+          "encoder_grad_norm": 2.2714524675393477e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 52,
+          "loss": 2.0136219973210245e-05,
+          "encoder_grad_norm": 5.630617124552373e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 53,
+          "loss": 1.5114010238903575e-05,
+          "encoder_grad_norm": 1.4415907571674325e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 54,
+          "loss": 2.2035623260308057e-05,
+          "encoder_grad_norm": 3.481117892079055e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 55,
+          "loss": 1.44901759995264e-05,
+          "encoder_grad_norm": 1.0160392776015215e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 56,
+          "loss": 2.2089428966864944e-05,
+          "encoder_grad_norm": 7.324562830035575e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 57,
+          "loss": 2.1365915017668158e-05,
+          "encoder_grad_norm": 8.798980161373038e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 58,
+          "loss": 1.70387102116365e-05,
+          "encoder_grad_norm": 5.7449356972938403e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 59,
+          "loss": 2.580608634161763e-05,
+          "encoder_grad_norm": 1.2976011021237355e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 60,
+          "loss": 1.4817194823990576e-05,
+          "encoder_grad_norm": 7.503022061428055e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 61,
+          "loss": 1.2319439520069864e-05,
+          "encoder_grad_norm": 1.2588720892381389e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 62,
+          "loss": 1.5317558791139163e-05,
+          "encoder_grad_norm": 9.395477536600083e-05,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 63,
+          "loss": 1.8295071640750393e-05,
+          "encoder_grad_norm": 5.3520525398198515e-06,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 64,
+          "loss": 1.3297730684280396,
+          "encoder_grad_norm": 1.1467589139938354,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 65,
+          "loss": 1.097827434539795,
+          "encoder_grad_norm": 0.8480958342552185,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 66,
+          "loss": 1.2839429378509521,
+          "encoder_grad_norm": 1.1010429859161377,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 67,
+          "loss": 1.3101027011871338,
+          "encoder_grad_norm": 1.3276423215866089,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 68,
+          "loss": 1.2580981254577637,
+          "encoder_grad_norm": 1.0264180898666382,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 69,
+          "loss": 1.2297050952911377,
+          "encoder_grad_norm": 0.9029428958892822,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 70,
+          "loss": 1.218841791152954,
+          "encoder_grad_norm": 0.8522831797599792,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 71,
+          "loss": 1.1861512660980225,
+          "encoder_grad_norm": 0.7461544275283813,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 72,
+          "loss": 1.2212471961975098,
+          "encoder_grad_norm": 1.0534605979919434,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 73,
+          "loss": 1.1641793251037598,
+          "encoder_grad_norm": 0.8314194083213806,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 74,
+          "loss": 1.1620763540267944,
+          "encoder_grad_norm": 0.7235100865364075,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 75,
+          "loss": 1.2283216714859009,
+          "encoder_grad_norm": 0.7719748020172119,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 76,
+          "loss": 1.1731195449829102,
+          "encoder_grad_norm": 0.5621315240859985,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 77,
+          "loss": 1.2495954036712646,
+          "encoder_grad_norm": 0.8246027827262878,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 78,
+          "loss": 1.2190022468566895,
+          "encoder_grad_norm": 0.7960394620895386,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 79,
+          "loss": 1.1168090105056763,
+          "encoder_grad_norm": 0.6189183592796326,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 80,
+          "loss": 1.145296573638916,
+          "encoder_grad_norm": 0.6418595910072327,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 81,
+          "loss": 1.068871259689331,
+          "encoder_grad_norm": 0.7146297693252563,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 82,
+          "loss": 0.9662201404571533,
+          "encoder_grad_norm": 0.5381225943565369,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 83,
+          "loss": 1.0224264860153198,
+          "encoder_grad_norm": 0.5693215727806091,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 84,
+          "loss": 1.0185539722442627,
+          "encoder_grad_norm": 0.4804343581199646,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 85,
+          "loss": 1.0184576511383057,
+          "encoder_grad_norm": 0.5586711168289185,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 86,
+          "loss": 1.080902338027954,
+          "encoder_grad_norm": 0.586958110332489,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 87,
+          "loss": 1.1332800388336182,
+          "encoder_grad_norm": 0.7443682551383972,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 88,
+          "loss": 1.082900047302246,
+          "encoder_grad_norm": 0.44649937748908997,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 89,
+          "loss": 1.1546958684921265,
+          "encoder_grad_norm": 0.6407248973846436,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 90,
+          "loss": 1.0138938426971436,
+          "encoder_grad_norm": 0.42180758714675903,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 91,
+          "loss": 1.0264976024627686,
+          "encoder_grad_norm": 0.37905311584472656,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 92,
+          "loss": 1.0891737937927246,
+          "encoder_grad_norm": 0.5324468016624451,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 93,
+          "loss": 1.0667717456817627,
+          "encoder_grad_norm": 0.47931739687919617,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 94,
+          "loss": 1.1049511432647705,
+          "encoder_grad_norm": 0.47550755739212036,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 95,
+          "loss": 1.008025884628296,
+          "encoder_grad_norm": 0.37137216329574585,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 96,
+          "loss": 1.1079586744308472,
+          "encoder_grad_norm": 0.3963303864002228,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 97,
+          "loss": 1.0840891599655151,
+          "encoder_grad_norm": 0.5311781764030457,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 98,
+          "loss": 1.0528557300567627,
+          "encoder_grad_norm": 0.3945247530937195,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 99,
+          "loss": 1.0383281707763672,
+          "encoder_grad_norm": 0.363542765378952,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 100,
+          "loss": 1.062753677368164,
+          "encoder_grad_norm": 0.45758533477783203,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 101,
+          "loss": 1.0826292037963867,
+          "encoder_grad_norm": 0.45817238092422485,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 102,
+          "loss": 1.135465145111084,
+          "encoder_grad_norm": 0.36153140664100647,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 103,
+          "loss": 1.000716209411621,
+          "encoder_grad_norm": 0.2839237451553345,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 104,
+          "loss": 1.0559865236282349,
+          "encoder_grad_norm": 0.33754482865333557,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 105,
+          "loss": 1.016566276550293,
+          "encoder_grad_norm": 0.27279379963874817,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 106,
+          "loss": 1.015058994293213,
+          "encoder_grad_norm": 0.25184956192970276,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 107,
+          "loss": 1.1367921829223633,
+          "encoder_grad_norm": 0.26266738772392273,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 108,
+          "loss": 1.0097154378890991,
+          "encoder_grad_norm": 0.2582141160964966,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 109,
+          "loss": 1.0342495441436768,
+          "encoder_grad_norm": 0.26939356327056885,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 110,
+          "loss": 1.052881121635437,
+          "encoder_grad_norm": 0.3605385422706604,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 111,
+          "loss": 0.9919965863227844,
+          "encoder_grad_norm": 0.19443297386169434,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 112,
+          "loss": 1.0482518672943115,
+          "encoder_grad_norm": 0.25958582758903503,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 113,
+          "loss": 1.0184307098388672,
+          "encoder_grad_norm": 0.2482829988002777,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 114,
+          "loss": 1.0058984756469727,
+          "encoder_grad_norm": 0.21102741360664368,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 115,
+          "loss": 1.060429573059082,
+          "encoder_grad_norm": 0.27931609749794006,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 116,
+          "loss": 1.043165922164917,
+          "encoder_grad_norm": 0.29191508889198303,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 117,
+          "loss": 1.0039626359939575,
+          "encoder_grad_norm": 0.25107190012931824,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 118,
+          "loss": 0.9893988370895386,
+          "encoder_grad_norm": 0.2637821137905121,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 119,
+          "loss": 1.0259943008422852,
+          "encoder_grad_norm": 0.18331211805343628,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 120,
+          "loss": 0.9863502383232117,
+          "encoder_grad_norm": 0.1829213947057724,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 121,
+          "loss": 1.032698154449463,
+          "encoder_grad_norm": 0.21278755366802216,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 122,
+          "loss": 1.013877034187317,
+          "encoder_grad_norm": 0.2014656364917755,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 123,
+          "loss": 1.0426506996154785,
+          "encoder_grad_norm": 0.1552760899066925,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 124,
+          "loss": 0.9943531155586243,
+          "encoder_grad_norm": 0.1930391937494278,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 125,
+          "loss": 1.0327575206756592,
+          "encoder_grad_norm": 0.22448432445526123,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 126,
+          "loss": 1.0386090278625488,
+          "encoder_grad_norm": 0.19474440813064575,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 127,
+          "loss": 0.994755744934082,
+          "encoder_grad_norm": 0.1503344029188156,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 128,
+          "loss": 0.9623492360115051,
+          "encoder_grad_norm": 0.17196881771087646,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 129,
+          "loss": 1.021586537361145,
+          "encoder_grad_norm": 0.17508143186569214,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 130,
+          "loss": 1.0107632875442505,
+          "encoder_grad_norm": 0.18005946278572083,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 131,
+          "loss": 1.017787218093872,
+          "encoder_grad_norm": 0.1512037068605423,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 132,
+          "loss": 1.0208423137664795,
+          "encoder_grad_norm": 0.13238070905208588,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 133,
+          "loss": 1.0328176021575928,
+          "encoder_grad_norm": 0.17174610495567322,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 134,
+          "loss": 1.026759386062622,
+          "encoder_grad_norm": 0.20248180627822876,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 135,
+          "loss": 1.0312901735305786,
+          "encoder_grad_norm": 0.1898866444826126,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 136,
+          "loss": 1.019113540649414,
+          "encoder_grad_norm": 0.13316957652568817,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 137,
+          "loss": 1.0545706748962402,
+          "encoder_grad_norm": 0.16800294816493988,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 138,
+          "loss": 1.0036964416503906,
+          "encoder_grad_norm": 0.1601223200559616,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 139,
+          "loss": 1.0284178256988525,
+          "encoder_grad_norm": 0.156882181763649,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 140,
+          "loss": 0.991305947303772,
+          "encoder_grad_norm": 0.15718907117843628,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 141,
+          "loss": 1.011976718902588,
+          "encoder_grad_norm": 0.148316890001297,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 142,
+          "loss": 0.9937955141067505,
+          "encoder_grad_norm": 0.1375618726015091,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 143,
+          "loss": 1.019031047821045,
+          "encoder_grad_norm": 0.14818096160888672,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 144,
+          "loss": 1.0024875402450562,
+          "encoder_grad_norm": 0.16023428738117218,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 145,
+          "loss": 0.9999061226844788,
+          "encoder_grad_norm": 0.14927184581756592,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 146,
+          "loss": 0.9961381554603577,
+          "encoder_grad_norm": 0.12210748344659805,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 147,
+          "loss": 1.0125815868377686,
+          "encoder_grad_norm": 0.18803472816944122,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 148,
+          "loss": 1.0209269523620605,
+          "encoder_grad_norm": 0.1583186537027359,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 149,
+          "loss": 0.976658046245575,
+          "encoder_grad_norm": 0.15965820848941803,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 150,
+          "loss": 1.0142004489898682,
+          "encoder_grad_norm": 0.12756168842315674,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 151,
+          "loss": 0.9977521300315857,
+          "encoder_grad_norm": 0.16782592236995697,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 152,
+          "loss": 1.0171146392822266,
+          "encoder_grad_norm": 0.12986025214195251,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 153,
+          "loss": 0.9995478391647339,
+          "encoder_grad_norm": 0.14240433275699615,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 154,
+          "loss": 1.0142419338226318,
+          "encoder_grad_norm": 0.14550745487213135,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 155,
+          "loss": 1.0438392162322998,
+          "encoder_grad_norm": 0.19846907258033752,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 156,
+          "loss": 1.0130492448806763,
+          "encoder_grad_norm": 0.17251883447170258,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 157,
+          "loss": 1.0117781162261963,
+          "encoder_grad_norm": 0.16205757856369019,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 158,
+          "loss": 1.0358998775482178,
+          "encoder_grad_norm": 0.16379179060459137,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 159,
+          "loss": 1.0024713277816772,
+          "encoder_grad_norm": 0.12801748514175415,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 160,
+          "loss": 0.9736878871917725,
+          "encoder_grad_norm": 0.14487023651599884,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 161,
+          "loss": 1.0095809698104858,
+          "encoder_grad_norm": 0.23814719915390015,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 162,
+          "loss": 1.0139389038085938,
+          "encoder_grad_norm": 0.15825794637203217,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 163,
+          "loss": 1.031650424003601,
+          "encoder_grad_norm": 0.18131786584854126,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 164,
+          "loss": 1.0181303024291992,
+          "encoder_grad_norm": 0.1108546331524849,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 165,
+          "loss": 1.0024117231369019,
+          "encoder_grad_norm": 0.12956997752189636,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 166,
+          "loss": 0.9757475256919861,
+          "encoder_grad_norm": 0.17705366015434265,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 167,
+          "loss": 1.0134317874908447,
+          "encoder_grad_norm": 0.14033399522304535,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 168,
+          "loss": 1.0154528617858887,
+          "encoder_grad_norm": 0.20023703575134277,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 169,
+          "loss": 1.004726767539978,
+          "encoder_grad_norm": 0.1314496546983719,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 170,
+          "loss": 1.0078765153884888,
+          "encoder_grad_norm": 0.1485297530889511,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 171,
+          "loss": 1.0191437005996704,
+          "encoder_grad_norm": 0.08159349113702774,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 172,
+          "loss": 1.0245795249938965,
+          "encoder_grad_norm": 0.18059681355953217,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 173,
+          "loss": 1.0192480087280273,
+          "encoder_grad_norm": 0.12948769330978394,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 174,
+          "loss": 0.9928301572799683,
+          "encoder_grad_norm": 0.13597014546394348,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 175,
+          "loss": 0.9983131885528564,
+          "encoder_grad_norm": 0.1274857372045517,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 176,
+          "loss": 1.0179452896118164,
+          "encoder_grad_norm": 0.12892451882362366,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 177,
+          "loss": 1.003523349761963,
+          "encoder_grad_norm": 0.13644306361675262,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 178,
+          "loss": 0.9841932058334351,
+          "encoder_grad_norm": 0.11625975370407104,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 179,
+          "loss": 1.0178334712982178,
+          "encoder_grad_norm": 0.18293826282024384,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 180,
+          "loss": 0.9902560710906982,
+          "encoder_grad_norm": 0.1590256243944168,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 181,
+          "loss": 0.9832832217216492,
+          "encoder_grad_norm": 0.1955193132162094,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 182,
+          "loss": 1.0162732601165771,
+          "encoder_grad_norm": 0.140799880027771,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 183,
+          "loss": 1.0229041576385498,
+          "encoder_grad_norm": 0.16709308326244354,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 184,
+          "loss": 0.9979373216629028,
+          "encoder_grad_norm": 0.15007664263248444,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 185,
+          "loss": 0.9880229234695435,
+          "encoder_grad_norm": 0.18764299154281616,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 186,
+          "loss": 0.9919717311859131,
+          "encoder_grad_norm": 0.13925005495548248,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 187,
+          "loss": 0.9844365119934082,
+          "encoder_grad_norm": 0.1991264522075653,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 188,
+          "loss": 1.0114226341247559,
+          "encoder_grad_norm": 0.17424120008945465,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 189,
+          "loss": 1.0187915563583374,
+          "encoder_grad_norm": 0.147968128323555,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 190,
+          "loss": 1.0374468564987183,
+          "encoder_grad_norm": 0.20194460451602936,
+          "full": true,
+          "ratio": null
+        },
+        {
+          "step": 191,
+          "loss": 1.0250904560089111,
+          "encoder_grad_norm": 0.147854745388031,
+          "full": true,
+          "ratio": null
+        }
+      ],
+      "state_sha256": "d8fc5ab3ba77d819abc4629ddce764df23228bced77ed994c75473b75abedda2",
+      "full_before": 64,
+      "full_after": 128
+    }
+  ],
+  "boundary": "Controlled random associative retrieval, fixed QKV projection, trainable upstream query encoder and value readout, last-token attention only. Known identity relationship then hidden signed permutation; synthetic positive-control task, not natural-language retrieval. No model or threshold selection on evaluation."
+}
