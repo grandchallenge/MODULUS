@@ -1,0 +1,98 @@
+{
+  "experiment": "RCT-014",
+  "base": "c59b56de1d2b6f7a8b70db94c5ba3cfac5e38f05",
+  "files": [
+    {
+      "file": "evidence014/parameter-effective-seed0.json",
+      "sha256": "746ffd19183e5bbad44c79d54d502b069f588bf5fe33a35cd9c18c0b9abcf7ad",
+      "capture_id": "98e0534a97a8440c8684a472e3b68818",
+      "receipt_sha256": "5226636a14a04cdf6882fcb849c4d4125437ba0ff10981dca4f0dfb925a79f66",
+      "executed_commit": "fe77b2851212ca26fd10a679146771c90cdf4e77",
+      "kind": "parameter-effective",
+      "stem": "seed0"
+    },
+    {
+      "file": "evidence014/parameter-effective-seed1.json",
+      "sha256": "4842a3bf9a7d5a9a785d5afbd7ac44c89d6b4b69917a3c78b6d07546f7d62ab4",
+      "capture_id": "99ac1edd864a41829686aea78b62883b",
+      "receipt_sha256": "a307daf033d13f4df06421f57210a83507ad443e34ff522dd3695a62f7a5ff02",
+      "executed_commit": "fe77b2851212ca26fd10a679146771c90cdf4e77",
+      "kind": "parameter-effective",
+      "stem": "seed1"
+    },
+    {
+      "file": "evidence014/parameter-effective-seed2.json",
+      "sha256": "355355e60f8d0e523447f043c03fca4e91e0b8aa4bdfff134ab77c3019668315",
+      "capture_id": "99ac1edd864a41829686aea78b62883b",
+      "receipt_sha256": "a307daf033d13f4df06421f57210a83507ad443e34ff522dd3695a62f7a5ff02",
+      "executed_commit": "fe77b2851212ca26fd10a679146771c90cdf4e77",
+      "kind": "parameter-effective",
+      "stem": "seed2"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t128-seed200.json",
+      "sha256": "7f243fe54fcc203f0d414658537f0da84c054c341038fb60cae8f9b24bb9564a",
+      "capture_id": "627dcb603d9c43929acf913961501144",
+      "receipt_sha256": "73ad12ca50df96b295e6c4d2a3715cb575a5e5982481d8b0a087ffac25569647",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t128-seed200"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t512-seed200.json",
+      "sha256": "377fbd4556ec39b63f43a81ab4131d6b682917473effc0182a395f98f4047781",
+      "capture_id": "627dcb603d9c43929acf913961501144",
+      "receipt_sha256": "73ad12ca50df96b295e6c4d2a3715cb575a5e5982481d8b0a087ffac25569647",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t512-seed200"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t128-seed201.json",
+      "sha256": "7c8e998d6890df6260491d26e2a8fcb2afb66b7992280bd98d51536994738339",
+      "capture_id": "5e022d098b5f45cd9d6a3e3ca4330e6b",
+      "receipt_sha256": "9546036db2cc797d2558c99b0b1f85ad061fa09c9051da4922caac66fd1971cb",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t128-seed201"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t512-seed201.json",
+      "sha256": "47574052544b7e6c92ac2466ee8db3701ea914ba2081b250bced01e9740a4d63",
+      "capture_id": "5e022d098b5f45cd9d6a3e3ca4330e6b",
+      "receipt_sha256": "9546036db2cc797d2558c99b0b1f85ad061fa09c9051da4922caac66fd1971cb",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t512-seed201"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t128-seed202.json",
+      "sha256": "c4478b944191971f0d946337d2be3aa16c31314375450153616a8bc07725d9d7",
+      "capture_id": "5e022d098b5f45cd9d6a3e3ca4330e6b",
+      "receipt_sha256": "9546036db2cc797d2558c99b0b1f85ad061fa09c9051da4922caac66fd1971cb",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t128-seed202"
+    },
+    {
+      "file": "evidence014/parameter-retrieval-t512-seed202.json",
+      "sha256": "739a14fa566dbfd6a4241dad78825c0e8deba706fca17d5a021094f48ecb309d",
+      "capture_id": "5e022d098b5f45cd9d6a3e3ca4330e6b",
+      "receipt_sha256": "9546036db2cc797d2558c99b0b1f85ad061fa09c9051da4922caac66fd1971cb",
+      "executed_commit": "f1fa03aa86af8877f6b97cf172fffe8b41de1d88",
+      "kind": "parameter-retrieval",
+      "stem": "t512-seed202"
+    },
+    {
+      "file": "evidence014/projection-cost.json",
+      "sha256": "5dcb09af8a04698d9244f7866d8e65e620a8490575ed4ad00889a4d696ab358a",
+      "capture_id": "ddf93d42118042fbaeb759a924af443a",
+      "receipt_sha256": "1281cc480ffb1e3693899b2ab8ef4604ce0f496529dbe7ce888907be368770b8",
+      "executed_commit": "72aca688c44b31ece818f7b96448de57a668f878",
+      "kind": "",
+      "stem": "projection-cost"
+    }
+  ],
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}

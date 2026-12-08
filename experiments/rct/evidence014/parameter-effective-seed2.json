@@ -1,0 +1,7813 @@
+{
+  "experiment": "RCT-014A",
+  "seed": 2,
+  "base": "c59b56de1d2b6f7a8b70db94c5ba3cfac5e38f05",
+  "script_sha256": "ac17006c01aff4483eed01f783219ae86126ffcbf600bfb70913068646a194a4",
+  "dependencies": {
+    "atlas.py": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+    "effective.py": "c54a69c972bfc9b1e9c68d89095531093b50ce1d11e7453cd3e652c6f15848bd",
+    "necessary.py": "194ce59d92e83888d83b0a53987479e7e48071bb177fcb9b31b857dd88681266",
+    "relationships.py": "8f80e4e0655aab41fc0ad31fe679f31da1a976c288de4329e46e1862edfe767d",
+    "selective.py": "35127a92570d270005f00d6198c5cdfe013d110233344dcf7490732889cc7bea",
+    "hybrid.py": "da826b85846fc323c81f1383c08487ef60235f7f6d9b9bb046f38eb43ac06d11"
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "data": {
+    "train": {
+      "eligible_rows": 15013,
+      "row_ids_sha256": "044464c9337b70c754f68a519fe2bb2c19adc0ca25f71331a7729f40cbe2b4be",
+      "row_text_sha256_digest": "eab97df4a4c55a5051a5d6905f58f28ba6ae33a2adaa7de69c1aa2245d96686e"
+    },
+    "validation": {
+      "eligible_rows": 1602,
+      "row_ids_sha256": "6306da215f5d933faa8671767924539c492b15a3bfa5f66979756e068af329a7",
+      "row_text_sha256_digest": "4d5dd0c220879b0a3e28d0dbc662361d6d9275a221d10c0123dbe51fb8dbf5a5"
+    },
+    "test": {
+      "eligible_rows": 1809,
+      "row_ids_sha256": "3661af2fd9a5512e93498c1f2ca70140c178a7a83b2d3ea4d1203c343c08319f",
+      "row_text_sha256_digest": "816e0d512ce3cd8a1ec40fddba7e1c8895926c2c2ee4165e48a8f9075074a175"
+    }
+  },
+  "ids": {
+    "train": [
+      5296,
+      10286,
+      8737,
+      11958,
+      9153,
+      3088,
+      14666,
+      1503,
+      3261,
+      4599,
+      8105,
+      4946,
+      8742,
+      10867,
+      13341,
+      3404,
+      4505,
+      6967,
+      1086,
+      6349,
+      6259,
+      4471,
+      13087,
+      6671,
+      11001,
+      7355,
+      9930,
+      13786,
+      9732,
+      5623,
+      3200,
+      10181,
+      9905,
+      12380,
+      1297,
+      2510,
+      3561,
+      3128,
+      8585,
+      6001,
+      263,
+      9918,
+      2139,
+      14636,
+      7324,
+      6191,
+      6276,
+      12345,
+      6880,
+      330,
+      4648,
+      13044,
+      3922,
+      7831,
+      4807,
+      504,
+      13670,
+      4707,
+      6128,
+      7692,
+      11376,
+      9141,
+      12667,
+      8561,
+      11196,
+      6574,
+      3920,
+      10885,
+      6684,
+      1449,
+      10154,
+      10525,
+      8324,
+      10705,
+      8065,
+      4160,
+      6568,
+      14831,
+      4956,
+      338,
+      11528,
+      9237,
+      12488,
+      853,
+      12270,
+      14723,
+      9701,
+      3607,
+      2488,
+      14333,
+      3015,
+      9985,
+      7854,
+      13243,
+      519,
+      5635,
+      14191,
+      11953,
+      8649,
+      7644,
+      14669,
+      11174,
+      13345,
+      678,
+      8498,
+      1716,
+      14559,
+      8306,
+      14508,
+      13572,
+      5592,
+      4641,
+      9378,
+      6482,
+      6019,
+      8020,
+      11006,
+      3426,
+      10919,
+      9345,
+      12198,
+      221,
+      1545,
+      9012,
+      5561,
+      8754,
+      14296,
+      3384
+    ],
+    "diag": [
+      1537,
+      1562,
+      295,
+      117,
+      831,
+      1744,
+      524,
+      1728,
+      1509,
+      279,
+      100,
+      1403,
+      1304,
+      362,
+      876,
+      1375
+    ],
+    "test": [
+      1198,
+      1234,
+      619,
+      1177,
+      337,
+      1013,
+      94,
+      356,
+      285,
+      1574,
+      469,
+      1808,
+      464,
+      393,
+      187,
+      526,
+      1010,
+      645,
+      1805,
+      1503,
+      512,
+      1599,
+      671,
+      1294,
+      55,
+      947,
+      103,
+      1082,
+      907,
+      1666,
+      959,
+      206
+    ]
+  },
+  "tensors": {
+    "train": "f3d01dbfc199628b0e77370585931da0e5b7f6c48d610fe7fb2934eda6b7c7ea",
+    "diag": "693ec74783811df8aeed0fba6d3c4358f01caf270757b79f307ebfe51951ebb2",
+    "test": "ec9252fff57ec11a3d6063b198c631264687a295304a20d3209e5ddee7b4c60b"
+  },
+  "prior_anchor": "87b4767e17922ff4faae0c1a32a5231fdb497b552795f89b4916da2523ff81e3",
+  "extended_anchor": "c5450de09f9f55e969803c35bdae78840a58b1be7e444768465a2edf6666c765",
+  "baseline": 2.5866090059280396,
+  "threshold": 0.05,
+  "rank": 32,
+  "period": 8,
+  "steps": 64,
+  "context": 512,
+  "batch": 2,
+  "diagnostics": [
+    {
+      "batch": 0,
+      "layer": 1,
+      "raw": 0.4421054422855377,
+      "sketch": 0.017532875761389732,
+      "exact": 0.017061198130249977,
+      "sketch_parity": 2.2882315420247323e-07
+    },
+    {
+      "batch": 0,
+      "layer": 2,
+      "raw": 0.20687104761600494,
+      "sketch": 0.003794262185692787,
+      "exact": 0.0035218314733356237,
+      "sketch_parity": 2.1970456032249785e-07
+    },
+    {
+      "batch": 0,
+      "layer": 3,
+      "raw": 0.2576192617416382,
+      "sketch": 0.0058046504855155945,
+      "exact": 0.005533371586352587,
+      "sketch_parity": 2.2020259393684682e-07
+    },
+    {
+      "batch": 0,
+      "layer": 4,
+      "raw": 0.39040929079055786,
+      "sketch": 0.009286112152040005,
+      "exact": 0.00910534244030714,
+      "sketch_parity": 2.2124741860807262e-07
+    },
+    {
+      "batch": 0,
+      "layer": 5,
+      "raw": 0.4071606397628784,
+      "sketch": 0.009520113468170166,
+      "exact": 0.01014612801373005,
+      "sketch_parity": 2.162442598319103e-07
+    },
+    {
+      "batch": 1,
+      "layer": 1,
+      "raw": 0.48133620619773865,
+      "sketch": 0.012968452647328377,
+      "exact": 0.013466560281813145,
+      "sketch_parity": 2.5595895181140804e-07
+    },
+    {
+      "batch": 1,
+      "layer": 2,
+      "raw": 0.23316918313503265,
+      "sketch": 0.002981454599648714,
+      "exact": 0.0028193718753755093,
+      "sketch_parity": 2.7343804731572163e-07
+    },
+    {
+      "batch": 1,
+      "layer": 3,
+      "raw": 0.3125014305114746,
+      "sketch": 0.003153266152366996,
+      "exact": 0.002906307578086853,
+      "sketch_parity": 2.7233684818384063e-07
+    },
+    {
+      "batch": 1,
+      "layer": 4,
+      "raw": 0.4604032635688782,
+      "sketch": 0.005020041484385729,
+      "exact": 0.005344687029719353,
+      "sketch_parity": 2.707899966480909e-07
+    },
+    {
+      "batch": 1,
+      "layer": 5,
+      "raw": 0.484905868768692,
+      "sketch": 0.0066644358448684216,
+      "exact": 0.007005793042480946,
+      "sketch_parity": 2.465181694333296e-07
+    },
+    {
+      "batch": 2,
+      "layer": 1,
+      "raw": 0.42654305696487427,
+      "sketch": 0.013963178731501102,
+      "exact": 0.013214490376412868,
+      "sketch_parity": 2.493165141004283e-07
+    },
+    {
+      "batch": 2,
+      "layer": 2,
+      "raw": 0.21677371859550476,
+      "sketch": 0.003672021208330989,
+      "exact": 0.003601302159950137,
+      "sketch_parity": 2.3221824108077271e-07
+    },
+    {
+      "batch": 2,
+      "layer": 3,
+      "raw": 0.29653000831604004,
+      "sketch": 0.005385073833167553,
+      "exact": 0.005684540141373873,
+      "sketch_parity": 2.187776573236988e-07
+    },
+    {
+      "batch": 2,
+      "layer": 4,
+      "raw": 0.42835649847984314,
+      "sketch": 0.01014352310448885,
+      "exact": 0.008825970813632011,
+      "sketch_parity": 2.168915926858972e-07
+    },
+    {
+      "batch": 2,
+      "layer": 5,
+      "raw": 0.4501880407333374,
+      "sketch": 0.011549907736480236,
+      "exact": 0.0132456598803401,
+      "sketch_parity": 1.9493016623073345e-07
+    },
+    {
+      "batch": 3,
+      "layer": 1,
+      "raw": 0.47649911046028137,
+      "sketch": 0.015873629599809647,
+      "exact": 0.015306182205677032,
+      "sketch_parity": 2.302260782016674e-07
+    },
+    {
+      "batch": 3,
+      "layer": 2,
+      "raw": 0.21183845400810242,
+      "sketch": 0.0027175513096153736,
+      "exact": 0.002569029340520501,
+      "sketch_parity": 2.5424853333788633e-07
+    },
+    {
+      "batch": 3,
+      "layer": 3,
+      "raw": 0.2450132519006729,
+      "sketch": 0.003791137132793665,
+      "exact": 0.0037183035165071487,
+      "sketch_parity": 2.4693915179341275e-07
+    },
+    {
+      "batch": 3,
+      "layer": 4,
+      "raw": 0.3555399179458618,
+      "sketch": 0.005430268589407206,
+      "exact": 0.00540448073297739,
+      "sketch_parity": 2.4747163251959137e-07
+    },
+    {
+      "batch": 3,
+      "layer": 5,
+      "raw": 0.3804374933242798,
+      "sketch": 0.008818777278065681,
+      "exact": 0.009211508557200432,
+      "sketch_parity": 1.9083257996044267e-07
+    },
+    {
+      "batch": 4,
+      "layer": 1,
+      "raw": 0.5033087730407715,
+      "sketch": 0.01566139981150627,
+      "exact": 0.015559563413262367,
+      "sketch_parity": 2.178479832082303e-07
+    },
+    {
+      "batch": 4,
+      "layer": 2,
+      "raw": 0.21637925505638123,
+      "sketch": 0.003966832999140024,
+      "exact": 0.0038188809994608164,
+      "sketch_parity": 2.1020555607265123e-07
+    },
+    {
+      "batch": 4,
+      "layer": 3,
+      "raw": 0.27788251638412476,
+      "sketch": 0.00482316967099905,
+      "exact": 0.004983267281204462,
+      "sketch_parity": 2.4874461246326973e-07
+    },
+    {
+      "batch": 4,
+      "layer": 4,
+      "raw": 0.4086858928203583,
+      "sketch": 0.01039065606892109,
+      "exact": 0.008216413669288158,
+      "sketch_parity": 2.0534561429030873e-07
+    },
+    {
+      "batch": 4,
+      "layer": 5,
+      "raw": 0.4142657220363617,
+      "sketch": 0.009032937698066235,
+      "exact": 0.008708516135811806,
+      "sketch_parity": 2.1320843757166585e-07
+    },
+    {
+      "batch": 5,
+      "layer": 1,
+      "raw": 0.3564010262489319,
+      "sketch": 0.01286245696246624,
+      "exact": 0.013631971552968025,
+      "sketch_parity": 2.6166415523221076e-07
+    },
+    {
+      "batch": 5,
+      "layer": 2,
+      "raw": 0.1675187051296234,
+      "sketch": 0.004065876826643944,
+      "exact": 0.003742072032764554,
+      "sketch_parity": 2.3565284834603517e-07
+    },
+    {
+      "batch": 5,
+      "layer": 3,
+      "raw": 0.21952570974826813,
+      "sketch": 0.004674890078604221,
+      "exact": 0.006088499445468187,
+      "sketch_parity": 2.415480935269443e-07
+    },
+    {
+      "batch": 5,
+      "layer": 4,
+      "raw": 0.3249538242816925,
+      "sketch": 0.007663567550480366,
+      "exact": 0.00872187688946724,
+      "sketch_parity": 2.3254357017776783e-07
+    },
+    {
+      "batch": 5,
+      "layer": 5,
+      "raw": 0.3412904441356659,
+      "sketch": 0.010770092718303204,
+      "exact": 0.0126471733674407,
+      "sketch_parity": 2.04926408287065e-07
+    },
+    {
+      "batch": 6,
+      "layer": 1,
+      "raw": 0.35318636894226074,
+      "sketch": 0.013849403709173203,
+      "exact": 0.013701722957193851,
+      "sketch_parity": 2.4156415179277246e-07
+    },
+    {
+      "batch": 6,
+      "layer": 2,
+      "raw": 0.18408973515033722,
+      "sketch": 0.002281778957694769,
+      "exact": 0.0024428374599665403,
+      "sketch_parity": 2.7081566145170655e-07
+    },
+    {
+      "batch": 6,
+      "layer": 3,
+      "raw": 0.2331373691558838,
+      "sketch": 0.003395708976313472,
+      "exact": 0.003207522677257657,
+      "sketch_parity": 2.392814053564507e-07
+    },
+    {
+      "batch": 6,
+      "layer": 4,
+      "raw": 0.31879690289497375,
+      "sketch": 0.004806715063750744,
+      "exact": 0.004702421370893717,
+      "sketch_parity": 2.425894649604743e-07
+    },
+    {
+      "batch": 6,
+      "layer": 5,
+      "raw": 0.33356326818466187,
+      "sketch": 0.00842372514307499,
+      "exact": 0.007219896651804447,
+      "sketch_parity": 2.044873355089294e-07
+    },
+    {
+      "batch": 7,
+      "layer": 1,
+      "raw": 0.36948496103286743,
+      "sketch": 0.01398070901632309,
+      "exact": 0.013695227913558483,
+      "sketch_parity": 2.3314224506520986e-07
+    },
+    {
+      "batch": 7,
+      "layer": 2,
+      "raw": 0.14706942439079285,
+      "sketch": 0.003659049980342388,
+      "exact": 0.003503641812130809,
+      "sketch_parity": 2.4917792984524567e-07
+    },
+    {
+      "batch": 7,
+      "layer": 3,
+      "raw": 0.1842857003211975,
+      "sketch": 0.0040243566036224365,
+      "exact": 0.004313113633543253,
+      "sketch_parity": 2.678812620615645e-07
+    },
+    {
+      "batch": 7,
+      "layer": 4,
+      "raw": 0.26191866397857666,
+      "sketch": 0.006010082084685564,
+      "exact": 0.006822735071182251,
+      "sketch_parity": 2.61770026099839e-07
+    },
+    {
+      "batch": 7,
+      "layer": 5,
+      "raw": 0.28240662813186646,
+      "sketch": 0.006802564021199942,
+      "exact": 0.005878601688891649,
+      "sketch_parity": 2.827791831805371e-07
+    }
+  ],
+  "arms": [
+    {
+      "method": "raw_delayed",
+      "loss": 2.5523141026496887,
+      "seconds": 1.7398673300049268,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.24650330501026474,
+          "loss": 2.5696578323841095
+        },
+        {
+          "step": 16,
+          "seconds": 0.4730944090115372,
+          "loss": 2.568811997771263
+        },
+        {
+          "step": 24,
+          "seconds": 0.6904210130160209,
+          "loss": 2.5630982518196106
+        },
+        {
+          "step": 32,
+          "seconds": 0.8956360170268454,
+          "loss": 2.5628202706575394
+        },
+        {
+          "step": 40,
+          "seconds": 1.1124920200381894,
+          "loss": 2.560588225722313
+        },
+        {
+          "step": 48,
+          "seconds": 1.3189822230197024,
+          "loss": 2.5592506676912308
+        },
+        {
+          "step": 56,
+          "seconds": 1.5314008260029368,
+          "loss": 2.5555989146232605
+        },
+        {
+          "step": 64,
+          "seconds": 1.7398673300049268,
+          "loss": 2.5523141026496887
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.26659128069877625,
+            0.32194221019744873,
+            0.18618710339069366,
+            0.2838841676712036,
+            0.42904990911483765,
+            0.49563610553741455
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5428566932678223,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5151145458221436,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5654125213623047,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5912389755249023,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5870184898376465,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5621092319488525,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5735363960266113,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5512754917144775,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.390259712934494,
+            0.46377265453338623,
+            0.24412202835083008,
+            0.3447989523410797,
+            0.4992648661136627,
+            0.5423542261123657
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5194740295410156,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5387439727783203,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5772933959960938,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.575385332107544,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5580101013183594,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5127906799316406,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6870570182800293,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5425658226013184,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.28775057196617126,
+            0.3509725332260132,
+            0.1957891285419464,
+            0.28947460651397705,
+            0.4053819477558136,
+            0.4323134422302246
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.520578384399414,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.432408571243286,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.428652286529541,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5314464569091797,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6161303520202637,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7033302783966064,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.721315383911133,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.551006555557251,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.42651668190956116,
+            0.4869092106819153,
+            0.23424944281578064,
+            0.31630992889404297,
+            0.4480990767478943,
+            0.5027024149894714
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6058573722839355,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.56005859375,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.679640769958496,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.466527223587036,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5588927268981934,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322461128234863,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4852547645568848,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597678184509277,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.35258686542510986,
+            0.4404129087924957,
+            0.23645377159118652,
+            0.3363773226737976,
+            0.5133267641067505,
+            0.5437403321266174
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5525622367858887,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6273231506347656,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5774431228637695,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.507298469543457,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.493917465209961,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4735097885131836,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.516275405883789,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4495630264282227,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.30654558539390564,
+            0.39552727341651917,
+            0.24605953693389893,
+            0.38353070616722107,
+            0.6104846000671387,
+            0.7037315368652344
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5499444007873535,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4727020263671875,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6182806491851807,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.523346185684204,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5105040073394775,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4312095642089844,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.452732563018799,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6097006797790527,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.33284565806388855,
+            0.37292706966400146,
+            0.20195800065994263,
+            0.24433401226997375,
+            0.3579985201358795,
+            0.39263013005256653
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.60001277923584,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5530598163604736,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.50795841217041,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.622344493865967,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468252182006836,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5146875381469727,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5187911987304688,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6415610313415527,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4320341646671295,
+            0.4942575991153717,
+            0.2642418146133423,
+            0.3321293890476227,
+            0.4887678325176239,
+            0.5684065818786621
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4983596801757812,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4310758113861084,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5246028900146484,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5252041816711426,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.553847312927246,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.474107265472412,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254523754119873,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 328,
+      "state_sha256": "cdccb6331afe1ae8b5826c087aee1db83d237191a3592ad43ae38c1ea7fb2717",
+      "changed_tensors": 65
+    },
+    {
+      "method": "value",
+      "loss": 2.5523035675287247,
+      "seconds": 1.8700775330071338,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.2589109049877152,
+          "loss": 2.5697061270475388
+        },
+        {
+          "step": 16,
+          "seconds": 0.49176180898211896,
+          "loss": 2.5688218772411346
+        },
+        {
+          "step": 24,
+          "seconds": 0.743323014001362,
+          "loss": 2.56313219666481
+        },
+        {
+          "step": 32,
+          "seconds": 0.9614478180010337,
+          "loss": 2.5628360360860825
+        },
+        {
+          "step": 40,
+          "seconds": 1.1728003210155293,
+          "loss": 2.560670167207718
+        },
+        {
+          "step": 48,
+          "seconds": 1.4358131250191946,
+          "loss": 2.5593081563711166
+        },
+        {
+          "step": 56,
+          "seconds": 1.6404871290142182,
+          "loss": 2.555638924241066
+        },
+        {
+          "step": 64,
+          "seconds": 1.8700775330071338,
+          "loss": 2.5523035675287247
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5428831577301025,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.515155792236328,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5654377937316895,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5911762714385986,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5869832038879395,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.562110424041748,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5735440254211426,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5512917041778564,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.519653797149658,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.538830280303955,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5773844718933105,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5755527019500732,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.558014392852783,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5129711627960205,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6870250701904297,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.542619228363037,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5205883979797363,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.432298183441162,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4287033081054688,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5315101146698,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6162290573120117,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.703280448913574,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.721418857574463,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.551090717315674,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6059021949768066,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.560147285461426,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6797895431518555,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.466526508331299,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5589241981506348,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322062969207764,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.485358238220215,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597339630126953,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5525436401367188,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.627366065979004,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5775794982910156,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.507394790649414,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4938502311706543,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4734716415405273,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.516418695449829,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4495062828063965,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.549858570098877,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4726827144622803,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.61843204498291,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.523430824279785,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5104410648345947,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4313158988952637,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4526500701904297,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6098134517669678,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5999794006347656,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5533838272094727,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079216957092285,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6222476959228516,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468277931213379,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5147109031677246,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5189123153686523,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6415510177612305,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4984290599823,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.431044340133667,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5244898796081543,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5253891944885254,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.553884506225586,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.474059820175171,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254740715026855,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 0,
+      "state_sha256": "544dd454416644a1a36779ca94a419c2257ed77b7324171596dc0b422ec3edcd",
+      "changed_tensors": 65
+    },
+    {
+      "method": "first",
+      "loss": 2.552289590239525,
+      "seconds": 1.6797428189893253,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.2473252050112933,
+          "loss": 2.5696808844804764
+        },
+        {
+          "step": 16,
+          "seconds": 0.4490620080323424,
+          "loss": 2.568817213177681
+        },
+        {
+          "step": 24,
+          "seconds": 0.6631686110340524,
+          "loss": 2.5631113946437836
+        },
+        {
+          "step": 32,
+          "seconds": 0.8572121140314266,
+          "loss": 2.5628181099891663
+        },
+        {
+          "step": 40,
+          "seconds": 1.046190615015803,
+          "loss": 2.5606140941381454
+        },
+        {
+          "step": 48,
+          "seconds": 1.237783616001252,
+          "loss": 2.5592580884695053
+        },
+        {
+          "step": 56,
+          "seconds": 1.4421446170017589,
+          "loss": 2.5556299835443497
+        },
+        {
+          "step": 64,
+          "seconds": 1.6797428189893253,
+          "loss": 2.552289590239525
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5428519248962402,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.515113592147827,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5654335021972656,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5912349224090576,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.586970090866089,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5620856285095215,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5735583305358887,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5512454509735107,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.519505500793457,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.538762092590332,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.57733154296875,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.575425148010254,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5580060482025146,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5128417015075684,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.687082529067993,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.542604923248291,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5205955505371094,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4323320388793945,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4286651611328125,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5314550399780273,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6161723136901855,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.703327178955078,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7213354110717773,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5510027408599854,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.60589861869812,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.560075044631958,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6796600818634033,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.466538906097412,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5588510036468506,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322256088256836,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.48530912399292,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597740173339844,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.552561044692993,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6273300647735596,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5774664878845215,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.50728702545166,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.493910789489746,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.473525047302246,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.516280174255371,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4495768547058105,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5499305725097656,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4726943969726562,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.618318557739258,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.523374080657959,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.510432243347168,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.431215286254883,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.452709674835205,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6097521781921387,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.599977970123291,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5531978607177734,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079565048217773,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.622246265411377,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468249559402466,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5146632194519043,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.518826961517334,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.641508102416992,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4983391761779785,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.431044340133667,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.524590015411377,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5253562927246094,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5538363456726074,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4740982055664062,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.525442600250244,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 64,
+      "state_sha256": "9fe2928c34cc1fd597fdcf87aa0f31c462da3cf377dc8b12b89bfdf78c76d47f",
+      "changed_tensors": 65
+    },
+    {
+      "method": "raw_now",
+      "loss": 2.55231736600399,
+      "seconds": 1.8351088119670749,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.23394900202401914,
+          "loss": 2.569659173488617
+        },
+        {
+          "step": 16,
+          "seconds": 0.4730613040155731,
+          "loss": 2.568813309073448
+        },
+        {
+          "step": 24,
+          "seconds": 0.6814218050276395,
+          "loss": 2.5630996972322464
+        },
+        {
+          "step": 32,
+          "seconds": 0.8860769060265739,
+          "loss": 2.5628205835819244
+        },
+        {
+          "step": 40,
+          "seconds": 1.1455028080090415,
+          "loss": 2.5605888217687607
+        },
+        {
+          "step": 48,
+          "seconds": 1.3611194090044592,
+          "loss": 2.5592707097530365
+        },
+        {
+          "step": 56,
+          "seconds": 1.5857062109862454,
+          "loss": 2.5556009113788605
+        },
+        {
+          "step": 64,
+          "seconds": 1.8351088119670749,
+          "loss": 2.55231736600399
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.26652655005455017,
+            0.3217226564884186,
+            0.18618710339069366,
+            0.2838841676712036,
+            0.42904990911483765,
+            0.49563610553741455
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.542856216430664,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [
+            0.28540661931037903,
+            0.2730385959148407,
+            0.15019403398036957,
+            0.20383253693580627,
+            0.3007633090019226,
+            0.3530360162258148
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5151162147521973,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.48097068071365356,
+            0.5533356666564941,
+            0.3111647665500641,
+            0.40092170238494873,
+            0.6166839003562927,
+            0.6145343780517578
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.565417766571045,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3468170166015625,
+            0.4576773941516876,
+            0.2775430977344513,
+            0.4087928831577301,
+            0.5923395156860352,
+            0.5401812195777893
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.591244697570801,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.2919018268585205,
+            0.38592010736465454,
+            0.17983227968215942,
+            0.2591450810432434,
+            0.37615278363227844,
+            0.4061982035636902
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5870187282562256,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [
+            0.28629884123802185,
+            0.4318692982196808,
+            0.18601493537425995,
+            0.23841498792171478,
+            0.32691147923469543,
+            0.3408985435962677
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5621063709259033,
+          "update_norm": 0.05000000819563866,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3411811888217926,
+            0.5213162899017334,
+            0.2744198441505432,
+            0.33695390820503235,
+            0.5234862565994263,
+            0.5488258600234985
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.573535919189453,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.38518187403678894,
+            0.5220988988876343,
+            0.25923100113868713,
+            0.3360898792743683,
+            0.4855439066886902,
+            0.5144453048706055
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.55127215385437,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3900587260723114,
+            0.4634554386138916,
+            0.24413995444774628,
+            0.34482768177986145,
+            0.4992985129356384,
+            0.5423641800880432
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5194764137268066,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3930046558380127,
+            0.5513094663619995,
+            0.29528066515922546,
+            0.3999594748020172,
+            0.613296627998352,
+            0.649118959903717
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5387511253356934,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3878099024295807,
+            0.4710325598716736,
+            0.3513788878917694,
+            0.6063882112503052,
+            0.9606413245201111,
+            0.9620352387428284
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5772900581359863,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4011778235435486,
+            0.4897128641605377,
+            0.23675422370433807,
+            0.34257927536964417,
+            0.5092878937721252,
+            0.5217095613479614
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.575387477874756,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.38275137543678284,
+            0.5119667053222656,
+            0.22064584493637085,
+            0.25880780816078186,
+            0.38283467292785645,
+            0.4121830463409424
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5580103397369385,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4396701455116272,
+            0.4755944609642029,
+            0.2455122321844101,
+            0.2777100205421448,
+            0.4282417595386505,
+            0.4842897355556488
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5127930641174316,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.37605908513069153,
+            0.4868983030319214,
+            0.2686655521392822,
+            0.3530341684818268,
+            0.5260432362556458,
+            0.5962482690811157
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.687058925628662,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3650214672088623,
+            0.43865394592285156,
+            0.2700401544570923,
+            0.3855825662612915,
+            0.6361221671104431,
+            0.6712709069252014
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5425660610198975,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.28778696060180664,
+            0.35081106424331665,
+            0.19578337669372559,
+            0.2894565463066101,
+            0.4053509831428528,
+            0.4322841167449951
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.520580530166626,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4409279227256775,
+            0.5149065256118774,
+            0.2855755090713501,
+            0.4321730136871338,
+            0.6394965648651123,
+            0.6498991847038269
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.432408571243286,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.38915038108825684,
+            0.4472518265247345,
+            0.26178309321403503,
+            0.3729495704174042,
+            0.5931506156921387,
+            0.6423063278198242
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4286532402038574,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.35696932673454285,
+            0.48061203956604004,
+            0.2880871593952179,
+            0.42840543389320374,
+            0.7092090845108032,
+            0.7948256134986877
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.531445026397705,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.29860734939575195,
+            0.38578563928604126,
+            0.19123102724552155,
+            0.28032729029655457,
+            0.4057851731777191,
+            0.41841432452201843
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6161327362060547,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4175136387348175,
+            0.503250777721405,
+            0.36257538199424744,
+            0.49540236592292786,
+            0.6711538434028625,
+            0.6230878233909607
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.7033305168151855,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.403889000415802,
+            0.4849261939525604,
+            0.2676555812358856,
+            0.3777681887149811,
+            0.5871812701225281,
+            0.6039500832557678
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.721315622329712,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3786323666572571,
+            0.4628528654575348,
+            0.2899840176105499,
+            0.42065030336380005,
+            0.6377745866775513,
+            0.6491075754165649
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.551003932952881,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.42664557695388794,
+            0.48666101694107056,
+            0.23421233892440796,
+            0.3162420988082886,
+            0.4480026662349701,
+            0.5026313662528992
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6058554649353027,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.32314246892929077,
+            0.42278435826301575,
+            0.22868071496486664,
+            0.27596500515937805,
+            0.3864595592021942,
+            0.39402589201927185
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5600576400756836,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3178505003452301,
+            0.3589314818382263,
+            0.21637685596942902,
+            0.33228281140327454,
+            0.5006762742996216,
+            0.5210416316986084
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6796464920043945,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3202661871910095,
+            0.46177637577056885,
+            0.22883640229701996,
+            0.2982012629508972,
+            0.4458191692829132,
+            0.4392811954021454
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.466526508331299,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.2950754761695862,
+            0.403370201587677,
+            0.20849286019802094,
+            0.30170896649360657,
+            0.44488972425460815,
+            0.5097525715827942
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.558896064758301,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.39193665981292725,
+            0.5040221810340881,
+            0.26103079319000244,
+            0.36444610357284546,
+            0.5548654794692993,
+            0.6372653841972351
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322461128234863,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.2722093164920807,
+            0.4309106767177582,
+            0.21790269017219543,
+            0.25818008184432983,
+            0.38923606276512146,
+            0.40808767080307007
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4852542877197266,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.49151745438575745,
+            0.5677018761634827,
+            0.3394087851047516,
+            0.4963712692260742,
+            0.7297863960266113,
+            0.6968624591827393
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597692489624023,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3525784909725189,
+            0.44021114706993103,
+            0.2364366054534912,
+            0.336342990398407,
+            0.5132828950881958,
+            0.5437138676643372
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.552567481994629,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.37976139783859253,
+            0.4090563654899597,
+            0.34010958671569824,
+            0.46345004439353943,
+            0.7134152054786682,
+            0.7491133809089661
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6273250579833984,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.36148232221603394,
+            0.44568535685539246,
+            0.2885880172252655,
+            0.43830469250679016,
+            0.6859744191169739,
+            0.6950474381446838
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5774447917938232,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.32980069518089294,
+            0.36302894353866577,
+            0.18517567217350006,
+            0.2515939474105835,
+            0.3890065550804138,
+            0.4420386254787445
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5072927474975586,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.41790279746055603,
+            0.4870545566082001,
+            0.24890673160552979,
+            0.3198281228542328,
+            0.4857262372970581,
+            0.5565462708473206
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4939188957214355,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.44037458300590515,
+            0.5494245290756226,
+            0.319149911403656,
+            0.4935070276260376,
+            0.7621021866798401,
+            0.7641931176185608
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.473507881164551,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.40469080209732056,
+            0.5498216152191162,
+            0.28898918628692627,
+            0.3939601182937622,
+            0.6053442358970642,
+            0.6241289377212524
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5162761211395264,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3477119505405426,
+            0.4575308859348297,
+            0.22161869704723358,
+            0.29446128010749817,
+            0.4128989577293396,
+            0.47300228476524353
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.449563503265381,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3065754175186157,
+            0.39545738697052,
+            0.24603785574436188,
+            0.3835005462169647,
+            0.6104576587677002,
+            0.7037155032157898
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.549941062927246,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3546088933944702,
+            0.3656797409057617,
+            0.2593393623828888,
+            0.37511518597602844,
+            0.5596646666526794,
+            0.6083571314811707
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4727044105529785,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.341495543718338,
+            0.4629262685775757,
+            0.24083788692951202,
+            0.31198805570602417,
+            0.47027918696403503,
+            0.49431535601615906
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6182820796966553,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3389914035797119,
+            0.4227297902107239,
+            0.21298183500766754,
+            0.29977700114250183,
+            0.44993603229522705,
+            0.46808508038520813
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.523344039916992,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3842114210128784,
+            0.5393519997596741,
+            0.28492534160614014,
+            0.32734984159469604,
+            0.4663794934749603,
+            0.510439395904541
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5105042457580566,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.374138206243515,
+            0.4556891918182373,
+            0.2533154785633087,
+            0.40382251143455505,
+            0.6058118939399719,
+            0.6282351613044739
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4312100410461426,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.35089027881622314,
+            0.4595710039138794,
+            0.24627280235290527,
+            0.35622960329055786,
+            0.5473018288612366,
+            0.5655526518821716
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.452735662460327,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [
+            0.10482087731361389,
+            0.13325953483581543,
+            0.07727909833192825,
+            0.1142597571015358,
+            0.18269015848636627,
+            0.2247326821088791
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6097426414489746,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [
+            0.33193346858024597,
+            0.37208092212677,
+            0.2018798142671585,
+            0.2442602664232254,
+            0.35788238048553467,
+            0.3924911320209503
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5999889373779297,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3756728172302246,
+            0.4943163990974426,
+            0.2879074811935425,
+            0.41176044940948486,
+            0.62900710105896,
+            0.687452495098114
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.553054094314575,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.26618748903274536,
+            0.42488640546798706,
+            0.2737354040145874,
+            0.31966346502304077,
+            0.4861091077327728,
+            0.5299156904220581
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079455375671387,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.2790887653827667,
+            0.3800233006477356,
+            0.2503146529197693,
+            0.4094008505344391,
+            0.6590161919593811,
+            0.7160167098045349
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.622344493865967,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.31386831402778625,
+            0.3895547389984131,
+            0.22717179358005524,
+            0.3068951368331909,
+            0.4528464674949646,
+            0.4739186763763428
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.468271255493164,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.426739901304245,
+            0.5212808847427368,
+            0.2771591544151306,
+            0.35712090134620667,
+            0.5367346405982971,
+            0.5783799290657043
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.514680862426758,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4619278311729431,
+            0.6018860936164856,
+            0.34682968258857727,
+            0.508739173412323,
+            0.848192036151886,
+            0.8934032320976257
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5187721252441406,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.35514551401138306,
+            0.37132781744003296,
+            0.2496209740638733,
+            0.3517947196960449,
+            0.5258581638336182,
+            0.6002059578895569
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.6415700912475586,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.43214693665504456,
+            0.49398231506347656,
+            0.2643016278743744,
+            0.3322106599807739,
+            0.4889177680015564,
+            0.5686484575271606
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.498349189758301,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.41645047068595886,
+            0.5057081580162048,
+            0.2902473509311676,
+            0.34796372056007385,
+            0.5228928327560425,
+            0.5953624844551086
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.4310765266418457,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.30616295337677,
+            0.35512152314186096,
+            0.20666468143463135,
+            0.26004984974861145,
+            0.3639533519744873,
+            0.41978204250335693
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5246119499206543,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "raw": [
+            0.2042299509048462,
+            0.2173037976026535,
+            0.13878247141838074,
+            0.20770446956157684,
+            0.3098527193069458,
+            0.41383033990859985
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.525278091430664,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.28882867097854614,
+            0.38400375843048096,
+            0.2300177365541458,
+            0.29780712723731995,
+            0.41541561484336853,
+            0.4378434717655182
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.553844690322876,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.31277376413345337,
+            0.3633173108100891,
+            0.21710343658924103,
+            0.2762087881565094,
+            0.39170196652412415,
+            0.4128158986568451
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.474052906036377,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3821828365325928,
+            0.43884649872779846,
+            0.2418702393770218,
+            0.37535905838012695,
+            0.5492255687713623,
+            0.5908068418502808
+          ],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254569053649902,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.29942259192466736,
+            0.3359915614128113,
+            0.1928328424692154,
+            0.2822491526603699,
+            0.4487937092781067,
+            0.5321950912475586
+          ],
+          "sketch": []
+        }
+      ],
+      "full_count": 339,
+      "state_sha256": "c8de63cc0d38065391a12b23d222cd716b6477f989cc15a474c82d094b5da65a",
+      "changed_tensors": 65
+    },
+    {
+      "method": "effective",
+      "loss": 2.552288204431534,
+      "seconds": 1.7663953109877184,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.20575460098916665,
+          "loss": 2.5696717500686646
+        },
+        {
+          "step": 16,
+          "seconds": 0.4592539029836189,
+          "loss": 2.568814754486084
+        },
+        {
+          "step": 24,
+          "seconds": 0.6617122039897367,
+          "loss": 2.56310598552227
+        },
+        {
+          "step": 32,
+          "seconds": 0.8760977050114889,
+          "loss": 2.56281578540802
+        },
+        {
+          "step": 40,
+          "seconds": 1.0778275070188101,
+          "loss": 2.560608461499214
+        },
+        {
+          "step": 48,
+          "seconds": 1.2759772080171388,
+          "loss": 2.55925615131855
+        },
+        {
+          "step": 56,
+          "seconds": 1.564639910007827,
+          "loss": 2.5556288361549377
+        },
+        {
+          "step": 64,
+          "seconds": 1.7663953109877184,
+          "loss": 2.552288204431534
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.26659128069877625,
+            0.32194221019744873,
+            0.18618710339069366,
+            0.2838841676712036,
+            0.42904990911483765,
+            0.49563610553741455
+          ],
+          "sketch": [
+            0.011781769804656506,
+            0.0035972134210169315,
+            0.005188372451812029,
+            0.010137982666492462,
+            0.014675543643534184
+          ]
+        },
+        {
+          "loss": 2.5428566932678223,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5151305198669434,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.565396785736084,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.591209650039673,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5869805812835693,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.562094211578369,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5735456943511963,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.551245927810669,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.39096733927726746,
+            0.4638075530529022,
+            0.2442530244588852,
+            0.34499290585517883,
+            0.49944695830345154,
+            0.542439877986908
+          ],
+          "sketch": [
+            0.011651268228888512,
+            0.0031769333872944117,
+            0.00637340871617198,
+            0.009790551848709583,
+            0.015196201391518116
+          ]
+        },
+        {
+          "loss": 2.519512891769409,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.538753032684326,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.577345848083496,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5754079818725586,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.558009386062622,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.512845993041992,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.687067985534668,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5425901412963867,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.28749504685401917,
+            0.350851446390152,
+            0.1957249492406845,
+            0.2893429398536682,
+            0.40516412258148193,
+            0.43196403980255127
+          ],
+          "sketch": [
+            0.009375368244946003,
+            0.0026685420889407396,
+            0.003289490006864071,
+            0.004522950388491154,
+            0.005191107280552387
+          ]
+        },
+        {
+          "loss": 2.520573616027832,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4323482513427734,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.428654432296753,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.531464099884033,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.616162061691284,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7033300399780273,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.721342086791992,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5510127544403076,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.4266648590564728,
+            0.4866199493408203,
+            0.2343316674232483,
+            0.3162809908390045,
+            0.4479576051235199,
+            0.502342700958252
+          ],
+          "sketch": [
+            0.011093013919889927,
+            0.002725292230024934,
+            0.0028674807399511337,
+            0.005248470231890678,
+            0.007991026155650616
+          ]
+        },
+        {
+          "loss": 2.6058878898620605,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5600709915161133,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6796562671661377,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4665348529815674,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5588438510894775,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322375297546387,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4853098392486572,
+          "update_norm": 0.05000000819563866,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597697257995605,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3524390757083893,
+            0.440115749835968,
+            0.23637798428535461,
+            0.33615192770957947,
+            0.513033926486969,
+            0.543319582939148
+          ],
+          "sketch": [
+            0.010361802764236927,
+            0.0029196811374276876,
+            0.003952661994844675,
+            0.00797839742153883,
+            0.008917138911783695
+          ]
+        },
+        {
+          "loss": 2.552523612976074,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.62731671333313,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5774760246276855,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5072884559631348,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4939310550689697,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4735193252563477,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5162763595581055,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4495882987976074,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.3066754937171936,
+            0.3950766324996948,
+            0.24603302776813507,
+            0.38375401496887207,
+            0.610935389995575,
+            0.7037481665611267
+          ],
+          "sketch": [
+            0.012095952406525612,
+            0.003116126172244549,
+            0.005958356894552708,
+            0.009962370619177818,
+            0.013523831963539124
+          ]
+        },
+        {
+          "loss": 2.549931764602661,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4727015495300293,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6183180809020996,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.523369789123535,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.510427474975586,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4312186241149902,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4526901245117188,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.609771251678467,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.33259421586990356,
+            0.37260687351226807,
+            0.20191232860088348,
+            0.24425432085990906,
+            0.3578643500804901,
+            0.39229539036750793
+          ],
+          "sketch": [
+            0.010435502044856548,
+            0.003767632180824876,
+            0.0053967866115272045,
+            0.006711842957884073,
+            0.008244297467172146
+          ]
+        },
+        {
+          "loss": 2.599982261657715,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5531744956970215,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079445838928223,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.622262477874756,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468233108520508,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5146472454071045,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5188214778900146,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6415154933929443,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [
+            0.43347153067588806,
+            0.4943214952945709,
+            0.2646647095680237,
+            0.3327668011188507,
+            0.48946452140808105,
+            0.5688697099685669
+          ],
+          "sketch": [
+            0.011421239003539085,
+            0.002576220780611038,
+            0.0032485234551131725,
+            0.005944398697465658,
+            0.006917155347764492
+          ]
+        },
+        {
+          "loss": 2.4983267784118652,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4310455322265625,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5246047973632812,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.525358200073242,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.553840160369873,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4741101264953613,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254552364349365,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 104,
+      "state_sha256": "ff31a0988c44bcbf0c6489704d0b9e3974794635d10edf803dbd063b280b5108",
+      "changed_tensors": 65
+    },
+    {
+      "method": "periodic",
+      "loss": 2.552288204431534,
+      "seconds": 1.6253127089876216,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.1945674019807484,
+          "loss": 2.5696717500686646
+        },
+        {
+          "step": 16,
+          "seconds": 0.393455802986864,
+          "loss": 2.568814754486084
+        },
+        {
+          "step": 24,
+          "seconds": 0.5986086039920337,
+          "loss": 2.56310598552227
+        },
+        {
+          "step": 32,
+          "seconds": 0.8191196050029248,
+          "loss": 2.56281578540802
+        },
+        {
+          "step": 40,
+          "seconds": 1.0217061059956905,
+          "loss": 2.560608461499214
+        },
+        {
+          "step": 48,
+          "seconds": 1.2121304070169572,
+          "loss": 2.55925615131855
+        },
+        {
+          "step": 56,
+          "seconds": 1.4129930080089252,
+          "loss": 2.5556288361549377
+        },
+        {
+          "step": 64,
+          "seconds": 1.6253127089876216,
+          "loss": 2.552288204431534
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5428566932678223,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5151305198669434,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.565396785736084,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.591209650039673,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5869805812835693,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.562094211578369,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5735456943511963,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.551245927810669,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.519512891769409,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.538753032684326,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.577345848083496,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5754079818725586,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.558009386062622,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.512845993041992,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.687067985534668,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5425901412963867,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.520573616027832,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4323482513427734,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.428654432296753,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.531464099884033,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.616162061691284,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7033300399780273,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.721342086791992,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5510127544403076,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6058878898620605,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5600709915161133,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6796562671661377,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4665348529815674,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5588438510894775,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322375297546387,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4853098392486572,
+          "update_norm": 0.05000000819563866,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597697257995605,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.552523612976074,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.62731671333313,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5774760246276855,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5072884559631348,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4939310550689697,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4735193252563477,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5162763595581055,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4495882987976074,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.549931764602661,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4727015495300293,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6183180809020996,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.523369789123535,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.510427474975586,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4312186241149902,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4526901245117188,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.609771251678467,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.599982261657715,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5531744956970215,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079445838928223,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.622262477874756,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468233108520508,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5146472454071045,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5188214778900146,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6415154933929443,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4983267784118652,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4310455322265625,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5246047973632812,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.525358200073242,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.553840160369873,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4741101264953613,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254552364349365,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 104,
+      "state_sha256": "ff31a0988c44bcbf0c6489704d0b9e3974794635d10edf803dbd063b280b5108",
+      "changed_tensors": 65
+    },
+    {
+      "method": "ordinary",
+      "loss": 2.5523151457309723,
+      "seconds": 1.7235277080035303,
+      "windows": [
+        {
+          "step": 8,
+          "seconds": 0.2099930010153912,
+          "loss": 2.5696587711572647
+        },
+        {
+          "step": 16,
+          "seconds": 0.4534423020086251,
+          "loss": 2.5688126981258392
+        },
+        {
+          "step": 24,
+          "seconds": 0.6708324030332733,
+          "loss": 2.5630995333194733
+        },
+        {
+          "step": 32,
+          "seconds": 0.8603510040265974,
+          "loss": 2.5628213435411453
+        },
+        {
+          "step": 40,
+          "seconds": 1.1103968050156254,
+          "loss": 2.5605888813734055
+        },
+        {
+          "step": 48,
+          "seconds": 1.3078315060120076,
+          "loss": 2.5592515617609024
+        },
+        {
+          "step": 56,
+          "seconds": 1.4985372070223093,
+          "loss": 2.555596098303795
+        },
+        {
+          "step": 64,
+          "seconds": 1.7235277080035303,
+          "loss": 2.5523151457309723
+        }
+      ],
+      "records": [
+        {
+          "loss": 2.6191327571868896,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5428566932678223,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5151140689849854,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5654139518737793,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5912394523620605,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5870189666748047,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.562112808227539,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.573533058166504,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.551276445388794,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5194742679595947,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5387444496154785,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.577289581298828,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.575388193130493,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.558013439178467,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5127925872802734,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6870572566986084,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5425665378570557,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5205764770507812,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.432407855987549,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4286537170410156,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.531447410583496,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.616133451461792,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7033324241638184,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.7213151454925537,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.55100679397583,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6058552265167236,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5600571632385254,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6796441078186035,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.466526508331299,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.558896780014038,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5322461128234863,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4852538108825684,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4597721099853516,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5525643825531006,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6273226737976074,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.577439785003662,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.507294178009033,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4939165115356445,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4735095500946045,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5162768363952637,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.449563980102539,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.549943208694458,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4727065563201904,
+          "update_norm": 0.04999999329447746,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.6182804107666016,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5233500003814697,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5105056762695312,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4312100410461426,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.45273494720459,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.609696388244629,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.600015163421631,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5530500411987305,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5079662799835205,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.622349262237549,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.468256950378418,
+          "update_norm": 0.04999999701976776,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.514688491821289,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5187878608703613,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.641561985015869,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4983651638031006,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4310731887817383,
+          "update_norm": 0.05000000447034836,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5246095657348633,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.525207996368408,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5538487434387207,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.4741079807281494,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        },
+        {
+          "loss": 2.5254557132720947,
+          "update_norm": 0.05000000074505806,
+          "mask": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "raw": [],
+          "sketch": []
+        }
+      ],
+      "full_count": 384,
+      "state_sha256": "f9f69c4d578e830b87c756b510c7acfa758a7bd8fef92d2e195cdbc105eb022f",
+      "changed_tensors": 65
+    }
+  ],
+  "order": [
+    "raw_delayed",
+    "value",
+    "first",
+    "raw_now",
+    "effective",
+    "periodic",
+    "ordinary"
+  ],
+  "boundary": "Exact sampled columns of immediate preceding writer gradient correction, local full incoming credit; ratio estimator not unbiased, not a bound or global effect. Full ordinary audit every8; first block always full for delayed/fixed policies; reuse mask between audits. Timing includes audit and dispatch, excludes diagnostic/evaluation. No Noise transfer."
+}
