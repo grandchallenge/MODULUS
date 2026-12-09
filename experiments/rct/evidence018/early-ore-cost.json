@@ -1,0 +1,590 @@
+{
+  "experiment": "RCT-018-cost",
+  "script_sha256": "04273db15f4a6b198e257c17155662313c4e2b52ea825cef1d3e2e91d6d3de6d",
+  "dependencies": {
+    "early_ore.py": "6afecdcc2dce30178bb5e284c401300ea3961e41b866198da8b92c855345c667",
+    "atlas.py": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+    "gradient_ore.py": "1701421343c09066dcde94ac299e5b527ea7205ff198fadd690ac36fd648946a"
+  },
+  "anchor": "65e7b605daa41e4643c7c413a30862bfc4ec889eae72c9b56fd179a237b64624",
+  "batch_sha256": "781b7c44c3bd7c42378d7850ce3088e0fd24cb5f48c74d4196158e78458105c2",
+  "forward_exact": true,
+  "records": {
+    "dense": {
+      "wall_ms": 22.61922815523576,
+      "materialization_ms": 0.0,
+      "adam_ms": 2.7767002499999944,
+      "events": [
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              2304
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3267.034000000005
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              768
+            ]
+          ],
+          "calls": 32,
+          "device_us": 2862.019000000011
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              3072
+            ],
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              3072
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 4217.195000000003
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              768
+            ],
+            [
+              2048,
+              3072
+            ],
+            [
+              3072,
+              768
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 5323.603000000028
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              256
+            ]
+          ],
+          "calls": 4,
+          "device_us": 130.4159999999938
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              256,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 4,
+          "device_us": 141.39099999999962
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              256
+            ],
+            [
+              256,
+              768
+            ]
+          ],
+          "calls": 4,
+          "device_us": 142.2879999999932
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              3072
+            ]
+          ],
+          "calls": 16,
+          "device_us": 4780.942000000006
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              768,
+              2048
+            ],
+            [
+              2048,
+              3072
+            ]
+          ],
+          "calls": 16,
+          "device_us": 4779.341000000011
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              3072
+            ],
+            [
+              3072,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 5124.165999999983
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              3072,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 4768.528000000006
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              768,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3484.4130000000077
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2304,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3076.744000000028
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              2304
+            ],
+            [
+              2304,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3999.5850000000137
+        },
+        {
+          "name": "aten::_amp_foreach_non_finite_check_and_unscale_",
+          "shapes": [
+            [],
+            [],
+            []
+          ],
+          "calls": 4,
+          "device_us": 2465.678000000007
+        },
+        {
+          "name": "aten::_fused_adamw_",
+          "shapes": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "calls": 4,
+          "device_us": 11106.800999999978
+        }
+      ]
+    },
+    "compact": {
+      "wall_ms": 20.425743750820402,
+      "materialization_ms": 0.4885505000000019,
+      "adam_ms": 1.4061387500000064,
+      "events": [
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              2304
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3266.2670000000007
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              768
+            ]
+          ],
+          "calls": 32,
+          "device_us": 2859.2700000000186
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              3072,
+              768
+            ],
+            [
+              3072,
+              128
+            ],
+            [
+              128,
+              768
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 998.3269999999911
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              3072
+            ],
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              3072
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 4223.417000000006
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              768,
+              3072
+            ],
+            [
+              768,
+              128
+            ],
+            [
+              128,
+              3072
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 955.8750000000164
+        },
+        {
+          "name": "aten::addmm",
+          "shapes": [
+            [
+              768
+            ],
+            [
+              2048,
+              3072
+            ],
+            [
+              3072,
+              768
+            ],
+            [],
+            []
+          ],
+          "calls": 16,
+          "device_us": 5336.684000000016
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              256
+            ]
+          ],
+          "calls": 4,
+          "device_us": 130.25900000001093
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              256,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 4,
+          "device_us": 142.09600000000137
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              256
+            ],
+            [
+              256,
+              768
+            ]
+          ],
+          "calls": 4,
+          "device_us": 142.35499999998683
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              128
+            ]
+          ],
+          "calls": 32,
+          "device_us": 735.1610000000255
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              128,
+              2048
+            ],
+            [
+              2048,
+              3072
+            ]
+          ],
+          "calls": 16,
+          "device_us": 972.7009999999882
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              768
+            ],
+            [
+              768,
+              3072
+            ]
+          ],
+          "calls": 16,
+          "device_us": 4771.938999999993
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              3072,
+              2048
+            ],
+            [
+              2048,
+              128
+            ]
+          ],
+          "calls": 16,
+          "device_us": 1101.7449999999953
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              3072
+            ],
+            [
+              3072,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 5126.718000000006
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              768,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 2377.139999999992
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2304,
+              2048
+            ],
+            [
+              2048,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3082.444000000014
+        },
+        {
+          "name": "aten::mm",
+          "shapes": [
+            [
+              2048,
+              2304
+            ],
+            [
+              2304,
+              768
+            ]
+          ],
+          "calls": 16,
+          "device_us": 3993.263000000028
+        },
+        {
+          "name": "aten::_amp_foreach_non_finite_check_and_unscale_",
+          "shapes": [
+            [],
+            [],
+            []
+          ],
+          "calls": 4,
+          "device_us": 1134.7339999999967
+        },
+        {
+          "name": "aten::_fused_adamw_",
+          "shapes": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "calls": 4,
+          "device_us": 5624.555000000026
+        }
+      ]
+    }
+  },
+  "boundary": "Throwaway optimizer states, 3 setup+32 timed+4 profiled steps on one repeated actual batch from a trained compact checkpoint materialized into dense control. No training quality comparison. Shape-matched operator self-device times not wall-time shares or causal speedup. Warmup/measurement not part of time-to-target experiment."
+}
