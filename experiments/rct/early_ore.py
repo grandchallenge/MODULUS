@@ -9,7 +9,7 @@ import effective as ef
 import gradient_ore as go
 import compact_ore as co
 R=128; FIT=8; SWITCH=256; REFRESH=512; MAX=2048; INTERVAL=64; TARGET=2.25; B=8; T=256
-METHODS=("dense4","dense8","graph8","fixed","refresh")
+METHODS=("dense4","dense8","graph8","fixed","refresh","fixed_graph")
 class Projection(torch.autograd.Function):
     @staticmethod
     @torch.amp.custom_fwd(device_type="cuda",cast_inputs=torch.float16)
@@ -114,7 +114,7 @@ def verify():
     return rec
 
 def run(m,train,val,test,method,seed):
-    compact=method in ("fixed","refresh");graph_mode=method=="graph8"
+    compact=method in ("fixed","refresh","fixed_graph");graph_mode=method=="graph8"
     b=4 if method=="dense4" else B
     go.sync();start=time.perf_counter()
     opt=torch.optim.AdamW(m.parameters(),lr=3e-4,weight_decay=0.,fused=True,capturable=True)
@@ -128,9 +128,9 @@ def run(m,train,val,test,method,seed):
     def update():sc.step(opt);sc.update()
     for j,zz in enumerate(train):
         acquire=compact and (SWITCH-FIT<=j<SWITCH or (method=="refresh" and j>=SWITCH and (j-SWITCH)%REFRESH>=REFRESH-FIT))
-        if graph_mode:
+        if graph_mode or (method=="fixed_graph" and j>=SWITCH):
             static.copy_(zz[:b],non_blocking=True)
-            if j==8:
+            if j==(SWITCH+8 if method=="fixed_graph" else 8):
                 go.sync();cs=time.perf_counter();n=int(opt.state[first]["step"].item())
                 graph=torch.cuda.CUDAGraph();opt.zero_grad(set_to_none=True)
                 with torch.cuda.graph(graph):step(static);update()
@@ -190,7 +190,7 @@ def main():
     sc=torch.amp.GradScaler("cuda",init_scale=1024)
     z=tr[0].cuda()
     with torch.autocast("cuda",dtype=torch.float16):l=a.loss(m(z[:,:-1]),z[:,1:])
-    sc.scale(l).backward();sc.step(opt);sc.update();m.load_state_dict(initial_state);del opt,sc,initial_state
+    sc.scale(l).backward();sc.step(opt);sc.update();m.load_state_dict(initial_state);del opt,sc,initial_state,l,z
     m.zero_grad(set_to_none=True);go.sync();torch.cuda.reset_peak_memory_stats()
     r=run(m,tr,va,te,args.method,args.seed)
     out=dict(experiment="RCT-018",seed=args.seed,script_sha256=a.sha(pathlib.Path(__file__).read_bytes()),
