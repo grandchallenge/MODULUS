@@ -1,0 +1,667 @@
+{
+  "experiment": "RCT-017C",
+  "seed": 1,
+  "script_sha256": "67e1da2dfd5584bd24b1cb4041c8d81e254414af5162a43ccf381cd8ff534eae",
+  "dependencies": {
+    "gradient_ore.py": "1701421343c09066dcde94ac299e5b527ea7205ff198fadd690ac36fd648946a",
+    "compact_ore.py": "76b53424b87732890706a39a35d57bc4625ba5aec1951d916f746803205ad0c3",
+    "atlas.py": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+    "effective.py": "c54a69c972bfc9b1e9c68d89095531093b50ce1d11e7453cd3e652c6f15848bd",
+    "frontier.py": "1a838d62eb6d4660b64a7fff9c48899abaa30a419ad2c7fc4f468d814ae8b6c1"
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "data": {
+    "train": {
+      "eligible_rows": 13834,
+      "row_ids_sha256": "c5e1ee9c251365ee3d0eb1e56341b5cacf9ffccdb70c611de127b2f7934750f6",
+      "row_text_sha256_digest": "5d0e4a33378800f2cbb90fa7270fa7f3f8eb8b498040511e44ba7bb763088c3e"
+    },
+    "validation": {
+      "eligible_rows": 1434,
+      "row_ids_sha256": "dfd0e7823cac17a9b1b813405512749a8f6eac8bf9fb4675e668dfb484f84c82",
+      "row_text_sha256_digest": "9889abc9ed7cdc4846a67931e8b2f9bb510ec062ac318f39137452e7ef06f851"
+    },
+    "test": {
+      "eligible_rows": 1657,
+      "row_ids_sha256": "8d440c3ef8eabb4cb908ce07b26f2b8e2355778790f95ba2b1d616c59db7b0e9",
+      "row_text_sha256_digest": "38441a64e751e86e910faa9333586c4d8dbeda5d34360829e2503e9e03c7638d"
+    }
+  },
+  "ids": {
+    "train": "0d0076f8cc69db7f83cbdb82721152693157d361edd2a4a3f424f80cdb6d8dd1",
+    "validation": [
+      1412,
+      1158,
+      38,
+      860,
+      1356,
+      923,
+      565,
+      1036,
+      156,
+      1425,
+      864,
+      1314,
+      737,
+      988,
+      520,
+      136,
+      1223,
+      1375,
+      1289,
+      1287,
+      972,
+      173,
+      657,
+      478,
+      590,
+      1080,
+      1363,
+      1045,
+      550,
+      627,
+      462,
+      989,
+      796,
+      556,
+      749,
+      250,
+      49,
+      632,
+      814,
+      206,
+      1245,
+      241,
+      521,
+      91,
+      1424,
+      415,
+      1215,
+      768,
+      1291,
+      46,
+      574,
+      364,
+      73,
+      839,
+      670,
+      910,
+      516,
+      288,
+      558,
+      1225,
+      83,
+      1027,
+      211,
+      32,
+      170,
+      1168,
+      747,
+      394,
+      820,
+      1073,
+      957,
+      1145,
+      317,
+      967,
+      1072,
+      659,
+      873,
+      467,
+      313,
+      541,
+      184,
+      280,
+      1011,
+      904,
+      833,
+      641,
+      654,
+      8,
+      488,
+      281,
+      937,
+      103,
+      142,
+      773,
+      970,
+      533,
+      1139,
+      1103,
+      1183,
+      50,
+      911,
+      611,
+      896,
+      691,
+      897,
+      373,
+      829,
+      63,
+      877,
+      1077,
+      1420,
+      752,
+      1389,
+      609,
+      529,
+      1133,
+      892,
+      1018,
+      764,
+      112,
+      708,
+      605,
+      231,
+      239,
+      453,
+      1113,
+      162,
+      678
+    ],
+    "test": [
+      1371,
+      1472,
+      592,
+      1047,
+      542,
+      58,
+      266,
+      359,
+      442,
+      325,
+      1022,
+      177,
+      1246,
+      132,
+      431,
+      210,
+      1302,
+      484,
+      273,
+      116,
+      814,
+      1455,
+      1620,
+      543,
+      310,
+      246,
+      777,
+      403,
+      376,
+      1539,
+      817,
+      667,
+      599,
+      805,
+      1563,
+      1036,
+      1216,
+      298,
+      28,
+      23,
+      948,
+      749,
+      1623,
+      1152,
+      287,
+      874,
+      38,
+      600,
+      425,
+      1158,
+      1498,
+      907,
+      1239,
+      1410,
+      1334,
+      1615,
+      958,
+      1356,
+      1467,
+      337,
+      1142,
+      327,
+      700,
+      855,
+      223,
+      632,
+      289,
+      1191,
+      1140,
+      199,
+      1215,
+      531,
+      981,
+      504,
+      10,
+      1443,
+      361,
+      276,
+      114,
+      698,
+      42,
+      1531,
+      721,
+      572,
+      154,
+      1543,
+      869,
+      1185,
+      190,
+      95,
+      1252,
+      1336,
+      85,
+      103,
+      682,
+      1527,
+      711,
+      14,
+      1322,
+      1624,
+      997,
+      1383,
+      668,
+      1358,
+      796,
+      1310,
+      1408,
+      1114,
+      1117,
+      659,
+      37,
+      144,
+      1362,
+      628,
+      1001,
+      366,
+      535,
+      847,
+      922,
+      1554,
+      1646,
+      395,
+      960,
+      1057,
+      405,
+      1061,
+      1530,
+      133
+    ]
+  },
+  "initial_state_sha256": "f6c4ca496f55e6ed9d10687f54b38747beeddaa49041287f6cf05656b82cd9c5",
+  "anchor": "acb3c487118447b69641ef53c9c35fd2680a37f8b9dfa30b68a989241cb7cb65",
+  "baseline": 2.2848861664533615,
+  "train_sha256": "3205f576d5baafd882e16c18da19a9498ec180543b4535edbb402e846d744996",
+  "validation_sha256": "d1ec4dec3c3528773563e939f939123d3f77a46d5927d25a84245e6120cba265",
+  "test_sha256": "9cc9275e56f6a38dc868e9f1b5dc9904b5a3da1e1b8fbb718314a402e5a7a46e",
+  "warmup_seconds_including_sampling": 24.123557124985382,
+  "basis_charge": 0.053044302912894636,
+  "warmup_steps": 1048,
+  "fit_steps": 8,
+  "rank": 128,
+  "target": 2.15,
+  "max_steps": 1024,
+  "order": [
+    "compact_graph128",
+    "dense4",
+    "dense8",
+    "graph8",
+    "compact128"
+  ],
+  "arms": [
+    {
+      "method": "compact_graph128",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.829483900917694,
+          "validation": 2.2604387551546097
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.5411102999350987,
+          "validation": 2.2406556457281113
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.2889273989130743,
+          "validation": 2.220088869333267
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.03433299792232,
+          "validation": 2.2141786068677902
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 3.7628611969412304,
+          "validation": 2.1923296749591827
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 4.48839519493049,
+          "validation": 2.1753145456314087
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 5.221743693924509,
+          "validation": 2.1665995121002197
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 5.957542492891662,
+          "validation": 2.1451285630464554
+        }
+      ],
+      "seconds": 5.957542492891662,
+      "test": 2.1973914802074432,
+      "basis_charge": 0.053044302912894636,
+      "capture_seconds": 0.038347600027918816,
+      "optimizer_state_bytes": 105615540,
+      "trainable_parameters": 13201920,
+      "state_sha256": "f7fdb64c18a59ba73b1b17bd955c27aca1a0a05a399847aa676aa1f01cd18f4e",
+      "peak_bytes": 789512704
+    },
+    {
+      "method": "dense4",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.5703428990091197,
+          "validation": 2.2984514087438583
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.140598908008542,
+          "validation": 2.28986793756485
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 1.738705319003202,
+          "validation": 2.2551925480365753
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 2.3132558300276287,
+          "validation": 2.2518866807222366
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 2.9075276420335285,
+          "validation": 2.2393393218517303
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 3.518057952984236,
+          "validation": 2.226902112364769
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 4.091475163993891,
+          "validation": 2.2155219465494156
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 4.752987776999362,
+          "validation": 2.2039584666490555
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 5.355272588029038,
+          "validation": 2.191486746072769
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 5.966509899997618,
+          "validation": 2.1848473995923996
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 6.551486511016265,
+          "validation": 2.1692216992378235
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 7.117741622030735,
+          "validation": 2.1650357395410538
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 7.685089332982898,
+          "validation": 2.151897981762886
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 8.254429144028109,
+          "validation": 2.140608549118042
+        }
+      ],
+      "seconds": 8.254429144028109,
+      "test": 2.1893801987171173,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "b13f35ef8e46f1d4c21b6af6a3890b8c6e2cd8bbf0a0372afb0b53e0e33b79d0",
+      "peak_bytes": 839649792
+    },
+    {
+      "method": "dense8",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8344975230284035,
+          "validation": 2.2697814851999283
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.6749985460191965,
+          "validation": 2.2492168992757797
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.521093968010973,
+          "validation": 2.223659560084343
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.376787791028619,
+          "validation": 2.206858441233635
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 4.238884015008807,
+          "validation": 2.1908572763204575
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 5.0973130380152725,
+          "validation": 2.167190805077553
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 5.965604860975873,
+          "validation": 2.1628913581371307
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 6.829556084005162,
+          "validation": 2.1404835134744644
+        }
+      ],
+      "seconds": 6.829556084005162,
+      "test": 2.1907797157764435,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "09ec32949e22a97383e0e8e99f6392fca5643118cd0241c872d1f56ec47b1091",
+      "peak_bytes": 943271936
+    },
+    {
+      "method": "graph8",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8687685180339031,
+          "validation": 2.2694901674985886
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.723419536021538,
+          "validation": 2.2473713606595993
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.585421354044229,
+          "validation": 2.2228733599185944
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.4430939719895832,
+          "validation": 2.211312547326088
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 4.296025290037505,
+          "validation": 2.189026340842247
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 5.153920507989824,
+          "validation": 2.162895083427429
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 6.013548126036767,
+          "validation": 2.1608604043722153
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 6.878283044032287,
+          "validation": 2.14050829410553
+        }
+      ],
+      "seconds": 6.878283044032287,
+      "test": 2.1905897557735443,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.03167480096453801,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "4f76c77882052cd64551a2effe32053aef23ae6abf18baab4337659d1853fcb4",
+      "peak_bytes": 943517184
+    },
+    {
+      "method": "compact128",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8114286179188639,
+          "validation": 2.2595706433057785
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.563760332937818,
+          "validation": 2.2399540692567825
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.3215531479218043,
+          "validation": 2.2208023965358734
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.087105162907392,
+          "validation": 2.2128110229969025
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 3.852593977935612,
+          "validation": 2.195069283246994
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 4.633951892901678,
+          "validation": 2.1736302077770233
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 5.411925007938407,
+          "validation": 2.1644442826509476
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 6.198208923917264,
+          "validation": 2.1485004872083664
+        }
+      ],
+      "seconds": 6.198208923917264,
+      "test": 2.2000025659799576,
+      "basis_charge": 0.053044302912894636,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 105615540,
+      "trainable_parameters": 13201920,
+      "state_sha256": "c8980168aed6c4c038e3cd07a08f9ac5e26e48874cd6be223d635cba737448d1",
+      "peak_bytes": 786247680
+    }
+  ],
+  "boundary": "Frozen exploratory follow-up protocol, fresh seeds and evaluation rows disjoint from RCT-017A/B. Dense shared warmup then reset optimizer. Sample sixteen columns per matrix per step over eight dense updates, thin QR. Compact basis fixed throughout, FP16 base/effective weight, FP32 coordinates. Actual stop at first validation CE<=2.15, checked every32 steps. Includes continuation optimizer setup, conversion, staging, validation, capture and basis charge; excludes common dense warmup, final test and checkpoint I/O. Report common warmup separately. Pass requires compact method >=10% faster than fastest hitting full-weight ordinary control, test CE <= control+.02, for all three seeds. No claim of full pretraining or Noise transfer."
+}

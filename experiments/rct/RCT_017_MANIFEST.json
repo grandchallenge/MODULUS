@@ -1,0 +1,56 @@
+{
+  "experiment": "RCT-017",
+  "base": "af7778af794491c8d7fc2ed65dd46cf5954cd317",
+  "files": [
+    {
+      "file": "evidence017/gradient-ore-seed0.json",
+      "sha256": "e09e4070a3434d750557132f132c5fb0db86606a089a3d0bbc656fc0b648a301",
+      "kind": "gradient-ore",
+      "seed": 0,
+      "executed_commit": "0120a174de041867ac87fba23864d859e2993bb3",
+      "capture_id": "26e93dd9767b403b81bc81e39e66773d",
+      "receipt_sha256": "5f31c95f40cd3c6115b75ba14845b797c9cf657c221956bd664d0358b88d9c85"
+    },
+    {
+      "file": "evidence017/compact-ore-seed0.json",
+      "sha256": "2136467c9669daf1a795b3423c817ee0173e7c1fe54fddba0d0f01fbe96f0343",
+      "kind": "compact-ore",
+      "seed": 0,
+      "executed_commit": "a88be82284bffb2dbb87bcefc78fde98e5a541ea",
+      "capture_id": "4417db22785643e0888f1b1ad3b2ae2d",
+      "receipt_sha256": "b66d85e856c94eb0f68857f846286cc95d31dfb97492eefb74871798a1b08960"
+    },
+    {
+      "file": "evidence017/ore-confirm-seed1.json",
+      "sha256": "d23b49ff74815eacb5e11dc43e0d2e371190b90017e3ebc96ca0388229500a43",
+      "kind": "ore-confirm",
+      "seed": 1,
+      "executed_commit": "cc5f3f1d25315e5286e735e015f8f90b3110a5c7",
+      "capture_id": "7240943d5eb54f82a22e3a0473ad0e4c",
+      "receipt_sha256": "5b6cc2f21b8621ea44923c52a24c28b8fed4f08dcafabcfc24ab7d95400e8cc0"
+    },
+    {
+      "file": "evidence017/ore-confirm-seed2.json",
+      "sha256": "f97cbb0345003ce442eaea87420ab052c151b22bce9260cb424165c753dc6751",
+      "kind": "ore-confirm",
+      "seed": 2,
+      "executed_commit": "cc5f3f1d25315e5286e735e015f8f90b3110a5c7",
+      "capture_id": "a4428fde58bb4a62aae997f924247258",
+      "receipt_sha256": "a454f108636c0fb292037551271113c1dcfd6ae98f894bb8ad8e804b643e7b76"
+    },
+    {
+      "file": "evidence017/ore-confirm-seed3.json",
+      "sha256": "cf1d2c2236da9fbad3e7e87fd8c265ee405f1483b0a349ce107ea4e2ea6cbac5",
+      "kind": "ore-confirm",
+      "seed": 3,
+      "executed_commit": "cc5f3f1d25315e5286e735e015f8f90b3110a5c7",
+      "capture_id": "d5126e4fbd294021873cb4683fa790f9",
+      "receipt_sha256": "f3c5a6644bd5b1fbc83a1ef2114c43ac091ebb2065db092b1bcd17de42b62c4d"
+    }
+  ],
+  "original_checkpoint_verification_capture": "6f9fce8d13db4baaa4394ff5f47c07aa",
+  "original_checkpoint_verification_receipt": "e208dafa2150aec542a76c1b6a43cc853bf94c2a546224869f23dfcf2ee2547e",
+  "deterministic_replay": false,
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}

@@ -1,0 +1,931 @@
+{
+  "experiment": "RCT-017C",
+  "seed": 2,
+  "script_sha256": "67e1da2dfd5584bd24b1cb4041c8d81e254414af5162a43ccf381cd8ff534eae",
+  "dependencies": {
+    "gradient_ore.py": "1701421343c09066dcde94ac299e5b527ea7205ff198fadd690ac36fd648946a",
+    "compact_ore.py": "76b53424b87732890706a39a35d57bc4625ba5aec1951d916f746803205ad0c3",
+    "atlas.py": "e7fdadd95c1314e73175487f45bee374afffa8e750e963d1020d00dc95d9483d",
+    "effective.py": "c54a69c972bfc9b1e9c68d89095531093b50ce1d11e7453cd3e652c6f15848bd",
+    "frontier.py": "1a838d62eb6d4660b64a7fff9c48899abaa30a419ad2c7fc4f468d814ae8b6c1"
+  },
+  "source_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "data": {
+    "train": {
+      "eligible_rows": 13834,
+      "row_ids_sha256": "c5e1ee9c251365ee3d0eb1e56341b5cacf9ffccdb70c611de127b2f7934750f6",
+      "row_text_sha256_digest": "5d0e4a33378800f2cbb90fa7270fa7f3f8eb8b498040511e44ba7bb763088c3e"
+    },
+    "validation": {
+      "eligible_rows": 1434,
+      "row_ids_sha256": "dfd0e7823cac17a9b1b813405512749a8f6eac8bf9fb4675e668dfb484f84c82",
+      "row_text_sha256_digest": "9889abc9ed7cdc4846a67931e8b2f9bb510ec062ac318f39137452e7ef06f851"
+    },
+    "test": {
+      "eligible_rows": 1657,
+      "row_ids_sha256": "8d440c3ef8eabb4cb908ce07b26f2b8e2355778790f95ba2b1d616c59db7b0e9",
+      "row_text_sha256_digest": "38441a64e751e86e910faa9333586c4d8dbeda5d34360829e2503e9e03c7638d"
+    }
+  },
+  "ids": {
+    "train": "7b451075832c249d061227e360ed1e679bf4bef6ae5dd268e3768c60058574df",
+    "validation": [
+      1412,
+      1158,
+      38,
+      860,
+      1356,
+      923,
+      565,
+      1036,
+      156,
+      1425,
+      864,
+      1314,
+      737,
+      988,
+      520,
+      136,
+      1223,
+      1375,
+      1289,
+      1287,
+      972,
+      173,
+      657,
+      478,
+      590,
+      1080,
+      1363,
+      1045,
+      550,
+      627,
+      462,
+      989,
+      796,
+      556,
+      749,
+      250,
+      49,
+      632,
+      814,
+      206,
+      1245,
+      241,
+      521,
+      91,
+      1424,
+      415,
+      1215,
+      768,
+      1291,
+      46,
+      574,
+      364,
+      73,
+      839,
+      670,
+      910,
+      516,
+      288,
+      558,
+      1225,
+      83,
+      1027,
+      211,
+      32,
+      170,
+      1168,
+      747,
+      394,
+      820,
+      1073,
+      957,
+      1145,
+      317,
+      967,
+      1072,
+      659,
+      873,
+      467,
+      313,
+      541,
+      184,
+      280,
+      1011,
+      904,
+      833,
+      641,
+      654,
+      8,
+      488,
+      281,
+      937,
+      103,
+      142,
+      773,
+      970,
+      533,
+      1139,
+      1103,
+      1183,
+      50,
+      911,
+      611,
+      896,
+      691,
+      897,
+      373,
+      829,
+      63,
+      877,
+      1077,
+      1420,
+      752,
+      1389,
+      609,
+      529,
+      1133,
+      892,
+      1018,
+      764,
+      112,
+      708,
+      605,
+      231,
+      239,
+      453,
+      1113,
+      162,
+      678
+    ],
+    "test": [
+      1371,
+      1472,
+      592,
+      1047,
+      542,
+      58,
+      266,
+      359,
+      442,
+      325,
+      1022,
+      177,
+      1246,
+      132,
+      431,
+      210,
+      1302,
+      484,
+      273,
+      116,
+      814,
+      1455,
+      1620,
+      543,
+      310,
+      246,
+      777,
+      403,
+      376,
+      1539,
+      817,
+      667,
+      599,
+      805,
+      1563,
+      1036,
+      1216,
+      298,
+      28,
+      23,
+      948,
+      749,
+      1623,
+      1152,
+      287,
+      874,
+      38,
+      600,
+      425,
+      1158,
+      1498,
+      907,
+      1239,
+      1410,
+      1334,
+      1615,
+      958,
+      1356,
+      1467,
+      337,
+      1142,
+      327,
+      700,
+      855,
+      223,
+      632,
+      289,
+      1191,
+      1140,
+      199,
+      1215,
+      531,
+      981,
+      504,
+      10,
+      1443,
+      361,
+      276,
+      114,
+      698,
+      42,
+      1531,
+      721,
+      572,
+      154,
+      1543,
+      869,
+      1185,
+      190,
+      95,
+      1252,
+      1336,
+      85,
+      103,
+      682,
+      1527,
+      711,
+      14,
+      1322,
+      1624,
+      997,
+      1383,
+      668,
+      1358,
+      796,
+      1310,
+      1408,
+      1114,
+      1117,
+      659,
+      37,
+      144,
+      1362,
+      628,
+      1001,
+      366,
+      535,
+      847,
+      922,
+      1554,
+      1646,
+      395,
+      960,
+      1057,
+      405,
+      1061,
+      1530,
+      133
+    ]
+  },
+  "initial_state_sha256": "ffb30b2d5bb021acbe3dcf06e61afbe97a3f895044569cf61c36b5e5e7023a3a",
+  "anchor": "7f6f97e44862676ad99ccf4a6d41141f320e25c5f7c991d7916d6426cbffff74",
+  "baseline": 2.444902092218399,
+  "train_sha256": "7d9c0b2cc829289bd7bb2470505f9ef784c9b39311d9821f6220be461b217111",
+  "validation_sha256": "d1ec4dec3c3528773563e939f939123d3f77a46d5927d25a84245e6120cba265",
+  "test_sha256": "9cc9275e56f6a38dc868e9f1b5dc9904b5a3da1e1b8fbb718314a402e5a7a46e",
+  "warmup_seconds_including_sampling": 25.104786796029657,
+  "basis_charge": 0.0692463010782376,
+  "warmup_steps": 1048,
+  "fit_steps": 8,
+  "rank": 128,
+  "target": 2.15,
+  "max_steps": 1024,
+  "order": [
+    "compact128",
+    "graph8",
+    "compact_graph128",
+    "dense4",
+    "dense8"
+  ],
+  "arms": [
+    {
+      "method": "compact128",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8189394030487165,
+          "validation": 2.4423954635858536
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.5877877050661482,
+          "validation": 2.4355847388505936
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.373241007095203,
+          "validation": 2.4285002797842026
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.153535809076857,
+          "validation": 2.401361346244812
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 4.1322091110632755,
+          "validation": 2.3809676617383957
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 4.911663414095528,
+          "validation": 2.359074220061302
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 5.706933616078459,
+          "validation": 2.3185790330171585
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 6.480257715040352,
+          "validation": 2.2761762589216232
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 7.240740404056851,
+          "validation": 2.257527843117714
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 8.0077295920928,
+          "validation": 2.2310350984334946
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 8.790535081061535,
+          "validation": 2.201253220438957
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 9.560948269092478,
+          "validation": 2.191128507256508
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 10.332552158040926,
+          "validation": 2.182063475251198
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 11.122075846069492,
+          "validation": 2.1674397587776184
+        },
+        {
+          "step": 480,
+          "optimizer_steps": 480,
+          "seconds": 11.905338034091983,
+          "validation": 2.1511296927928925
+        },
+        {
+          "step": 512,
+          "optimizer_steps": 512,
+          "seconds": 12.683483722095843,
+          "validation": 2.144293889403343
+        }
+      ],
+      "seconds": 12.683483722095843,
+      "test": 2.190981313586235,
+      "basis_charge": 0.0692463010782376,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 105615540,
+      "trainable_parameters": 13201920,
+      "state_sha256": "45600d25c7d1218875f9da4263c6eb1242e0c29633910c41c518735412f77e04",
+      "peak_bytes": 721367040
+    },
+    {
+      "method": "graph8",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.9145985000068322,
+          "validation": 2.455147385597229
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.8085514049744233,
+          "validation": 2.448781192302704
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.6952166089904495,
+          "validation": 2.437473878264427
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.582298614026513,
+          "validation": 2.4117447435855865
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 4.468660818994977,
+          "validation": 2.3869521021842957
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 5.361261522979476,
+          "validation": 2.364213913679123
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 6.253742927976418,
+          "validation": 2.3206092417240143
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 7.153371932974551,
+          "validation": 2.272577002644539
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 8.055093238013797,
+          "validation": 2.252446547150612
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 8.957948238996323,
+          "validation": 2.22921322286129
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 9.864425137988292,
+          "validation": 2.197439819574356
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 10.752653738018125,
+          "validation": 2.1888879537582397
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 11.650286338001024,
+          "validation": 2.176207408308983
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 12.547658036986832,
+          "validation": 2.1598425805568695
+        },
+        {
+          "step": 480,
+          "optimizer_steps": 480,
+          "seconds": 13.444519236974884,
+          "validation": 2.1419061571359634
+        }
+      ],
+      "seconds": 13.444519236974884,
+      "test": 2.191193237900734,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.03542759903939441,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "587f35cfd4f8bfabf1c8299e09fe9448ab376412b4227963083a40ca8f7b56ef",
+      "peak_bytes": 936575488
+    },
+    {
+      "method": "compact_graph128",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8850490000913851,
+          "validation": 2.442736342549324
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.6605785961146466,
+          "validation": 2.4379880130290985
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.436164560087491,
+          "validation": 2.4244881868362427
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.213243624079041,
+          "validation": 2.3995417952537537
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 3.988901388074737,
+          "validation": 2.377521336078644
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 4.768573952082079,
+          "validation": 2.3535108417272568
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 5.551216216117609,
+          "validation": 2.3223208487033844
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 6.327653480111621,
+          "validation": 2.277591586112976
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 7.128370143123902,
+          "validation": 2.258854165673256
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 7.9241991061135195,
+          "validation": 2.2281692773103714
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 8.70677367009921,
+          "validation": 2.2074909061193466
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 9.492157733126078,
+          "validation": 2.194255620241165
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 10.271997033094522,
+          "validation": 2.1855534613132477
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 11.051837536098901,
+          "validation": 2.1733288913965225
+        },
+        {
+          "step": 480,
+          "optimizer_steps": 480,
+          "seconds": 11.839847240131348,
+          "validation": 2.157803937792778
+        },
+        {
+          "step": 512,
+          "optimizer_steps": 512,
+          "seconds": 12.627386844076682,
+          "validation": 2.1469890773296356
+        }
+      ],
+      "seconds": 12.627386844076682,
+      "test": 2.1971711218357086,
+      "basis_charge": 0.0692463010782376,
+      "capture_seconds": 0.03854879998834804,
+      "optimizer_state_bytes": 105615540,
+      "trainable_parameters": 13201920,
+      "state_sha256": "83104657a9e26be02888a169003e5eecb740a8af3b7023bb1c0466c17de795c9",
+      "peak_bytes": 790294016
+    },
+    {
+      "method": "dense4",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.6080093030468561,
+          "validation": 2.470844179391861
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.2125985060120001,
+          "validation": 2.475457325577736
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 1.8305873090284877,
+          "validation": 2.4570914059877396
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 2.4392497109947726,
+          "validation": 2.4440575540065765
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 3.054931614024099,
+          "validation": 2.434266984462738
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 3.6685298170195892,
+          "validation": 2.450519010424614
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 4.288068720023148,
+          "validation": 2.430308222770691
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 4.9567209260421805,
+          "validation": 2.3969916850328445
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 5.572828832024243,
+          "validation": 2.3809193074703217
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 6.178436637041159,
+          "validation": 2.345767468214035
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 6.778131242026575,
+          "validation": 2.318730518221855
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 7.381836047046818,
+          "validation": 2.2982108891010284
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 7.985673153016251,
+          "validation": 2.28363573551178
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 8.602121258038096,
+          "validation": 2.265827462077141
+        },
+        {
+          "step": 480,
+          "optimizer_steps": 480,
+          "seconds": 9.206896663003135,
+          "validation": 2.251205399632454
+        },
+        {
+          "step": 512,
+          "optimizer_steps": 512,
+          "seconds": 9.806618769012857,
+          "validation": 2.2314348816871643
+        },
+        {
+          "step": 544,
+          "optimizer_steps": 544,
+          "seconds": 10.411847773997579,
+          "validation": 2.2161011695861816
+        },
+        {
+          "step": 576,
+          "optimizer_steps": 576,
+          "seconds": 11.018610579019878,
+          "validation": 2.210152894258499
+        },
+        {
+          "step": 608,
+          "optimizer_steps": 608,
+          "seconds": 11.618082585046068,
+          "validation": 2.210231453180313
+        },
+        {
+          "step": 640,
+          "optimizer_steps": 640,
+          "seconds": 12.229318190016784,
+          "validation": 2.197283074259758
+        },
+        {
+          "step": 672,
+          "optimizer_steps": 672,
+          "seconds": 12.826929992006626,
+          "validation": 2.182444155216217
+        },
+        {
+          "step": 704,
+          "optimizer_steps": 704,
+          "seconds": 13.430469793034717,
+          "validation": 2.17442786693573
+        },
+        {
+          "step": 736,
+          "optimizer_steps": 736,
+          "seconds": 14.035154194047209,
+          "validation": 2.172427073121071
+        },
+        {
+          "step": 768,
+          "optimizer_steps": 768,
+          "seconds": 14.648539696005173,
+          "validation": 2.161712259054184
+        },
+        {
+          "step": 800,
+          "optimizer_steps": 800,
+          "seconds": 15.254874097008724,
+          "validation": 2.1607891023159027
+        },
+        {
+          "step": 832,
+          "optimizer_steps": 832,
+          "seconds": 15.866422098013572,
+          "validation": 2.167562410235405
+        },
+        {
+          "step": 864,
+          "optimizer_steps": 864,
+          "seconds": 16.480168400041293,
+          "validation": 2.155826672911644
+        },
+        {
+          "step": 896,
+          "optimizer_steps": 896,
+          "seconds": 17.107853301044088,
+          "validation": 2.141747310757637
+        }
+      ],
+      "seconds": 17.107853301044088,
+      "test": 2.1935288310050964,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "97109b69479a5039579c4396dc08ce18aecd397f2e2a3dd4656aed7f40ac82b9",
+      "peak_bytes": 845154816
+    },
+    {
+      "method": "dense8",
+      "hit": true,
+      "history": [
+        {
+          "step": 32,
+          "optimizer_steps": 32,
+          "seconds": 0.8652036020066589,
+          "validation": 2.4558022022247314
+        },
+        {
+          "step": 64,
+          "optimizer_steps": 64,
+          "seconds": 1.770128803967964,
+          "validation": 2.447749361395836
+        },
+        {
+          "step": 96,
+          "optimizer_steps": 96,
+          "seconds": 2.6944427010021172,
+          "validation": 2.436709940433502
+        },
+        {
+          "step": 128,
+          "optimizer_steps": 128,
+          "seconds": 3.5913071939721704,
+          "validation": 2.41282919049263
+        },
+        {
+          "step": 160,
+          "optimizer_steps": 160,
+          "seconds": 4.4863890879787505,
+          "validation": 2.386041969060898
+        },
+        {
+          "step": 192,
+          "optimizer_steps": 192,
+          "seconds": 5.381501781987026,
+          "validation": 2.3636255711317062
+        },
+        {
+          "step": 224,
+          "optimizer_steps": 224,
+          "seconds": 6.278295175987296,
+          "validation": 2.3227404356002808
+        },
+        {
+          "step": 256,
+          "optimizer_steps": 256,
+          "seconds": 7.1767433699569665,
+          "validation": 2.2682665586471558
+        },
+        {
+          "step": 288,
+          "optimizer_steps": 288,
+          "seconds": 8.079758164007217,
+          "validation": 2.2508219331502914
+        },
+        {
+          "step": 320,
+          "optimizer_steps": 320,
+          "seconds": 8.989659857994411,
+          "validation": 2.231168732047081
+        },
+        {
+          "step": 352,
+          "optimizer_steps": 352,
+          "seconds": 9.898723350954242,
+          "validation": 2.19747631251812
+        },
+        {
+          "step": 384,
+          "optimizer_steps": 384,
+          "seconds": 10.80726325296564,
+          "validation": 2.1909171044826508
+        },
+        {
+          "step": 416,
+          "optimizer_steps": 416,
+          "seconds": 11.717497657984495,
+          "validation": 2.1815259605646133
+        },
+        {
+          "step": 448,
+          "optimizer_steps": 448,
+          "seconds": 12.618701761995908,
+          "validation": 2.163028061389923
+        },
+        {
+          "step": 480,
+          "optimizer_steps": 480,
+          "seconds": 13.522067266982049,
+          "validation": 2.143234744668007
+        }
+      ],
+      "seconds": 13.522067266982049,
+      "test": 2.191381588578224,
+      "basis_charge": 0.0,
+      "capture_seconds": 0.0,
+      "optimizer_state_bytes": 231444660,
+      "trainable_parameters": 28930560,
+      "state_sha256": "1da02ed895efb680ba281a10ca8e05c06f89160b4f39db7318bb1459119f70bc",
+      "peak_bytes": 940912640
+    }
+  ],
+  "boundary": "Frozen exploratory follow-up protocol, fresh seeds and evaluation rows disjoint from RCT-017A/B. Dense shared warmup then reset optimizer. Sample sixteen columns per matrix per step over eight dense updates, thin QR. Compact basis fixed throughout, FP16 base/effective weight, FP32 coordinates. Actual stop at first validation CE<=2.15, checked every32 steps. Includes continuation optimizer setup, conversion, staging, validation, capture and basis charge; excludes common dense warmup, final test and checkpoint I/O. Report common warmup separately. Pass requires compact method >=10% faster than fastest hitting full-weight ordinary control, test CE <= control+.02, for all three seeds. No claim of full pretraining or Noise transfer."
+}
