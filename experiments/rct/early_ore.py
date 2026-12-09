@@ -13,9 +13,9 @@ METHODS=("dense4","dense8","graph8","fixed","refresh")
 class Projection(torch.autograd.Function):
     @staticmethod
     @torch.amp.custom_fwd(device_type="cuda",cast_inputs=torch.float16)
-    def forward(ctx,x,A,base,U,b,fc,samples,ids):
+    def forward(ctx,x,A,base,U,b,fc,owner,ids):
         w=torch.addmm(base,A,U.T) if fc else torch.addmm(base,U,A)
-        ctx.save_for_backward(x,w,U);ctx.fc=fc;ctx.samples=samples;ctx.ids=ids
+        ctx.save_for_backward(x,w,U);ctx.fc=fc;ctx.owner=owner;ctx.ids=ids
         return F.linear(x,w,b)
     @staticmethod
     @torch.amp.custom_bwd(device_type="cuda")
@@ -26,7 +26,7 @@ class Projection(torch.autograd.Function):
         if ctx.ids is not None:
             # exact sampled columns of full smaller-axis gradient H, before any projection.
             h=xx.T@z[:,ctx.ids] if ctx.fc else z.T@xx[:,ctx.ids]
-            ctx.samples.append(h.detach().float())
+            ctx.owner.samples.append(h.detach().float())
         return (z@w).reshape_as(x),da,None,None,z.sum(0),None,None,None
 class Compact(nn.Module):
     def __init__(self,l,U,fc):
@@ -35,7 +35,7 @@ class Compact(nn.Module):
         self.register_buffer("U",U.half().contiguous())
         self.A=nn.Parameter(torch.zeros((l.out_features,R) if fc else (R,l.in_features),device=a.D))
         self.bias=l.bias;self.samples=[];self.ids=None
-    def forward(self,x):return Projection.apply(x,self.A,self.base,self.U,self.bias,self.fc,self.samples,self.ids)
+    def forward(self,x):return Projection.apply(x,self.A,self.base,self.U,self.bias,self.fc,self,self.ids)
     @torch.no_grad()
     def effective(self):
         return torch.addmm(self.base,self.A.half(),self.U.T) if self.fc else torch.addmm(self.base,self.U,self.A.half())
