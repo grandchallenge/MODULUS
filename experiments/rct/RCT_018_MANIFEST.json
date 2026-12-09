@@ -1,0 +1,239 @@
+{
+  "experiment": "RCT-018",
+  "base": "a29b00c74dd675f5723f6d7388bb2827874d6036",
+  "files": [
+    {
+      "file": "evidence018/early-ore-pilot-seed6-dense8.json",
+      "sha256": "68ebb756f5a90dc0588fce6add9512f5f69e00dc40e295a8fb04c17234be6870",
+      "kind": "early-ore-pilot",
+      "seed": 6,
+      "method": "dense8",
+      "executed_commit": "80c9ed8208c946ab668103fd6b9684107405aec7",
+      "capture_id": "2bcf08a3109f4ee7ac024fb78b60c2c7",
+      "receipt_sha256": "423c7da0ac01d3a7edee2a26dcabb49fbef40c3aacb033d6785b80ea18349c51"
+    },
+    {
+      "file": "evidence018/early-ore-pilot-seed6-fixed.json",
+      "sha256": "6bf5c3bb459f3e4c9c21d456c472d62abe645418b0eb2aa353146c4db0203382",
+      "kind": "early-ore-pilot",
+      "seed": 6,
+      "method": "fixed",
+      "executed_commit": "80c9ed8208c946ab668103fd6b9684107405aec7",
+      "capture_id": "98459b197a6c4603959410a486d72dc6",
+      "receipt_sha256": "75c97433bbd7f508ca93bd2eaf5b84689c4660a9f515c50b43ff0470a3c206f1"
+    },
+    {
+      "file": "evidence018/early-ore-pilot-seed6-refresh.json",
+      "sha256": "af1cc72ac7aec51ac4865b8167900f259d6dd1bace510be2ad3dc4ca59148275",
+      "kind": "early-ore-pilot",
+      "seed": 6,
+      "method": "refresh",
+      "executed_commit": "80c9ed8208c946ab668103fd6b9684107405aec7",
+      "capture_id": "98459b197a6c4603959410a486d72dc6",
+      "receipt_sha256": "75c97433bbd7f508ca93bd2eaf5b84689c4660a9f515c50b43ff0470a3c206f1"
+    },
+    {
+      "file": "evidence018/early-ore-pilot-seed6-dense4.json",
+      "sha256": "f556498ef90d5ac033eac5201746078c4addf67fe6d1c4a0b20403f3ef5f294a",
+      "kind": "early-ore-pilot",
+      "seed": 6,
+      "method": "dense4",
+      "executed_commit": "80c9ed8208c946ab668103fd6b9684107405aec7",
+      "capture_id": "91b232cd7a1546359ba5b67d90d436d0",
+      "receipt_sha256": "dcf0b61f749711e0407fbb6a9e5ade4e4ece2aaf830380651f85280dde5c9894"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-graph8.json",
+      "sha256": "df31213bfde4707751109d35ec24e28674b6fbfe68740a4ce14c78d624571077",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "graph8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "e6ced8d110e043e8b14f05f6bbdd89f5",
+      "receipt_sha256": "f4ce5380b8616fad5b8b73dbbc1bdaced80ab037fabbc22485dbc83255996bf8"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-fixed_graph.json",
+      "sha256": "7fc5e2eab7695928cc913d0d6b5198802e19e11140bd7dfb9b0e9af12d96f7ae",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "fixed_graph",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "e6ced8d110e043e8b14f05f6bbdd89f5",
+      "receipt_sha256": "f4ce5380b8616fad5b8b73dbbc1bdaced80ab037fabbc22485dbc83255996bf8"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-refresh.json",
+      "sha256": "e69bf914660e5d4b4712da43fe46cfe63bb4feb4b1c11df376483d1a4e0a8942",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "refresh",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "1d149953d11b478b80eff37bb0488b24",
+      "receipt_sha256": "b2f7a81b5c53ab2ae12beb1c21ea09ab2b2c4a67e509c6b311354f98493054d9"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-dense8.json",
+      "sha256": "855163f2457486fe4bcb8ebe7d48f14959c9d01f0b8b79750d2e8d72d191fe2f",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "dense8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "1d149953d11b478b80eff37bb0488b24",
+      "receipt_sha256": "b2f7a81b5c53ab2ae12beb1c21ea09ab2b2c4a67e509c6b311354f98493054d9"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-fixed.json",
+      "sha256": "855ad7d5611f1b8c4b12f48569553c4c209bb3b019599eb2e096268e14b42f65",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "fixed",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "1d149953d11b478b80eff37bb0488b24",
+      "receipt_sha256": "b2f7a81b5c53ab2ae12beb1c21ea09ab2b2c4a67e509c6b311354f98493054d9"
+    },
+    {
+      "file": "evidence018/early-ore-seed6-dense4.json",
+      "sha256": "b265a6e367df6fe91b5ab6d0cfcbee8303c84e2ecd627074d63de11095505f4e",
+      "kind": "early-ore",
+      "seed": 6,
+      "method": "dense4",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "b25990f1291d480e801dfac5e012a8ee",
+      "receipt_sha256": "ce33daebc260280d986e7c973da6d351648be17b80021f382d4a2a0694ae9e8f"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-fixed.json",
+      "sha256": "2c816b127da10899cbfa9d884563e740c61071db0f9825ff9c78fcc8d5ec16d4",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "fixed",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "b25990f1291d480e801dfac5e012a8ee",
+      "receipt_sha256": "ce33daebc260280d986e7c973da6d351648be17b80021f382d4a2a0694ae9e8f"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-dense8.json",
+      "sha256": "c47e013d151d906be4a97ab789afe9c64e59cca4b581b3634573124682a6d29d",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "dense8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "ebd9bbd6d876427a85159e9bd96a6335",
+      "receipt_sha256": "1c4a64614106a9fe02b23ad4032be5d7b5cc9c7fcb41fb3f2b2cfa1e99d2d95d"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-graph8.json",
+      "sha256": "10749271689584b74de7d81938a41fc80779c9142216eadf4afdc79e46f55c1b",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "graph8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "ebd9bbd6d876427a85159e9bd96a6335",
+      "receipt_sha256": "1c4a64614106a9fe02b23ad4032be5d7b5cc9c7fcb41fb3f2b2cfa1e99d2d95d"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-dense4.json",
+      "sha256": "c5af209841dcf94dd0fce10f47267aff0af945cfed05d58ab16f2e18735783cd",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "dense4",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "39eefe95b63d4139987f9cd9e5245c39",
+      "receipt_sha256": "7eba8721c4d8546b7eea4620f140d134975d919488c2f52cff0edbc5c5d8cc4b"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-fixed_graph.json",
+      "sha256": "9fd214be967ce038cc02050e1d7aa448115d93c922d95285cdfa1b3b30bfee25",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "fixed_graph",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "39eefe95b63d4139987f9cd9e5245c39",
+      "receipt_sha256": "7eba8721c4d8546b7eea4620f140d134975d919488c2f52cff0edbc5c5d8cc4b"
+    },
+    {
+      "file": "evidence018/early-ore-seed7-refresh.json",
+      "sha256": "670c7eab3269b2ea2389ab2402536c35e485f6773a5a4eab18498274000db930",
+      "kind": "early-ore",
+      "seed": 7,
+      "method": "refresh",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "9ad9788a63284288900b6a1b3a85a427",
+      "receipt_sha256": "63636e8be7b0c8af6895d94c16ef0510219c738a28eb9c2c82df5dd76c2e6f84"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-dense8.json",
+      "sha256": "5fa31b413612e48fbf54f7375bb0ffd15af11ee7a830517b5bdf3936155f26ac",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "dense8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "9ad9788a63284288900b6a1b3a85a427",
+      "receipt_sha256": "63636e8be7b0c8af6895d94c16ef0510219c738a28eb9c2c82df5dd76c2e6f84"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-fixed.json",
+      "sha256": "452ed0dc242d017a52ac3e02f1c05dd148a41bd66b08edd3553994210e562bf4",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "fixed",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "27315d3326a5451e91cb6178aa9fa1e7",
+      "receipt_sha256": "0f963e93bc1fc56a501cb1554ab40e2f9d312d8ad5200363291a85e2f0511836"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-graph8.json",
+      "sha256": "192982d0d3ecfd9f605eb93fa1dc1e68a5556eef3e3b7e18315d0a284025137a",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "graph8",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "27315d3326a5451e91cb6178aa9fa1e7",
+      "receipt_sha256": "0f963e93bc1fc56a501cb1554ab40e2f9d312d8ad5200363291a85e2f0511836"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-dense4.json",
+      "sha256": "dd60b46f8e99246ba940c82bb43b841a12e6e9a7161759de3f103ef6f91375c6",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "dense4",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "5f99c99ca8f74cd5b4bc3ff5819dd5cd",
+      "receipt_sha256": "c656495cc582eefa9bfe84701052d557ff0ebc6f538519629554ec3ceb28afe4"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-refresh.json",
+      "sha256": "52614ffa54e6e5945a72e6fc767402d78e44f984b0c413590260f506e63bada4",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "refresh",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "5f99c99ca8f74cd5b4bc3ff5819dd5cd",
+      "receipt_sha256": "c656495cc582eefa9bfe84701052d557ff0ebc6f538519629554ec3ceb28afe4"
+    },
+    {
+      "file": "evidence018/early-ore-seed8-fixed_graph.json",
+      "sha256": "ad0136959a0ac2a64010538ba3f00e6a8d777f85cc53069a783e0795a3751da3",
+      "kind": "early-ore",
+      "seed": 8,
+      "method": "fixed_graph",
+      "executed_commit": "0d092b0d55e6509950c19159b00f72c27bdb9a48",
+      "capture_id": "694a596496564040a8c4a05ae77ed9c2",
+      "receipt_sha256": "600424d15b1f37a56d0df01b4c9253fdba161dcaedb0af7373ce8c29641d8e06"
+    },
+    {
+      "file": "evidence018/early-ore-cost.json",
+      "sha256": "b9e4be2a3a6827c060cd120f3bfc241c31bfa2c6794f4f10296ef288c6b5f096",
+      "kind": "cost",
+      "executed_commit": "eddbd82d1c5957ef4895e5daecb9064302bcfafe",
+      "capture_id": "5176161d6fb1444197883c2ec46c5a2e",
+      "receipt_sha256": "7f37b43bd709aebe8cde4121fe5790c2ecb728eed002d88d6d96ea0164fb64e3"
+    }
+  ],
+  "discarded_failed_parity_capture": "e94c29f26d034701a8b7ecbe270d5195",
+  "graph_capture_failure": "91b232cd7a1546359ba5b67d90d436d0",
+  "deterministic_replay": false,
+  "independent_execution_attested": false,
+  "noise_eligible": false
+}
